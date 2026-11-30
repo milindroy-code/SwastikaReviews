@@ -1,5 +1,57 @@
 [
   {
+    "id": "14835823564",
+    "platform": "ios",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": "Nice app",
+    "text": "Nice app",
+    "date": "2026-11-25T23:28:51-07:00",
+    "version": "3.20.16",
+    "userName": "Wolverine5932",
+    "thumbsUp": 0,
+    "url": "https://itunes.apple.com/in/review?id=1526652184&type=Purple%20Software"
+  },
+  {
+    "id": "14832094217",
+    "platform": "ios",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": "Very useless in automation process",
+    "text": "I tried so many time to stop automation but it couldn’t stop, it’s give me much more loss every day",
+    "date": "2026-11-25T02:12:39-07:00",
+    "version": "3.20.16",
+    "userName": "Gautamsonki",
+    "thumbsUp": 0,
+    "url": "https://itunes.apple.com/in/review?id=1526652184&type=Purple%20Software"
+  },
+  {
+    "id": "14811254655",
+    "platform": "ios",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": "Outstanding Trading App",
+    "text": "One of the fastest, smoothest and most efficient trading apps I have ever used. The speed at which the app opens and loads information is truly impressive. Every tab, feature and section responds almost instantly, making navigation exceptionally seamless.\n\nWhat I particularly love about Fyers is the availability of an enormous amount of useful trading information right at my fingertips. Whether checking market data, analysing stocks, accessing charts or navigating different features, everything is incredibly quick and convenient.\n\nThe app delivers an excellent user experience with impressive speed, responsiveness and easy access to essential information. In trading, where every second matters, this kind of performance makes a huge difference.\n\nHats off to the Fyers team! Keep up the excellent work. Truly a five-star experience!",
+    "date": "2026-11-19T20:58:27-07:00",
+    "version": "3.20.16",
+    "userName": "Rameshptnrameshptn",
+    "thumbsUp": 0,
+    "url": "https://itunes.apple.com/in/review?id=1526652184&type=Purple%20Software"
+  },
+  {
+    "id": "14796766849",
+    "platform": "ios",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": "iPad update fixed",
+    "text": "> *Thank you for bringing back Landscape Mode*\n>\n> I had given a low rating earlier because landscape mode was removed, which made it very hard to trade on my ipad\n>\n> Credit where it's due - Fyers team acknowledged the mistake and brought it back in the update. Charts, watchlist and order window all work properly in landscape again.\n>\n> This is why I stay with Fyers - you actually listen to traders. Changed my rating back to 5 stars. Please don't remove it again!\n\niPadOS 27.0.1, iPad gen 10",
+    "date": "2026-11-16T00:01:03-07:00",
+    "version": "3.20.15",
+    "userName": "pritshh",
+    "thumbsUp": 0,
+    "url": "https://itunes.apple.com/in/review?id=1526652184&type=Purple%20Software"
+  },
+  {
     "id": "14790074640",
     "platform": "ios",
     "appName": "Fyers",
