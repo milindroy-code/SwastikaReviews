@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:16:11.268Z",
+  "generatedAt": "2026-12-01T16:51:47.257Z",
   "llmEnabled": false,
   "apps": [
     {
@@ -16,7 +16,7 @@
       "platforms": [
         {
           "platform": "play",
-          "totalReviews": 1835,
+          "totalReviews": 1837,
           "avgRating": 3.6,
           "avgTextSentiment": 0.639,
           "ratingDistribution": {
@@ -24,10 +24,10 @@
             "2": 32,
             "3": 56,
             "4": 132,
-            "5": 1059
+            "5": 1061
           },
           "sentimentBuckets": {
-            "positive": 1191,
+            "positive": 1193,
             "neutral": 56,
             "negative": 588
           },
@@ -1431,323 +1431,331 @@
               "positive": 5,
               "neutral": 0,
               "negative": 1
+            },
+            {
+              "period": "2026-11-30",
+              "count": 2,
+              "avgRating": 5,
+              "positive": 2,
+              "neutral": 0,
+              "negative": 0
             }
           ],
           "flags": [
             {
               "period": "2023-07-24",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2023-07-31",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-08-21",
               "type": "negative_spike",
-              "detail": "11 negative reviews (avg 3.4/week)"
+              "detail": "11 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-08-21",
               "type": "rating_dip",
-              "detail": "avg rating 1.93 vs overall 3.28"
+              "detail": "avg rating 1.93 vs overall 3.29"
             },
             {
               "period": "2023-08-28",
               "type": "negative_spike",
-              "detail": "10 negative reviews (avg 3.4/week)"
+              "detail": "10 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-08-28",
               "type": "rating_dip",
-              "detail": "avg rating 2.08 vs overall 3.28"
+              "detail": "avg rating 2.08 vs overall 3.29"
             },
             {
               "period": "2023-09-11",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-09-11",
               "type": "rating_dip",
-              "detail": "avg rating 2.25 vs overall 3.28"
+              "detail": "avg rating 2.25 vs overall 3.29"
             },
             {
               "period": "2023-09-18",
               "type": "negative_spike",
-              "detail": "12 negative reviews (avg 3.4/week)"
+              "detail": "12 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-09-18",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2023-10-09",
               "type": "rating_dip",
-              "detail": "avg rating 2.27 vs overall 3.28"
+              "detail": "avg rating 2.27 vs overall 3.29"
             },
             {
               "period": "2023-10-16",
               "type": "negative_spike",
-              "detail": "11 negative reviews (avg 3.4/week)"
+              "detail": "11 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-10-23",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-11-06",
               "type": "rating_dip",
-              "detail": "avg rating 2.1 vs overall 3.28"
+              "detail": "avg rating 2.1 vs overall 3.29"
             },
             {
               "period": "2023-12-04",
               "type": "negative_spike",
-              "detail": "10 negative reviews (avg 3.4/week)"
+              "detail": "10 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-12-04",
               "type": "rating_dip",
-              "detail": "avg rating 2.65 vs overall 3.28"
+              "detail": "avg rating 2.65 vs overall 3.29"
             },
             {
               "period": "2023-12-11",
               "type": "negative_spike",
-              "detail": "12 negative reviews (avg 3.4/week)"
+              "detail": "12 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-12-11",
               "type": "rating_dip",
-              "detail": "avg rating 2.06 vs overall 3.28"
+              "detail": "avg rating 2.06 vs overall 3.29"
             },
             {
               "period": "2023-12-18",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2023-12-18",
               "type": "rating_dip",
-              "detail": "avg rating 2.5 vs overall 3.28"
+              "detail": "avg rating 2.5 vs overall 3.29"
             },
             {
               "period": "2024-01-01",
               "type": "rating_dip",
-              "detail": "avg rating 2.33 vs overall 3.28"
+              "detail": "avg rating 2.33 vs overall 3.29"
             },
             {
               "period": "2024-01-15",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-01-22",
               "type": "rating_dip",
-              "detail": "avg rating 1.89 vs overall 3.28"
+              "detail": "avg rating 1.89 vs overall 3.29"
             },
             {
               "period": "2024-01-29",
               "type": "negative_spike",
-              "detail": "9 negative reviews (avg 3.4/week)"
+              "detail": "9 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-01-29",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2024-02-05",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-02-05",
               "type": "rating_dip",
-              "detail": "avg rating 2.18 vs overall 3.28"
+              "detail": "avg rating 2.18 vs overall 3.29"
             },
             {
               "period": "2024-02-12",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-02-12",
               "type": "rating_dip",
-              "detail": "avg rating 1.8 vs overall 3.28"
+              "detail": "avg rating 1.8 vs overall 3.29"
             },
             {
               "period": "2024-03-11",
               "type": "rating_dip",
-              "detail": "avg rating 2.6 vs overall 3.28"
+              "detail": "avg rating 2.6 vs overall 3.29"
             },
             {
               "period": "2024-03-18",
               "type": "negative_spike",
-              "detail": "9 negative reviews (avg 3.4/week)"
+              "detail": "9 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-04-01",
               "type": "rating_dip",
-              "detail": "avg rating 2.2 vs overall 3.28"
+              "detail": "avg rating 2.2 vs overall 3.29"
             },
             {
               "period": "2024-05-27",
               "type": "negative_spike",
-              "detail": "10 negative reviews (avg 3.4/week)"
+              "detail": "10 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-05-27",
               "type": "rating_dip",
-              "detail": "avg rating 2.58 vs overall 3.28"
+              "detail": "avg rating 2.58 vs overall 3.29"
             },
             {
               "period": "2024-06-03",
               "type": "negative_spike",
-              "detail": "9 negative reviews (avg 3.4/week)"
+              "detail": "9 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-06-03",
               "type": "rating_dip",
-              "detail": "avg rating 2.4 vs overall 3.28"
+              "detail": "avg rating 2.4 vs overall 3.29"
             },
             {
               "period": "2024-06-10",
               "type": "negative_spike",
-              "detail": "9 negative reviews (avg 3.4/week)"
+              "detail": "9 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-06-24",
               "type": "rating_dip",
-              "detail": "avg rating 1 vs overall 3.28"
+              "detail": "avg rating 1 vs overall 3.29"
             },
             {
               "period": "2024-07-08",
               "type": "negative_spike",
-              "detail": "9 negative reviews (avg 3.4/week)"
+              "detail": "9 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-07-08",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2024-07-15",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-07-15",
               "type": "rating_dip",
-              "detail": "avg rating 2.62 vs overall 3.28"
+              "detail": "avg rating 2.62 vs overall 3.29"
             },
             {
               "period": "2024-07-22",
               "type": "negative_spike",
-              "detail": "12 negative reviews (avg 3.4/week)"
+              "detail": "12 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-07-22",
               "type": "rating_dip",
-              "detail": "avg rating 2.52 vs overall 3.28"
+              "detail": "avg rating 2.52 vs overall 3.29"
             },
             {
               "period": "2024-07-29",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-07-29",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2024-08-05",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2024-09-16",
               "type": "negative_spike",
-              "detail": "10 negative reviews (avg 3.4/week)"
+              "detail": "10 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-10-21",
               "type": "rating_dip",
-              "detail": "avg rating 2.5 vs overall 3.28"
+              "detail": "avg rating 2.5 vs overall 3.29"
             },
             {
               "period": "2024-12-09",
               "type": "negative_spike",
-              "detail": "8 negative reviews (avg 3.4/week)"
+              "detail": "8 negative reviews (avg 3.3/week)"
             },
             {
               "period": "2024-12-09",
               "type": "rating_dip",
-              "detail": "avg rating 2.67 vs overall 3.28"
+              "detail": "avg rating 2.67 vs overall 3.29"
             },
             {
               "period": "2025-02-03",
               "type": "rating_dip",
-              "detail": "avg rating 1 vs overall 3.28"
+              "detail": "avg rating 1 vs overall 3.29"
             },
             {
               "period": "2025-03-10",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2025-06-23",
               "type": "rating_dip",
-              "detail": "avg rating 1.67 vs overall 3.28"
+              "detail": "avg rating 1.67 vs overall 3.29"
             },
             {
               "period": "2025-07-21",
               "type": "rating_dip",
-              "detail": "avg rating 1.8 vs overall 3.28"
+              "detail": "avg rating 1.8 vs overall 3.29"
             },
             {
               "period": "2025-08-18",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2025-11-17",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.28"
+              "detail": "avg rating 2 vs overall 3.29"
             },
             {
               "period": "2025-12-01",
               "type": "rating_dip",
-              "detail": "avg rating 1 vs overall 3.28"
+              "detail": "avg rating 1 vs overall 3.29"
             },
             {
               "period": "2026-04-06",
               "type": "rating_dip",
-              "detail": "avg rating 2.33 vs overall 3.28"
+              "detail": "avg rating 2.33 vs overall 3.29"
             },
             {
               "period": "2026-06-22",
               "type": "rating_dip",
-              "detail": "avg rating 2.25 vs overall 3.28"
+              "detail": "avg rating 2.25 vs overall 3.29"
             },
             {
               "period": "2026-07-13",
               "type": "rating_dip",
-              "detail": "avg rating 2.33 vs overall 3.28"
+              "detail": "avg rating 2.33 vs overall 3.29"
             },
             {
               "period": "2026-09-07",
               "type": "rating_dip",
-              "detail": "avg rating 2.25 vs overall 3.28"
+              "detail": "avg rating 2.25 vs overall 3.29"
             },
             {
               "period": "2026-09-14",
               "type": "rating_dip",
-              "detail": "avg rating 2.4 vs overall 3.28"
+              "detail": "avg rating 2.4 vs overall 3.29"
             }
           ],
           "topKeywords": [
@@ -1757,7 +1765,7 @@
             },
             {
               "word": "app",
-              "count": 700
+              "count": 701
             },
             {
               "word": "swastika",
@@ -1785,7 +1793,7 @@
             },
             {
               "word": "nice",
-              "count": 164
+              "count": 165
             },
             {
               "word": "best",
@@ -1941,7 +1949,7 @@
             },
             {
               "word": "app",
-              "count": 397
+              "count": 398
             },
             {
               "word": "swastika",
@@ -1957,7 +1965,7 @@
             },
             {
               "word": "nice",
-              "count": 159
+              "count": 160
             },
             {
               "word": "best",
@@ -2021,7 +2029,7 @@
               "category": "trading",
               "label": "Trading",
               "count": 471,
-              "pctOfTotal": 25.7,
+              "pctOfTotal": 25.6,
               "avgRating": 2.8,
               "sentimentBuckets": {
                 "positive": 209,
@@ -2112,11 +2120,11 @@
             {
               "category": "other",
               "label": "Other",
-              "count": 1248,
+              "count": 1250,
               "pctOfTotal": 68,
               "avgRating": 3.89,
               "sentimentBuckets": {
-                "positive": 901,
+                "positive": 903,
                 "neutral": 42,
                 "negative": 305
               },
@@ -2127,11 +2135,11 @@
                 },
                 {
                   "word": "app",
-                  "count": 337
+                  "count": 338
                 },
                 {
                   "word": "nice",
-                  "count": 140
+                  "count": 141
                 },
                 {
                   "word": "swastika",
@@ -3553,16 +3561,16 @@
               "key": "play:1.8.63",
               "platform": "play",
               "version": "1.8.63",
-              "count": 9,
-              "avgRating": 2.89,
+              "count": 10,
+              "avgRating": 3.1,
               "sentimentBuckets": {
-                "positive": 4,
+                "positive": 5,
                 "neutral": 1,
                 "negative": 4
               },
               "firstSeen": "2026-01-24T10:05:46.396Z",
-              "lastSeen": "2026-02-09T10:01:55.993Z",
-              "deltaVsPrevious": -0.11,
+              "lastSeen": "2026-11-30T16:07:31.270Z",
+              "deltaVsPrevious": 0.1,
               "isRegression": false
             },
             {
@@ -3578,7 +3586,7 @@
               },
               "firstSeen": "2026-02-09T09:36:34.703Z",
               "lastSeen": "2026-03-04T04:12:54.466Z",
-              "deltaVsPrevious": 0.51,
+              "deltaVsPrevious": 0.3,
               "isRegression": false
             },
             {
@@ -3937,16 +3945,16 @@
               "key": "play:1.9.20",
               "platform": "play",
               "version": "1.9.20",
-              "count": 6,
-              "avgRating": 4.17,
+              "count": 7,
+              "avgRating": 4.29,
               "sentimentBuckets": {
-                "positive": 5,
+                "positive": 6,
                 "neutral": 0,
                 "negative": 1
               },
               "firstSeen": "2026-11-23T08:09:29.458Z",
-              "lastSeen": "2026-11-27T06:22:47.772Z",
-              "deltaVsPrevious": 1,
+              "lastSeen": "2026-11-30T04:40:51.900Z",
+              "deltaVsPrevious": 1.12,
               "isRegression": false
             }
           ],
@@ -6357,6 +6365,34 @@
             ]
           },
           "recentReviews": [
+            {
+              "id": "5d0dae2d-c971-4730-ae2a-e218c7f02777",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "गुड प्लेट फार्म",
+              "date": "2026-11-30T16:07:31.270Z",
+              "version": "1.8.63",
+              "userName": "Akhilesh Thakur",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5d0dae2d-c971-4730-ae2a-e218c7f02777",
+              "category": "other"
+            },
+            {
+              "id": "0c22a129-bebe-4fce-b981-318ac2132ae6",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "nice app",
+              "date": "2026-11-30T04:40:51.900Z",
+              "version": "1.9.20",
+              "userName": "nikhil bakshi",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0c22a129-bebe-4fce-b981-318ac2132ae6",
+              "category": "other"
+            },
             {
               "id": "06e0a499-2f50-4b00-b105-cff350eafe53",
               "platform": "play",
@@ -10528,34 +10564,6 @@
               "thumbsUp": 0,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=e1e9a5cf-b017-41fc-855e-263be964f0c7",
               "category": "other"
-            },
-            {
-              "id": "aa6177a8-f6d6-48ba-bb0a-d10c459b79d6",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "keep it up",
-              "date": "2025-05-28T06:56:19.213Z",
-              "version": "1.7.95",
-              "userName": "GOPAL",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=aa6177a8-f6d6-48ba-bb0a-d10c459b79d6",
-              "category": "other"
-            },
-            {
-              "id": "eb06b5c1-be2e-4e2d-bd44-38c8af962211",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "nice guidance",
-              "date": "2025-05-28T03:41:13.562Z",
-              "version": "1.7.95",
-              "userName": "Akshay Pathe",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=eb06b5c1-be2e-4e2d-bd44-38c8af962211",
-              "category": "other"
             }
           ]
         },
@@ -14181,7 +14189,7 @@
       ],
       "combined": {
         "platform": "combined",
-        "totalReviews": 1932,
+        "totalReviews": 1934,
         "avgRating": 3.61,
         "avgTextSentiment": 0.62,
         "ratingDistribution": {
@@ -14189,10 +14197,10 @@
           "2": 33,
           "3": 57,
           "4": 144,
-          "5": 1117
+          "5": 1119
         },
         "sentimentBuckets": {
-          "positive": 1261,
+          "positive": 1263,
           "neutral": 57,
           "negative": 614
         },
@@ -15644,13 +15652,21 @@
             "positive": 5,
             "neutral": 0,
             "negative": 1
+          },
+          {
+            "period": "2026-11-30",
+            "count": 2,
+            "avgRating": 5,
+            "positive": 2,
+            "neutral": 0,
+            "negative": 0
           }
         ],
         "flags": [
           {
             "period": "2023-07-24",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.29"
+            "detail": "avg rating 2 vs overall 3.30"
           },
           {
             "period": "2023-08-21",
@@ -15660,7 +15676,7 @@
           {
             "period": "2023-08-21",
             "type": "rating_dip",
-            "detail": "avg rating 1.87 vs overall 3.29"
+            "detail": "avg rating 1.87 vs overall 3.30"
           },
           {
             "period": "2023-08-28",
@@ -15670,7 +15686,7 @@
           {
             "period": "2023-08-28",
             "type": "rating_dip",
-            "detail": "avg rating 2.08 vs overall 3.29"
+            "detail": "avg rating 2.08 vs overall 3.30"
           },
           {
             "period": "2023-09-11",
@@ -15680,7 +15696,7 @@
           {
             "period": "2023-09-11",
             "type": "rating_dip",
-            "detail": "avg rating 2.15 vs overall 3.29"
+            "detail": "avg rating 2.15 vs overall 3.30"
           },
           {
             "period": "2023-09-18",
@@ -15690,17 +15706,17 @@
           {
             "period": "2023-09-18",
             "type": "rating_dip",
-            "detail": "avg rating 1.94 vs overall 3.29"
+            "detail": "avg rating 1.94 vs overall 3.30"
           },
           {
             "period": "2023-09-25",
             "type": "rating_dip",
-            "detail": "avg rating 2.6 vs overall 3.29"
+            "detail": "avg rating 2.6 vs overall 3.30"
           },
           {
             "period": "2023-10-09",
             "type": "rating_dip",
-            "detail": "avg rating 2.27 vs overall 3.29"
+            "detail": "avg rating 2.27 vs overall 3.30"
           },
           {
             "period": "2023-10-16",
@@ -15710,7 +15726,7 @@
           {
             "period": "2023-11-06",
             "type": "rating_dip",
-            "detail": "avg rating 2.1 vs overall 3.29"
+            "detail": "avg rating 2.1 vs overall 3.30"
           },
           {
             "period": "2023-12-04",
@@ -15720,7 +15736,7 @@
           {
             "period": "2023-12-04",
             "type": "rating_dip",
-            "detail": "avg rating 2.65 vs overall 3.29"
+            "detail": "avg rating 2.65 vs overall 3.30"
           },
           {
             "period": "2023-12-11",
@@ -15730,22 +15746,22 @@
           {
             "period": "2023-12-11",
             "type": "rating_dip",
-            "detail": "avg rating 2.06 vs overall 3.29"
+            "detail": "avg rating 2.06 vs overall 3.30"
           },
           {
             "period": "2023-12-18",
             "type": "rating_dip",
-            "detail": "avg rating 2.5 vs overall 3.29"
+            "detail": "avg rating 2.5 vs overall 3.30"
           },
           {
             "period": "2024-01-01",
             "type": "rating_dip",
-            "detail": "avg rating 2.33 vs overall 3.29"
+            "detail": "avg rating 2.33 vs overall 3.30"
           },
           {
             "period": "2024-01-22",
             "type": "rating_dip",
-            "detail": "avg rating 1.89 vs overall 3.29"
+            "detail": "avg rating 1.89 vs overall 3.30"
           },
           {
             "period": "2024-01-29",
@@ -15755,7 +15771,7 @@
           {
             "period": "2024-01-29",
             "type": "rating_dip",
-            "detail": "avg rating 2.15 vs overall 3.29"
+            "detail": "avg rating 2.15 vs overall 3.30"
           },
           {
             "period": "2024-02-05",
@@ -15765,17 +15781,17 @@
           {
             "period": "2024-02-05",
             "type": "rating_dip",
-            "detail": "avg rating 2.08 vs overall 3.29"
+            "detail": "avg rating 2.08 vs overall 3.30"
           },
           {
             "period": "2024-02-12",
             "type": "rating_dip",
-            "detail": "avg rating 1.8 vs overall 3.29"
+            "detail": "avg rating 1.8 vs overall 3.30"
           },
           {
             "period": "2024-03-11",
             "type": "rating_dip",
-            "detail": "avg rating 2.6 vs overall 3.29"
+            "detail": "avg rating 2.6 vs overall 3.30"
           },
           {
             "period": "2024-03-18",
@@ -15785,7 +15801,7 @@
           {
             "period": "2024-04-01",
             "type": "rating_dip",
-            "detail": "avg rating 2.2 vs overall 3.29"
+            "detail": "avg rating 2.2 vs overall 3.30"
           },
           {
             "period": "2024-05-27",
@@ -15800,7 +15816,7 @@
           {
             "period": "2024-06-03",
             "type": "rating_dip",
-            "detail": "avg rating 2.4 vs overall 3.29"
+            "detail": "avg rating 2.4 vs overall 3.30"
           },
           {
             "period": "2024-06-10",
@@ -15810,7 +15826,7 @@
           {
             "period": "2024-06-24",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.29"
+            "detail": "avg rating 1 vs overall 3.30"
           },
           {
             "period": "2024-07-08",
@@ -15820,12 +15836,12 @@
           {
             "period": "2024-07-08",
             "type": "rating_dip",
-            "detail": "avg rating 1.92 vs overall 3.29"
+            "detail": "avg rating 1.92 vs overall 3.30"
           },
           {
             "period": "2024-07-15",
             "type": "rating_dip",
-            "detail": "avg rating 2.62 vs overall 3.29"
+            "detail": "avg rating 2.62 vs overall 3.30"
           },
           {
             "period": "2024-07-22",
@@ -15835,17 +15851,17 @@
           {
             "period": "2024-07-22",
             "type": "rating_dip",
-            "detail": "avg rating 2.52 vs overall 3.29"
+            "detail": "avg rating 2.52 vs overall 3.30"
           },
           {
             "period": "2024-07-29",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.29"
+            "detail": "avg rating 2 vs overall 3.30"
           },
           {
             "period": "2024-08-05",
             "type": "rating_dip",
-            "detail": "avg rating 1.67 vs overall 3.29"
+            "detail": "avg rating 1.67 vs overall 3.30"
           },
           {
             "period": "2024-09-16",
@@ -15855,7 +15871,7 @@
           {
             "period": "2024-10-21",
             "type": "rating_dip",
-            "detail": "avg rating 2.5 vs overall 3.29"
+            "detail": "avg rating 2.5 vs overall 3.30"
           },
           {
             "period": "2024-12-09",
@@ -15865,72 +15881,72 @@
           {
             "period": "2024-12-09",
             "type": "rating_dip",
-            "detail": "avg rating 2.65 vs overall 3.29"
+            "detail": "avg rating 2.65 vs overall 3.30"
           },
           {
             "period": "2025-02-03",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.29"
+            "detail": "avg rating 1 vs overall 3.30"
           },
           {
             "period": "2025-03-10",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.29"
+            "detail": "avg rating 2 vs overall 3.30"
           },
           {
             "period": "2025-06-23",
             "type": "rating_dip",
-            "detail": "avg rating 1.67 vs overall 3.29"
+            "detail": "avg rating 1.67 vs overall 3.30"
           },
           {
             "period": "2025-07-21",
             "type": "rating_dip",
-            "detail": "avg rating 1.8 vs overall 3.29"
+            "detail": "avg rating 1.8 vs overall 3.30"
           },
           {
             "period": "2025-08-18",
             "type": "rating_dip",
-            "detail": "avg rating 1.75 vs overall 3.29"
+            "detail": "avg rating 1.75 vs overall 3.30"
           },
           {
             "period": "2025-10-20",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.29"
+            "detail": "avg rating 1 vs overall 3.30"
           },
           {
             "period": "2025-11-17",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.29"
+            "detail": "avg rating 2 vs overall 3.30"
           },
           {
             "period": "2025-12-01",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.29"
+            "detail": "avg rating 1 vs overall 3.30"
           },
           {
             "period": "2026-04-06",
             "type": "rating_dip",
-            "detail": "avg rating 2.33 vs overall 3.29"
+            "detail": "avg rating 2.33 vs overall 3.30"
           },
           {
             "period": "2026-04-27",
             "type": "rating_dip",
-            "detail": "avg rating 2.67 vs overall 3.29"
+            "detail": "avg rating 2.67 vs overall 3.30"
           },
           {
             "period": "2026-06-22",
             "type": "rating_dip",
-            "detail": "avg rating 2.25 vs overall 3.29"
+            "detail": "avg rating 2.25 vs overall 3.30"
           },
           {
             "period": "2026-07-13",
             "type": "rating_dip",
-            "detail": "avg rating 2.33 vs overall 3.29"
+            "detail": "avg rating 2.33 vs overall 3.30"
           },
           {
             "period": "2026-09-14",
             "type": "rating_dip",
-            "detail": "avg rating 2.17 vs overall 3.29"
+            "detail": "avg rating 2.17 vs overall 3.30"
           }
         ],
         "topKeywords": [
@@ -15940,7 +15956,7 @@
           },
           {
             "word": "app",
-            "count": 781
+            "count": 782
           },
           {
             "word": "swastika",
@@ -15972,7 +15988,7 @@
           },
           {
             "word": "nice",
-            "count": 172
+            "count": 173
           },
           {
             "word": "account",
@@ -16124,7 +16140,7 @@
           },
           {
             "word": "app",
-            "count": 451
+            "count": 452
           },
           {
             "word": "swastika",
@@ -16144,7 +16160,7 @@
           },
           {
             "word": "nice",
-            "count": 167
+            "count": 168
           },
           {
             "word": "application",
@@ -16295,11 +16311,11 @@
           {
             "category": "other",
             "label": "Other",
-            "count": 1294,
+            "count": 1296,
             "pctOfTotal": 67,
             "avgRating": 3.89,
             "sentimentBuckets": {
-              "positive": 934,
+              "positive": 936,
               "neutral": 43,
               "negative": 317
             },
@@ -16310,11 +16326,11 @@
               },
               {
                 "word": "app",
-                "count": 370
+                "count": 371
               },
               {
                 "word": "nice",
-                "count": 146
+                "count": 147
               },
               {
                 "word": "swastika",
@@ -18248,16 +18264,16 @@
             "key": "play:1.8.63",
             "platform": "play",
             "version": "1.8.63",
-            "count": 9,
-            "avgRating": 2.89,
+            "count": 10,
+            "avgRating": 3.1,
             "sentimentBuckets": {
-              "positive": 4,
+              "positive": 5,
               "neutral": 1,
               "negative": 4
             },
             "firstSeen": "2026-01-24T10:05:46.396Z",
-            "lastSeen": "2026-02-09T10:01:55.993Z",
-            "deltaVsPrevious": -0.11,
+            "lastSeen": "2026-11-30T16:07:31.270Z",
+            "deltaVsPrevious": 0.1,
             "isRegression": false
           },
           {
@@ -18273,7 +18289,7 @@
             },
             "firstSeen": "2026-02-09T09:36:34.703Z",
             "lastSeen": "2026-03-04T04:12:54.466Z",
-            "deltaVsPrevious": 0.51,
+            "deltaVsPrevious": 0.3,
             "isRegression": false
           },
           {
@@ -18744,16 +18760,16 @@
             "key": "play:1.9.20",
             "platform": "play",
             "version": "1.9.20",
-            "count": 6,
-            "avgRating": 4.17,
+            "count": 7,
+            "avgRating": 4.29,
             "sentimentBuckets": {
-              "positive": 5,
+              "positive": 6,
               "neutral": 0,
               "negative": 1
             },
             "firstSeen": "2026-11-23T08:09:29.458Z",
-            "lastSeen": "2026-11-27T06:22:47.772Z",
-            "deltaVsPrevious": 1,
+            "lastSeen": "2026-11-30T04:40:51.900Z",
+            "deltaVsPrevious": 1.12,
             "isRegression": false
           }
         ],
@@ -21308,6 +21324,34 @@
           ]
         },
         "recentReviews": [
+          {
+            "id": "5d0dae2d-c971-4730-ae2a-e218c7f02777",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "गुड प्लेट फार्म",
+            "date": "2026-11-30T16:07:31.270Z",
+            "version": "1.8.63",
+            "userName": "Akhilesh Thakur",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5d0dae2d-c971-4730-ae2a-e218c7f02777",
+            "category": "other"
+          },
+          {
+            "id": "0c22a129-bebe-4fce-b981-318ac2132ae6",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "nice app",
+            "date": "2026-11-30T04:40:51.900Z",
+            "version": "1.9.20",
+            "userName": "nikhil bakshi",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0c22a129-bebe-4fce-b981-318ac2132ae6",
+            "category": "other"
+          },
           {
             "id": "06e0a499-2f50-4b00-b105-cff350eafe53",
             "platform": "play",
@@ -25478,34 +25522,6 @@
             "userName": "Mahesh Bambhaniya",
             "thumbsUp": 0,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=05f972bf-72e8-4746-8ea7-bf30d0150125",
-            "category": "other"
-          },
-          {
-            "id": "f89a223d-1834-413f-9fcb-0cfd0c384ca2",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "The account automatically freezes, it is the worst experience.",
-            "date": "2025-06-15T12:10:19.210Z",
-            "version": "1.7.96",
-            "userName": "Rajneesh Yadav",
-            "thumbsUp": 4,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=f89a223d-1834-413f-9fcb-0cfd0c384ca2",
-            "category": "other"
-          },
-          {
-            "id": "01812e38-29f8-47bc-8014-73947debcc5c",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "fresh opened",
-            "date": "2025-06-11T11:17:33.211Z",
-            "version": "1.7.96",
-            "userName": "Ratna Goswami",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=01812e38-29f8-47bc-8014-73947debcc5c",
             "category": "other"
           }
         ]
