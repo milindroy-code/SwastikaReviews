@@ -1,5 +1,746 @@
 [
   {
+    "id": "9a127ddd-6f9a-4220-a724-6b423e7c5bc4",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": null,
+    "text": "app is good. Charts is very good",
+    "date": "2026-12-06T03:39:43.234Z",
+    "version": "3.20.19",
+    "userName": "pankaj dhawale",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=9a127ddd-6f9a-4220-a724-6b423e7c5bc4"
+  },
+  {
+    "id": "a44a2357-fb51-4250-8e27-540f3a949be3",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": null,
+    "text": "I am unable to login in fyers application.Despite of verification successfull with mobile no. and client id . Please help.The application is not moving further.",
+    "date": "2026-12-05T13:11:44.110Z",
+    "version": "3.20.19",
+    "userName": "Dhiraj kumar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a44a2357-fb51-4250-8e27-540f3a949be3"
+  },
+  {
+    "id": "23c74764-5be0-4e35-8ffd-6402b3bad897",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 3,
+    "title": null,
+    "text": "Is your app so unreliable that you participate in all mock trading sessions of exchanges to check it. it may land you in recent Groww App scam, showing wrong porrfolio value on saturdays and claim by your customers that their portfolio has reduced from saturday values shown",
+    "date": "2026-12-05T05:29:05.214Z",
+    "version": null,
+    "userName": "SUSHANT H",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=23c74764-5be0-4e35-8ffd-6402b3bad897"
+  },
+  {
+    "id": "f841a397-7fe7-46de-a7c1-d824f703fd33",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "good 👍",
+    "date": "2026-12-05T01:18:04.176Z",
+    "version": "3.20.19",
+    "userName": "Kotiratnam Vupputuri",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=f841a397-7fe7-46de-a7c1-d824f703fd33"
+  },
+  {
+    "id": "bbd7bf22-8dd1-4c96-a1f5-ab30958258bd",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Really good experience with FYERS! The platform is smooth, easy to use, and offers great charting tools. Overall, very happy with the experience. Keep up the good work!",
+    "date": "2026-12-04T07:19:15.334Z",
+    "version": null,
+    "userName": "Ramya M",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=bbd7bf22-8dd1-4c96-a1f5-ab30958258bd"
+  },
+  {
+    "id": "4c9ef496-7f0d-4f91-b3bd-1bd162f2f33f",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": null,
+    "text": "zooming system sahi kijiye, sahi nahi he isme, vesrical aur horiznal sahi nahi he",
+    "date": "2026-12-04T05:24:51.119Z",
+    "version": "3.20.19",
+    "userName": "Jitendra Suthar",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=4c9ef496-7f0d-4f91-b3bd-1bd162f2f33f"
+  },
+  {
+    "id": "0e760446-0dbb-4052-97e7-9807131a22cb",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-04T04:16:13.719Z",
+    "version": "3.20.19",
+    "userName": "Sunita Devi",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=0e760446-0dbb-4052-97e7-9807131a22cb"
+  },
+  {
+    "id": "aae398a2-d93f-4191-ab7f-c39336576f5d",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": null,
+    "text": "There is a hidden use of clients funds by the broker, when you total all the losses or profits with the fund Balance there is always a difference, The total loss is shown more than the loss occured while the funds balance is also different then it should have been after calculation. Mailed them but they are not able to provide justification in the case",
+    "date": "2026-12-04T02:57:48.217Z",
+    "version": "3.20.19",
+    "userName": "Jatin Malhotra",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=aae398a2-d93f-4191-ab7f-c39336576f5d"
+  },
+  {
+    "id": "c0a374c4-af88-46cc-b2fb-60bff90d7b43",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": null,
+    "text": "dear fyers been a long time I'm using this platform no doubt day by day it's evolving but there is one major issue or a problem i want to mention whenever I tried to back test charts using bar replay after few minutes it got auto refresh and all the data disappears facing issue multiple times please resolve this🙏",
+    "date": "2026-12-03T12:40:06.520Z",
+    "version": "3.20.19",
+    "userName": "Ashish Baria",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=c0a374c4-af88-46cc-b2fb-60bff90d7b43"
+  },
+  {
+    "id": "e78bd1d1-c9c9-40ba-921d-55fabea52036",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "FYERS is one of the best trading platforms, offering an excellent trading experience with lightning-fast order execution, a smooth interface, advanced charting tools, and reliable performance. Its speed, technology, and user-friendly features make it an outstanding choice for serious traders. Truly an impressive platform! Highly recommended. ⭐⭐⭐⭐⭐",
+    "date": "2026-12-03T04:41:57.118Z",
+    "version": "3.20.17",
+    "userName": "Satpal Rajput",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e78bd1d1-c9c9-40ba-921d-55fabea52036"
+  },
+  {
+    "id": "bb6ebedd-7fb6-49fd-8c92-ce8844f14cb6",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": null,
+    "text": "Hi All iam editing this review after 1 Month used. the chart it was really horrible. Especially in scalper Mode. chart was freezing. mean while the price may go down or up. I have lost nearly 6.5 Lakhs. I have raised this issue in support team they are simply saying change the mobile and try. the problem occurs in Computer also. Guys who are planning for scalping quik excution better you can avoid this",
+    "date": "2026-12-02T09:24:11.599Z",
+    "version": "3.20.17",
+    "userName": "Titus Prakash AG",
+    "thumbsUp": 6,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=bb6ebedd-7fb6-49fd-8c92-ce8844f14cb6"
+  },
+  {
+    "id": "4df717f5-b374-4745-a6c1-b897284d41c6",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": null,
+    "text": "excellent",
+    "date": "2026-12-02T07:14:52.151Z",
+    "version": "3.20.17",
+    "userName": "Potnuru Jaswanth",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=4df717f5-b374-4745-a6c1-b897284d41c6"
+  },
+  {
+    "id": "b3771380-b186-4da6-9f31-cf74770f04e0",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Amazing to see support team efforts to assist real time",
+    "date": "2026-12-02T07:08:03.548Z",
+    "version": "3.20.17",
+    "userName": "Moula Shaik",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b3771380-b186-4da6-9f31-cf74770f04e0"
+  },
+  {
+    "id": "c00f9f97-d41f-4863-8132-3d8c0f13fab8",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": null,
+    "text": "The chart is taking too much time to refresh so that actual price can be seen",
+    "date": "2026-12-02T05:53:16.935Z",
+    "version": "3.20.17",
+    "userName": "Ayush Singh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=c00f9f97-d41f-4863-8132-3d8c0f13fab8"
+  },
+  {
+    "id": "95eab04a-fdba-454e-b09c-5dd96966f364",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "excellent app",
+    "date": "2026-12-01T14:02:58.500Z",
+    "version": "3.20.17",
+    "userName": "sanjay shaw",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=95eab04a-fdba-454e-b09c-5dd96966f364"
+  },
+  {
+    "id": "db12f71d-3c5f-442a-a715-171a797cfbd2",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Hi Team, Make Indicators to be used in Mobile apps under (My Scripts) . this will help me. As explored , this app trading platform, Dhan app has this feature. if you would like to trade in Fyers. As Fyers app is my favourite.",
+    "date": "2026-12-01T11:16:25.907Z",
+    "version": "3.20.17",
+    "userName": "karuna kumar Rana",
+    "thumbsUp": 52,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=db12f71d-3c5f-442a-a715-171a797cfbd2"
+  },
+  {
+    "id": "772decaf-808d-44cd-90cd-3ceac69e8ca5",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Fyers रॉकिंग ..... SMC, OTHER NEW INDICATOR",
+    "date": "2026-12-01T07:29:12.703Z",
+    "version": null,
+    "userName": "Yogesh Patil(B.A.M.S.)",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=772decaf-808d-44cd-90cd-3ceac69e8ca5"
+  },
+  {
+    "id": "e66590ff-5457-4501-8c91-45dcf32ae8f4",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 2,
+    "title": null,
+    "text": "web and mobile version needs few tweaks and optimization. the button placement isn't good.. the scroll of ce/pe may be fatal. to select monthly of same strike have to go into chain and select from there. Noticed web version doesn't work on IPV6 or just mine? Mosl has their equivalent to scalper version & that's better in terms of visual and button placement & function.. Hope next update come with better functional approach..",
+    "date": "2026-11-30T17:47:28.557Z",
+    "version": "3.20.17",
+    "userName": "Mea Culpa",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e66590ff-5457-4501-8c91-45dcf32ae8f4"
+  },
+  {
+    "id": "309f27dd-f3b8-4817-8aaa-221a58bb2b9b",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Easy access to stock trading information..",
+    "date": "2026-11-30T07:08:05.520Z",
+    "version": null,
+    "userName": "Dev Barman",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=309f27dd-f3b8-4817-8aaa-221a58bb2b9b"
+  },
+  {
+    "id": "a286d6d3-ea85-4d13-ac53-627255472d2d",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Helpful tools for tracking stock prices..",
+    "date": "2026-11-30T07:05:55.309Z",
+    "version": null,
+    "userName": "Ritu Sharma",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a286d6d3-ea85-4d13-ac53-627255472d2d"
+  },
+  {
+    "id": "32a40831-93cf-4026-b29c-8a21d2327058",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Portfolio information is available in one place..",
+    "date": "2026-11-30T07:02:17.232Z",
+    "version": null,
+    "userName": "KASHIP ZIYA",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=32a40831-93cf-4026-b29c-8a21d2327058"
+  },
+  {
+    "id": "5b819714-ad9b-49e1-a8a7-b73d83d4fc20",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Trading features cover multiple market segments..",
+    "date": "2026-11-30T06:57:38.735Z",
+    "version": "3.20.17",
+    "userName": "Mamta Kumari",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=5b819714-ad9b-49e1-a8a7-b73d83d4fc20"
+  },
+  {
+    "id": "23d84150-5bd4-4d46-b81d-bb651dc033d3",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Market research features are worth exploring..",
+    "date": "2026-11-30T06:54:14.948Z",
+    "version": null,
+    "userName": "Manav Prajapati",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=23d84150-5bd4-4d46-b81d-bb651dc033d3"
+  },
+  {
+    "id": "b58f9c54-0280-46af-8431-9616616bbaa0",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Market screeners help explore listed stocks..",
+    "date": "2026-11-30T06:53:34.980Z",
+    "version": null,
+    "userName": "Black colour Ja",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b58f9c54-0280-46af-8431-9616616bbaa0"
+  },
+  {
+    "id": "b0058e98-a694-4530-816c-8f2e652f6ad5",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Price alerts help monitor selected instruments..",
+    "date": "2026-11-30T06:53:34.220Z",
+    "version": null,
+    "userName": "YouTube shorts video YouTube shorts video",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b0058e98-a694-4530-816c-8f2e652f6ad5"
+  },
+  {
+    "id": "df887b34-9f8f-40ba-a112-79d621fdc1f5",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "IPO application process looks easy to explore..",
+    "date": "2026-11-30T06:50:09.758Z",
+    "version": null,
+    "userName": "DK Gaming",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=df887b34-9f8f-40ba-a112-79d621fdc1f5"
+  },
+  {
+    "id": "6960373f-1948-4a58-a62d-81145a541eed",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Market research features are worth exploring..",
+    "date": "2026-11-30T06:49:40.152Z",
+    "version": "3.20.17",
+    "userName": "Seema Sharma",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=6960373f-1948-4a58-a62d-81145a541eed"
+  },
+  {
+    "id": "c8c264c4-61a3-4fa9-8482-ab0a62c8a086",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "superb",
+    "date": "2026-11-30T06:48:24.414Z",
+    "version": null,
+    "userName": "Arunasalam Sankarapandian",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=c8c264c4-61a3-4fa9-8482-ab0a62c8a086"
+  },
+  {
+    "id": "a09333c3-522b-4243-86a4-a18b56543509",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Useful features for analysing option chains..",
+    "date": "2026-11-30T06:42:37.671Z",
+    "version": "3.20.17",
+    "userName": "Rahul “Sharma”",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a09333c3-522b-4243-86a4-a18b56543509"
+  },
+  {
+    "id": "3f00ed46-826d-4fff-9d00-1f18dd82d713",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Market screeners help explore listed stocks..",
+    "date": "2026-11-30T06:36:58.710Z",
+    "version": null,
+    "userName": "Raj Thakare",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=3f00ed46-826d-4fff-9d00-1f18dd82d713"
+  },
+  {
+    "id": "a1620b54-6ef3-4624-9b7a-387162d62033",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Options chain information looks well organised..",
+    "date": "2026-11-30T06:36:51.154Z",
+    "version": null,
+    "userName": "mr. gamer_#1",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a1620b54-6ef3-4624-9b7a-387162d62033"
+  },
+  {
+    "id": "7b6973ed-a02f-4feb-af8b-2b3451790d70",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Different order types provide flexible choices..",
+    "date": "2026-11-30T06:30:14.610Z",
+    "version": null,
+    "userName": "Bibhisan Nag",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=7b6973ed-a02f-4feb-af8b-2b3451790d70"
+  },
+  {
+    "id": "c530424e-31ec-423e-97d5-b850499befaa",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Useful alerts for monitoring market movements..",
+    "date": "2026-11-30T06:27:51.529Z",
+    "version": "3.20.17",
+    "userName": "Purnima Sharma",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=c530424e-31ec-423e-97d5-b850499befaa"
+  },
+  {
+    "id": "80d22c3b-38ca-48b5-bd57-62212dbe2c02",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": null,
+    "text": "Mutual fund investment options are available..",
+    "date": "2026-11-30T06:22:19.512Z",
+    "version": "3.20.17",
+    "userName": "Ram Prakash",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=80d22c3b-38ca-48b5-bd57-62212dbe2c02"
+  },
+  {
+    "id": "68a723a7-5e29-4a37-bd8c-2e1d62e71993",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Quick trade features look quite practical..",
+    "date": "2026-11-30T06:17:12.322Z",
+    "version": "3.20.17",
+    "userName": "Varun kumar Meena",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=68a723a7-5e29-4a37-bd8c-2e1d62e71993"
+  },
+  {
+    "id": "81f83664-b3d9-46fc-9d0a-09152d02da73",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Stock screening options look quite interesting..",
+    "date": "2026-11-30T06:17:11.509Z",
+    "version": null,
+    "userName": "Gokulchand Bairwa",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=81f83664-b3d9-46fc-9d0a-09152d02da73"
+  },
+  {
+    "id": "53dd7f29-b0e5-4a3f-92c4-5e65f278a529",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "IPO details are easy to explore..",
+    "date": "2026-11-30T06:16:19.231Z",
+    "version": null,
+    "userName": "JFR",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=53dd7f29-b0e5-4a3f-92c4-5e65f278a529"
+  },
+  {
+    "id": "43339ea7-f2af-402c-88e3-4fc4e3394bfc",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Different order types provide flexible choices..",
+    "date": "2026-11-29T10:43:13.987Z",
+    "version": "3.20.17",
+    "userName": "Amit Nath",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=43339ea7-f2af-402c-88e3-4fc4e3394bfc"
+  },
+  {
+    "id": "d6453bfc-bac5-443f-aaad-9b64fe5acdfd",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Trading charts offer useful market insights..",
+    "date": "2026-11-29T10:42:26.873Z",
+    "version": null,
+    "userName": "Sawvik Biswas",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=d6453bfc-bac5-443f-aaad-9b64fe5acdfd"
+  },
+  {
+    "id": "e1764f2c-fc3c-420c-9b43-b46599bb2604",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Useful alerts for monitoring market movements..",
+    "date": "2026-11-29T10:40:08.971Z",
+    "version": null,
+    "userName": "Akadasi Mantri",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e1764f2c-fc3c-420c-9b43-b46599bb2604"
+  },
+  {
+    "id": "d605867c-cf07-482d-b59a-e837298f3c8b",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 1,
+    "title": null,
+    "text": "Useful features for managing trading activities..",
+    "date": "2026-11-29T10:35:56.510Z",
+    "version": null,
+    "userName": "Laxmi Khatik",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=d605867c-cf07-482d-b59a-e837298f3c8b"
+  },
+  {
+    "id": "68745732-7f86-4869-a52d-ed476488c384",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Useful platform features for market research..",
+    "date": "2026-11-29T10:35:47.171Z",
+    "version": "3.20.17",
+    "userName": "Prathamesh Subayya",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=68745732-7f86-4869-a52d-ed476488c384"
+  },
+  {
+    "id": "a5d05038-4c24-4377-874a-d9d46d50323f",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Easy access to investment related information..",
+    "date": "2026-11-29T10:34:22.823Z",
+    "version": "3.20.17",
+    "userName": "Santanu Mandal",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a5d05038-4c24-4377-874a-d9d46d50323f"
+  },
+  {
+    "id": "e17b11aa-9b3d-4b8d-824d-745f027ff568",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Market charts offer various analysis tools..",
+    "date": "2026-11-29T10:33:17.951Z",
+    "version": "3.20.17",
+    "userName": "Nardev Kumar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e17b11aa-9b3d-4b8d-824d-745f027ff568"
+  },
+  {
+    "id": "32edc06a-e50e-43d3-af08-e7eb4bd055a2",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Easy access to mutual fund information..",
+    "date": "2026-11-29T10:32:20.392Z",
+    "version": "3.20.17",
+    "userName": "Aanand Rathod",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=32edc06a-e50e-43d3-af08-e7eb4bd055a2"
+  },
+  {
+    "id": "ec31484e-a3d5-4628-b03d-2e341500fe64",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Helpful tools for tracking stock prices..",
+    "date": "2026-11-29T10:25:06.426Z",
+    "version": null,
+    "userName": "Jekfi",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=ec31484e-a3d5-4628-b03d-2e341500fe64"
+  },
+  {
+    "id": "09d4f54e-ad26-4ca4-94d2-cca9cde97722",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Stock watchlists help monitor market movements..",
+    "date": "2026-11-29T10:24:41.200Z",
+    "version": null,
+    "userName": "Seenu Nirbhay",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=09d4f54e-ad26-4ca4-94d2-cca9cde97722"
+  },
+  {
+    "id": "fa4a5db4-cd20-4a16-aec1-2a3a294b2d68",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Real time prices help track markets..",
+    "date": "2026-11-29T10:20:52.143Z",
+    "version": null,
+    "userName": "UZUMAKI FAN 0.3",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=fa4a5db4-cd20-4a16-aec1-2a3a294b2d68"
+  },
+  {
+    "id": "91fe3495-91e9-4461-aa81-b53936335eaf",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Easy access to stock market updates..",
+    "date": "2026-11-29T10:18:25.826Z",
+    "version": null,
+    "userName": "Durgesh Yadav",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=91fe3495-91e9-4461-aa81-b53936335eaf"
+  },
+  {
+    "id": "0ea36009-18e6-444a-be38-84b3cf21052a",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Stock watchlists help monitor market movements..",
+    "date": "2026-11-29T10:15:41.131Z",
+    "version": "3.20.17",
+    "userName": "Sadik Ansari",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=0ea36009-18e6-444a-be38-84b3cf21052a"
+  },
+  {
+    "id": "99b7db90-39fd-463a-b0ac-3e64f78dd4e4",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Corporate action details are easy to explore..",
+    "date": "2026-11-29T10:15:07.907Z",
+    "version": null,
+    "userName": "SAHIL ANSARI",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=99b7db90-39fd-463a-b0ac-3e64f78dd4e4"
+  },
+  {
+    "id": "d972d40a-53d7-44dc-a72f-e45bbd0c3284",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Useful features for active market traders..",
+    "date": "2026-11-29T10:15:07.890Z",
+    "version": null,
+    "userName": "Neeraj Kumar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=d972d40a-53d7-44dc-a72f-e45bbd0c3284"
+  },
+  {
+    "id": "a145a46f-07a5-4c4b-9244-40f54c8e63b4",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Price alerts help monitor selected instruments..",
+    "date": "2026-11-29T10:13:27.246Z",
+    "version": null,
+    "userName": "Masoom Kaushik",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a145a46f-07a5-4c4b-9244-40f54c8e63b4"
+  },
+  {
+    "id": "b4496b72-222f-48fd-a99f-92667490fe93",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Easy account access through paperless KYC..",
+    "date": "2026-11-29T10:12:07.319Z",
+    "version": "3.20.17",
+    "userName": "Ayush Raj",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b4496b72-222f-48fd-a99f-92667490fe93"
+  },
+  {
+    "id": "5775911d-bd88-47eb-8866-adc449b9daff",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Helpful options for monitoring open positions..",
+    "date": "2026-11-29T10:11:31.474Z",
+    "version": null,
+    "userName": "Ayush Choudhary",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=5775911d-bd88-47eb-8866-adc449b9daff"
+  },
+  {
+    "id": "a609af56-ff47-4da5-b3f6-0f1562823695",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Easy access to stock market updates..",
+    "date": "2026-11-29T10:05:41.750Z",
+    "version": null,
+    "userName": "Santosh gaykvad",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=a609af56-ff47-4da5-b3f6-0f1562823695"
+  },
+  {
+    "id": "00690120-2ee2-46a5-8b63-d38fef31a28d",
+    "platform": "play",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": null,
+    "text": "Portfolio information is available in one place..",
+    "date": "2026-11-29T10:05:41.486Z",
+    "version": null,
+    "userName": "Beena Ajmera",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=00690120-2ee2-46a5-8b63-d38fef31a28d"
+  },
+  {
     "id": "8cf09ea1-3b25-4a4d-9be7-3ddc617d32e1",
     "platform": "play",
     "appName": "Fyers",
@@ -73,7 +814,7 @@
     "text": "Please Smart Chart update Mobile Application.",
     "date": "2026-11-28T12:06:25.210Z",
     "version": "3.20.16",
-    "userName": "ओम वासुदेवाय",
+    "userName": "SACHIN RATHOD",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=ef9c75c2-0acf-4478-89a8-74584d79deed"
   },
@@ -3584,7 +4325,7 @@
     "date": "2026-11-23T18:29:14.196Z",
     "version": null,
     "userName": "Lion Codm",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=ffbb9e6b-17a0-4e74-bd6e-fd64467df305"
   },
   {
@@ -3623,7 +4364,7 @@
     "date": "2026-11-23T17:32:20.310Z",
     "version": null,
     "userName": "Sachin",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e7c16a24-a6e6-4154-801d-010368865f40"
   },
   {
@@ -3740,7 +4481,7 @@
     "date": "2026-11-23T16:29:59.422Z",
     "version": null,
     "userName": "DISBUZZ",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=3821b648-8e1c-498e-b55d-9e50b44fed28"
   },
   {
@@ -3779,7 +4520,7 @@
     "date": "2026-11-23T16:02:50.728Z",
     "version": null,
     "userName": "orochimaru",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e88c6972-702a-46aa-a684-60669110e397"
   },
   {
@@ -3804,8 +4545,8 @@
     "text": "Direct index chart switching NIFTY, BANKNIFTY, aur SENSEX tracking seamless build karta hai..",
     "date": "2026-11-23T15:43:46.348Z",
     "version": "3.20.16",
-    "userName": "Devansh",
-    "thumbsUp": 0,
+    "userName": "Dev agarwal",
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=4aebcf24-550e-4839-88e1-cffd50870295"
   },
   {
@@ -3818,7 +4559,7 @@
     "date": "2026-11-23T15:34:22.438Z",
     "version": null,
     "userName": "Rajnish Kumari",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=1b4bb00d-b495-4c65-93a6-1b323042c481"
   },
   {
@@ -3831,7 +4572,7 @@
     "date": "2026-11-23T15:33:22.508Z",
     "version": null,
     "userName": "Kairi Sane",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=59fa54f0-ab4e-4065-a135-c64db6b936f1"
   },
   {
@@ -3857,7 +4598,7 @@
     "date": "2026-11-23T15:26:11.970Z",
     "version": "3.20.16",
     "userName": "#Aditya Raj",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=90cf4582-7d0f-4e67-ae44-b0619aa72b26"
   },
   {
@@ -3883,7 +4624,7 @@
     "date": "2026-11-23T15:24:54.550Z",
     "version": null,
     "userName": "Arju Cloud 2",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=4ba42238-2069-45d3-9aa4-cea17a9daa05"
   },
   {
@@ -3896,7 +4637,7 @@
     "date": "2026-11-23T15:24:10.805Z",
     "version": "3.20.16",
     "userName": "Tejash Wagadre",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=0656ceb5-c897-4fed-bacb-ff35ae74e04d"
   },
   {
@@ -3909,7 +4650,7 @@
     "date": "2026-11-23T15:24:08.148Z",
     "version": null,
     "userName": "DEBOBRATA MONDAL",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b217634c-b483-4a35-9f11-a7845f0716f8"
   },
   {
@@ -3935,7 +4676,7 @@
     "date": "2026-11-23T14:33:21.696Z",
     "version": null,
     "userName": "Aditya Chaurasiya",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b5d5924b-b61b-4786-a31b-e277f71dbb3e"
   },
   {
@@ -3987,7 +4728,7 @@
     "date": "2026-11-23T13:32:50.517Z",
     "version": null,
     "userName": "Juhi",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=8f7edeb7-0a19-452c-a8c7-f9aadf8842f3"
   },
   {
@@ -4013,7 +4754,7 @@
     "date": "2026-11-23T13:32:47.200Z",
     "version": null,
     "userName": "Raj9",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=2e4d50fe-fc9e-4e4e-9ef7-aa87732c11bd"
   },
   {
@@ -4039,7 +4780,7 @@
     "date": "2026-11-23T12:53:07.378Z",
     "version": null,
     "userName": "Sonu01",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=b4263989-5fce-4eeb-beff-a482b22b9fcf"
   },
   {
@@ -4078,7 +4819,7 @@
     "date": "2026-11-23T12:12:44.467Z",
     "version": null,
     "userName": "Rihan Khan",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=f8c10bb0-6409-4bf0-a8f4-36e48f1e1f18"
   },
   {
@@ -4130,7 +4871,7 @@
     "date": "2026-11-22T17:27:46.228Z",
     "version": "3.20.15",
     "userName": "GOUTAM CHOWDHURY",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=35fe1709-1022-4f63-b562-ac9d6b295892"
   },
   {
@@ -4143,7 +4884,7 @@
     "date": "2026-11-22T17:22:42.981Z",
     "version": null,
     "userName": "Amit Ghosh",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=ddaffccb-8ebb-4afc-bdd0-2dce49040144"
   },
   {
@@ -7639,7 +8380,7 @@
     "text": "Love the keyboard shortcuts on Fyers Web for speed..",
     "date": "2026-11-18T16:30:12.820Z",
     "version": null,
-    "userName": "Vihan Garg",
+    "userName": "Gagan Garg",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=4099da66-7d40-4e68-bf24-e8dd69a2e3da"
   },
@@ -8289,7 +9030,7 @@
     "text": "Straddle and strangle charts help analyze premium decay in real time..",
     "date": "2026-11-17T16:25:26.700Z",
     "version": null,
-    "userName": "Vashu Jatav",
+    "userName": "Vashu Singh",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=8409f1c8-62af-47fb-ab60-d5ce0abd40fb"
   },
@@ -9252,7 +9993,7 @@
     "date": "2026-11-15T05:33:22.322Z",
     "version": "3.20.15",
     "userName": "XYZ XYZ",
-    "thumbsUp": 1,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=2da090bb-c149-435b-92f4-ed3f6dcdc618"
   },
   {
@@ -23422,7 +24163,7 @@
     "date": "2026-10-25T10:27:54.860Z",
     "version": "3.20.13",
     "userName": "Kapil Arora",
-    "thumbsUp": 18,
+    "thumbsUp": 19,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e8117c5b-9f80-4987-9bfb-4dbb73d4b477"
   },
   {
@@ -26359,7 +27100,7 @@
     "text": "nice app",
     "date": "2026-10-15T14:50:43.739Z",
     "version": null,
-    "userName": "Virat Kohli",
+    "userName": "A Google user",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=ea79046c-b04f-4363-8130-372998837e04"
   },
@@ -30182,7 +30923,7 @@
     "date": "2026-10-13T16:08:56.791Z",
     "version": "3.20.12",
     "userName": "Vishal Don",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=f5f1fc47-2f21-462c-bc8b-12ed3042aa7e"
   },
   {
@@ -31872,7 +32613,7 @@
     "date": "2026-10-12T04:39:19.898Z",
     "version": "3.20.9",
     "userName": "hussain kottiyam",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=11e65089-2b11-479d-898c-73532866a8c8"
   },
   {
@@ -39256,7 +39997,7 @@
     "date": "2026-10-02T20:35:04.813Z",
     "version": "3.20.11",
     "userName": "K.Gurumani Yadav",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=86484358-49d9-42a6-973f-fabfc4831090"
   },
   {
@@ -39320,7 +40061,7 @@
     "text": "this app is so nice please use this app and this app is contribution is so good please use this app is so nice and progressing is also nice please use this and try again and again okay bye",
     "date": "2026-10-02T15:38:11.899Z",
     "version": null,
-    "userName": "Samreen Ansari",
+    "userName": "A Google user",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=9ffb111d-7903-4a2e-8441-7ba692a9b2ee"
   },
@@ -41101,7 +41842,7 @@
     "text": "Withdrawal of money is so slow...😴",
     "date": "2026-09-30T15:36:53.747Z",
     "version": "3.20.11",
-    "userName": "Dipess Praddip Patil",
+    "userName": "Dipeess Patil",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=d87732c3-3372-4ae5-a077-a2036f706abb"
   },
@@ -42805,7 +43546,7 @@
     "date": "2026-09-29T08:01:05.891Z",
     "version": "3.20.10",
     "userName": "Mudit Tanwar",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=7658bc6e-a0a0-4868-9de3-c8943e1b52f4"
   },
   {
@@ -43572,7 +44313,7 @@
     "date": "2026-09-28T10:55:26.410Z",
     "version": "3.20.10",
     "userName": "Apu Karmakar",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=e01b02c1-34e0-43eb-a79e-a44e7912341b"
   },
   {
@@ -56039,7 +56780,7 @@
     "date": "2026-09-16T01:54:24.249Z",
     "version": "3.20.8",
     "userName": "Spreading Smiles",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=61d81946-bc5c-4a12-a603-708e0f671711"
   },
   {
@@ -58197,7 +58938,7 @@
     "date": "2026-09-12T15:01:23.158Z",
     "version": null,
     "userName": "Virat",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=030a1c2f-f2fb-46ff-a1aa-1a9cfb37dc69"
   },
   {
@@ -58210,7 +58951,7 @@
     "date": "2026-09-12T14:59:58.930Z",
     "version": null,
     "userName": "Arman Mhya",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=2fb03b49-9ccd-45d1-bdbb-747c0e8fd312"
   },
   {
@@ -58236,7 +58977,7 @@
     "date": "2026-09-12T14:59:16.394Z",
     "version": null,
     "userName": "Asik Khan",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&reviewId=c0dceeea-43bd-4296-bdd8-bdc27717e610"
   },
   {
