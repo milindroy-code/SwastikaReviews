@@ -1,5 +1,31 @@
 [
   {
+    "id": "14869583274",
+    "platform": "ios",
+    "appName": "Fyers",
+    "rating": 5,
+    "title": "Nice app",
+    "text": "Nice app",
+    "date": "2026-12-03T23:15:37-07:00",
+    "version": "3.20.19",
+    "userName": "Ranjitha patil",
+    "thumbsUp": 0,
+    "url": "https://itunes.apple.com/in/review?id=1526652184&type=Purple%20Software"
+  },
+  {
+    "id": "14861015467",
+    "platform": "ios",
+    "appName": "Fyers",
+    "rating": 4,
+    "title": "Requesting one push one email price alerts in the fyres",
+    "text": "Hello Fyers Team ,\n\nStandard price alerts currently only trigger app push notifications and web pop-ups, which are easy to miss. Using Fyers Automate as a workaround isn't scalable for managing multiple price levels on a single stock or across several stocks.\n\nPlease add native email delivery to standard price alerts—sending one push notification and one email to the registered address whenever any alert triggers, similar to Zerodha Kite",
+    "date": "2026-12-01T23:06:15-07:00",
+    "version": "3.20.18",
+    "userName": "saimahesh_56",
+    "thumbsUp": 0,
+    "url": "https://itunes.apple.com/in/review?id=1526652184&type=Purple%20Software"
+  },
+  {
     "id": "14835823564",
     "platform": "ios",
     "appName": "Fyers",
