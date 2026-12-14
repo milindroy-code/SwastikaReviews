@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:59:44.693Z",
+  "generatedAt": "2026-12-14T15:02:27.860Z",
   "llmEnabled": false,
   "apps": [
     {
@@ -16,18 +16,18 @@
       "platforms": [
         {
           "platform": "play",
-          "totalReviews": 1859,
-          "avgRating": 3.61,
+          "totalReviews": 1867,
+          "avgRating": 3.62,
           "avgTextSentiment": 0.637,
           "ratingDistribution": {
             "1": 558,
             "2": 32,
             "3": 57,
             "4": 133,
-            "5": 1079
+            "5": 1087
           },
           "sentimentBuckets": {
-            "positive": 1212,
+            "positive": 1220,
             "neutral": 57,
             "negative": 590
           },
@@ -1442,9 +1442,9 @@
             },
             {
               "period": "2026-12-07",
-              "count": 20,
-              "avgRating": 4.65,
-              "positive": 18,
+              "count": 28,
+              "avgRating": 4.75,
+              "positive": 26,
               "neutral": 1,
               "negative": 1
             }
@@ -1769,27 +1769,27 @@
           "topKeywords": [
             {
               "word": "good",
-              "count": 748
+              "count": 753
             },
             {
               "word": "app",
-              "count": 707
+              "count": 709
             },
             {
               "word": "swastika",
-              "count": 320
+              "count": 321
+            },
+            {
+              "word": "support",
+              "count": 232
             },
             {
               "word": "trading",
               "count": 231
             },
             {
-              "word": "support",
-              "count": 225
-            },
-            {
               "word": "hai",
-              "count": 225
+              "count": 230
             },
             {
               "word": "application",
@@ -1797,7 +1797,7 @@
             },
             {
               "word": "service",
-              "count": 189
+              "count": 192
             },
             {
               "word": "nice",
@@ -1809,7 +1809,7 @@
             },
             {
               "word": "use",
-              "count": 159
+              "count": 161
             },
             {
               "word": "account",
@@ -1861,7 +1861,7 @@
             },
             {
               "word": "charges",
-              "count": 92
+              "count": 93
             },
             {
               "word": "excellent",
@@ -1953,19 +1953,19 @@
           "topPraiseKeywords": [
             {
               "word": "good",
-              "count": 690
+              "count": 695
             },
             {
               "word": "app",
-              "count": 402
+              "count": 404
             },
             {
               "word": "swastika",
-              "count": 238
+              "count": 239
             },
             {
               "word": "support",
-              "count": 184
+              "count": 191
             },
             {
               "word": "trading",
@@ -1984,12 +1984,12 @@
               "count": 136
             },
             {
-              "word": "easy",
+              "word": "service",
               "count": 130
             },
             {
-              "word": "service",
-              "count": 127
+              "word": "easy",
+              "count": 130
             },
             {
               "word": "team",
@@ -1997,7 +1997,7 @@
             },
             {
               "word": "use",
-              "count": 89
+              "count": 91
             },
             {
               "word": "excellent",
@@ -2021,7 +2021,7 @@
             },
             {
               "word": "good app",
-              "count": 64
+              "count": 65
             },
             {
               "word": "user friendly",
@@ -2036,11 +2036,11 @@
             {
               "category": "trading",
               "label": "Trading",
-              "count": 476,
-              "pctOfTotal": 25.6,
+              "count": 477,
+              "pctOfTotal": 25.5,
               "avgRating": 2.82,
               "sentimentBuckets": {
-                "positive": 213,
+                "positive": 214,
                 "neutral": 13,
                 "negative": 250
               },
@@ -2058,11 +2058,11 @@
                   "count": 137
                 },
                 {
-                  "word": "trade",
-                  "count": 130
+                  "word": "hai",
+                  "count": 135
                 },
                 {
-                  "word": "hai",
+                  "word": "trade",
                   "count": 130
                 },
                 {
@@ -2071,22 +2071,22 @@
                 },
                 {
                   "word": "swastika",
-                  "count": 103
+                  "count": 104
                 },
                 {
                   "word": "charges",
-                  "count": 90
+                  "count": 91
                 }
               ]
             },
             {
               "category": "investment",
               "label": "Investment",
-              "count": 118,
-              "pctOfTotal": 6.3,
-              "avgRating": 3.79,
+              "count": 119,
+              "pctOfTotal": 6.4,
+              "avgRating": 3.8,
               "sentimentBuckets": {
-                "positive": 83,
+                "positive": 84,
                 "neutral": 1,
                 "negative": 34
               },
@@ -2101,15 +2101,15 @@
                 },
                 {
                   "word": "investment",
-                  "count": 66
+                  "count": 67
                 },
                 {
                   "word": "good",
-                  "count": 56
+                  "count": 57
                 },
                 {
                   "word": "support",
-                  "count": 28
+                  "count": 29
                 },
                 {
                   "word": "hai",
@@ -2128,34 +2128,34 @@
             {
               "category": "other",
               "label": "Other",
-              "count": 1265,
-              "pctOfTotal": 68,
+              "count": 1271,
+              "pctOfTotal": 68.1,
               "avgRating": 3.9,
               "sentimentBuckets": {
-                "positive": 916,
+                "positive": 922,
                 "neutral": 43,
                 "negative": 306
               },
               "topKeywords": [
                 {
                   "word": "good",
-                  "count": 555
+                  "count": 559
                 },
                 {
                   "word": "app",
-                  "count": 339
+                  "count": 341
                 },
                 {
                   "word": "nice",
                   "count": 142
                 },
                 {
-                  "word": "swastika",
-                  "count": 133
+                  "word": "support",
+                  "count": 136
                 },
                 {
-                  "word": "support",
-                  "count": 131
+                  "word": "swastika",
+                  "count": 133
                 },
                 {
                   "word": "application",
@@ -2163,7 +2163,7 @@
                 },
                 {
                   "word": "service",
-                  "count": 116
+                  "count": 117
                 },
                 {
                   "word": "best",
@@ -4001,16 +4001,16 @@
               "key": "play:1.9.24",
               "platform": "play",
               "version": "1.9.24",
-              "count": 1,
+              "count": 8,
               "avgRating": 5,
               "sentimentBuckets": {
-                "positive": 1,
+                "positive": 8,
                 "neutral": 0,
                 "negative": 0
               },
               "firstSeen": "2026-12-12T08:20:00.868Z",
-              "lastSeen": "2026-12-12T08:20:00.868Z",
-              "deltaVsPrevious": null,
+              "lastSeen": "2026-12-13T15:01:05.486Z",
+              "deltaVsPrevious": 0,
               "isRegression": false
             }
           ],
@@ -4338,9 +4338,9 @@
               },
               {
                 "period": "2026-12",
-                "count": 4,
+                "count": 10,
                 "avgRating": 5,
-                "positive": 4,
+                "positive": 10,
                 "neutral": 0,
                 "negative": 0
               }
@@ -4628,9 +4628,9 @@
               },
               {
                 "period": "2026-12",
-                "count": 2,
-                "avgRating": 3,
-                "positive": 1,
+                "count": 4,
+                "avgRating": 4,
+                "positive": 3,
                 "neutral": 0,
                 "negative": 1
               }
@@ -6000,9 +6000,9 @@
               },
               {
                 "period": "2026-12",
-                "count": 1,
-                "avgRating": 1,
-                "positive": 0,
+                "count": 2,
+                "avgRating": 3,
+                "positive": 1,
                 "neutral": 0,
                 "negative": 1
               }
@@ -6469,6 +6469,118 @@
             ]
           },
           "recentReviews": [
+            {
+              "id": "67256f7f-724a-49ee-bb69-19b490b1f20d",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "Sarathi feature is very active and slbm facilities very useful and extra income generate to my investment so personally use this have and good support",
+              "date": "2026-12-13T15:01:05.486Z",
+              "version": "1.9.24",
+              "userName": "Abhishek Paul",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=67256f7f-724a-49ee-bb69-19b490b1f20d",
+              "category": "investment"
+            },
+            {
+              "id": "eb78c339-e5d2-46b3-96a2-2136eb315a14",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "एसएलबीएम फैसेलिटीज वेरी यूजफुल मीन इन्वेस्टमेंट कॉम इन रेंट पर देखे एक्स्ट्रा इनकम जनरेट करी है",
+              "date": "2026-12-13T14:58:16.149Z",
+              "version": "1.9.24",
+              "userName": "Gourav Dange",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=eb78c339-e5d2-46b3-96a2-2136eb315a14",
+              "category": "other"
+            },
+            {
+              "id": "aa6bece6-014b-4041-b617-82616f8d9224",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "multiples facility slpm facility Hai iske alava Sarathi bhi Apne Ko mil raha hai iske alava rs 20 broke charges mein sari services milati customer service bhi bahut acchi hai aur Bihar service bhi bahut acchi hai isliye work and support Ho jata Hai to Main to swastika ke sath satisfied",
+              "date": "2026-12-13T14:52:26.957Z",
+              "version": "1.9.24",
+              "userName": "Pradumya Bhise",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=aa6bece6-014b-4041-b617-82616f8d9224",
+              "category": "trading"
+            },
+            {
+              "id": "b6a7e26e-43b3-4819-a0de-9145e3a7c85c",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "Sarathi feature is very active and support to my personally recommendations use this app and gain profit",
+              "date": "2026-12-13T14:41:54.420Z",
+              "version": "1.9.24",
+              "userName": "Dipanshu Manker",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b6a7e26e-43b3-4819-a0de-9145e3a7c85c",
+              "category": "other"
+            },
+            {
+              "id": "3276189e-b0c7-4e11-99cb-2ab4237532c6",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "good support and support",
+              "date": "2026-12-13T14:38:37.752Z",
+              "version": "1.9.24",
+              "userName": "Sumit Dange",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3276189e-b0c7-4e11-99cb-2ab4237532c6",
+              "category": "other"
+            },
+            {
+              "id": "a848dece-e1b3-405e-a433-9b051e5d1c6c",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "sarthi is good support",
+              "date": "2026-12-13T08:40:28.831Z",
+              "version": "1.9.24",
+              "userName": "Rahul Gayakwad",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=a848dece-e1b3-405e-a433-9b051e5d1c6c",
+              "category": "other"
+            },
+            {
+              "id": "52cc10d0-8d19-4035-9c2d-01adf3c663d5",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "good service and support artificial is very active",
+              "date": "2026-12-12T16:28:20.210Z",
+              "version": "1.9.24",
+              "userName": "Pranav Kawadkar",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=52cc10d0-8d19-4035-9c2d-01adf3c663d5",
+              "category": "other"
+            },
+            {
+              "id": "c01965cf-b904-433d-97e7-3963c5273283",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "good app sarthi bhot achha he free of cost",
+              "date": "2026-12-12T15:21:35.922Z",
+              "version": null,
+              "userName": "Satyam Yadav",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c01965cf-b904-433d-97e7-3963c5273283",
+              "category": "other"
+            },
             {
               "id": "fa7ecb08-c48c-47f9-aa7e-84b12b80820e",
               "platform": "play",
@@ -7557,7 +7669,7 @@
               "date": "2026-08-18T07:13:46.841Z",
               "version": "1.8.97",
               "userName": "SHAHNAWAZ DANISH",
-              "thumbsUp": 4,
+              "thumbsUp": 5,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b7383374-0bf5-43b1-852d-c5682c974288",
               "category": "trading"
             },
@@ -10556,118 +10668,6 @@
               "thumbsUp": 2,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=d58dc1f3-62c5-4f9d-ae92-5a256f73d1a8",
               "category": "other"
-            },
-            {
-              "id": "cde84de8-090f-45a6-bb50-4b16a53c56ad",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "good 👍",
-              "date": "2025-07-07T05:41:12.684Z",
-              "version": "1.7.99",
-              "userName": "Aakash Sing",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=cde84de8-090f-45a6-bb50-4b16a53c56ad",
-              "category": "other"
-            },
-            {
-              "id": "22ac17ed-2828-451b-b017-bfbe5a6e5c07",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "it's good",
-              "date": "2025-07-02T08:38:28.760Z",
-              "version": "1.7.99",
-              "userName": "Mitesh ukarde",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=22ac17ed-2828-451b-b017-bfbe5a6e5c07",
-              "category": "other"
-            },
-            {
-              "id": "e4f1f662-0460-442b-9665-5c749a466daf",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "worst application ever . can't find help desk and no one is answering over chat and no number is given thry are giving quiz to connect with their team worst of worst for application use and connect to customer service",
-              "date": "2025-07-01T11:21:57.183Z",
-              "version": null,
-              "userName": "Monu Khan",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=e4f1f662-0460-442b-9665-5c749a466daf",
-              "category": "other"
-            },
-            {
-              "id": "0b5a27dc-c574-4988-bd32-9c8f9f547503",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "gooo",
-              "date": "2025-06-30T12:39:49.451Z",
-              "version": "1.7.98",
-              "userName": "Pravin Waghmare",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0b5a27dc-c574-4988-bd32-9c8f9f547503",
-              "category": "other"
-            },
-            {
-              "id": "91895e98-75b4-4b52-bb0a-8766391c9698",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 3,
-              "title": null,
-              "text": "good",
-              "date": "2025-06-30T06:45:09.596Z",
-              "version": "1.7.98",
-              "userName": "Kamal Patel",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=91895e98-75b4-4b52-bb0a-8766391c9698",
-              "category": "other"
-            },
-            {
-              "id": "7b73ca92-4643-4a98-b442-fc3f1026b839",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "very good",
-              "date": "2025-06-30T04:03:12.802Z",
-              "version": "1.7.98",
-              "userName": "narsingh tanwar",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=7b73ca92-4643-4a98-b442-fc3f1026b839",
-              "category": "other"
-            },
-            {
-              "id": "23ab6ebd-9d9c-464a-9274-bfe7fd017451",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "very good",
-              "date": "2025-06-30T03:36:44.243Z",
-              "version": "1.7.98",
-              "userName": "Dipak Roy",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=23ab6ebd-9d9c-464a-9274-bfe7fd017451",
-              "category": "other"
-            },
-            {
-              "id": "d4f9d47c-95b6-4c2f-9373-fbb94b5b3160",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "fraud app and fraud people. all my capital got wipe out. Swastika k staff ko Agar stock market jamta nahi hai toh advice kyo dete h ? very bad experience... don't invest in these types of firms ...",
-              "date": "2025-06-27T10:23:49.750Z",
-              "version": "1.7.96",
-              "userName": "Vaibhav P",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=d4f9d47c-95b6-4c2f-9373-fbb94b5b3160",
-              "category": "investment"
             }
           ]
         },
@@ -14361,7 +14361,7 @@
       ],
       "combined": {
         "platform": "combined",
-        "totalReviews": 1958,
+        "totalReviews": 1966,
         "avgRating": 3.63,
         "avgTextSentiment": 0.619,
         "ratingDistribution": {
@@ -14369,10 +14369,10 @@
           "2": 33,
           "3": 58,
           "4": 145,
-          "5": 1139
+          "5": 1147
         },
         "sentimentBuckets": {
-          "positive": 1284,
+          "positive": 1292,
           "neutral": 58,
           "negative": 616
         },
@@ -15835,9 +15835,9 @@
           },
           {
             "period": "2026-12-07",
-            "count": 22,
-            "avgRating": 4.68,
-            "positive": 20,
+            "count": 30,
+            "avgRating": 4.77,
+            "positive": 28,
             "neutral": 1,
             "negative": 1
           }
@@ -16132,27 +16132,27 @@
         "topKeywords": [
           {
             "word": "good",
-            "count": 814
+            "count": 819
           },
           {
             "word": "app",
-            "count": 792
+            "count": 794
           },
           {
             "word": "swastika",
-            "count": 368
+            "count": 369
+          },
+          {
+            "word": "support",
+            "count": 260
           },
           {
             "word": "trading",
             "count": 254
           },
           {
-            "word": "support",
-            "count": 253
-          },
-          {
             "word": "hai",
-            "count": 231
+            "count": 236
           },
           {
             "word": "application",
@@ -16160,7 +16160,7 @@
           },
           {
             "word": "service",
-            "count": 217
+            "count": 220
           },
           {
             "word": "best",
@@ -16172,7 +16172,7 @@
           },
           {
             "word": "use",
-            "count": 171
+            "count": 173
           },
           {
             "word": "account",
@@ -16208,7 +16208,7 @@
           },
           {
             "word": "charges",
-            "count": 109
+            "count": 110
           },
           {
             "word": "open",
@@ -16227,7 +16227,7 @@
             "count": 102
           },
           {
-            "word": "excellent",
+            "word": "customer",
             "count": 101
           }
         ],
@@ -16316,19 +16316,19 @@
         "topPraiseKeywords": [
           {
             "word": "good",
-            "count": 754
+            "count": 759
           },
           {
             "word": "app",
-            "count": 460
+            "count": 462
           },
           {
             "word": "swastika",
-            "count": 276
+            "count": 277
           },
           {
             "word": "support",
-            "count": 207
+            "count": 214
           },
           {
             "word": "trading",
@@ -16343,12 +16343,12 @@
             "count": 170
           },
           {
-            "word": "application",
-            "count": 149
+            "word": "service",
+            "count": 150
           },
           {
-            "word": "service",
-            "count": 147
+            "word": "application",
+            "count": 149
           },
           {
             "word": "easy",
@@ -16359,12 +16359,12 @@
             "count": 116
           },
           {
-            "word": "excellent",
-            "count": 98
+            "word": "use",
+            "count": 99
           },
           {
-            "word": "use",
-            "count": 97
+            "word": "excellent",
+            "count": 98
           },
           {
             "word": "experience",
@@ -16384,7 +16384,7 @@
           },
           {
             "word": "good app",
-            "count": 75
+            "count": 76
           },
           {
             "word": "user friendly",
@@ -16399,11 +16399,11 @@
           {
             "category": "trading",
             "label": "Trading",
-            "count": 517,
-            "pctOfTotal": 26.4,
+            "count": 518,
+            "pctOfTotal": 26.3,
             "avgRating": 2.87,
             "sentimentBuckets": {
-              "positive": 240,
+              "positive": 241,
               "neutral": 13,
               "negative": 264
             },
@@ -16425,31 +16425,31 @@
                 "count": 147
               },
               {
+                "word": "hai",
+                "count": 137
+              },
+              {
                 "word": "brokerage",
                 "count": 133
               },
               {
-                "word": "hai",
-                "count": 132
-              },
-              {
                 "word": "swastika",
-                "count": 127
+                "count": 128
               },
               {
                 "word": "charges",
-                "count": 107
+                "count": 108
               }
             ]
           },
           {
             "category": "investment",
             "label": "Investment",
-            "count": 129,
+            "count": 130,
             "pctOfTotal": 6.6,
-            "avgRating": 3.88,
+            "avgRating": 3.89,
             "sentimentBuckets": {
-              "positive": 94,
+              "positive": 95,
               "neutral": 1,
               "negative": 34
             },
@@ -16464,15 +16464,15 @@
               },
               {
                 "word": "investment",
-                "count": 73
+                "count": 74
               },
               {
                 "word": "good",
-                "count": 62
+                "count": 63
               },
               {
                 "word": "support",
-                "count": 32
+                "count": 33
               },
               {
                 "word": "hai",
@@ -16491,38 +16491,38 @@
           {
             "category": "other",
             "label": "Other",
-            "count": 1312,
+            "count": 1318,
             "pctOfTotal": 67,
             "avgRating": 3.9,
             "sentimentBuckets": {
-              "positive": 950,
+              "positive": 956,
               "neutral": 44,
               "negative": 318
             },
             "topKeywords": [
               {
                 "word": "good",
-                "count": 592
+                "count": 596
               },
               {
                 "word": "app",
-                "count": 374
+                "count": 376
               },
               {
                 "word": "nice",
                 "count": 148
               },
               {
+                "word": "support",
+                "count": 146
+              },
+              {
                 "word": "swastika",
                 "count": 146
               },
               {
-                "word": "support",
-                "count": 141
-              },
-              {
                 "word": "service",
-                "count": 131
+                "count": 132
               },
               {
                 "word": "application",
@@ -19004,16 +19004,16 @@
             "key": "play:1.9.24",
             "platform": "play",
             "version": "1.9.24",
-            "count": 1,
+            "count": 8,
             "avgRating": 5,
             "sentimentBuckets": {
-              "positive": 1,
+              "positive": 8,
               "neutral": 0,
               "negative": 0
             },
             "firstSeen": "2026-12-12T08:20:00.868Z",
-            "lastSeen": "2026-12-12T08:20:00.868Z",
-            "deltaVsPrevious": null,
+            "lastSeen": "2026-12-13T15:01:05.486Z",
+            "deltaVsPrevious": 0,
             "isRegression": false
           }
         ],
@@ -19357,9 +19357,9 @@
             },
             {
               "period": "2026-12",
-              "count": 4,
+              "count": 10,
               "avgRating": 5,
-              "positive": 4,
+              "positive": 10,
               "neutral": 0,
               "negative": 0
             }
@@ -19655,9 +19655,9 @@
             },
             {
               "period": "2026-12",
-              "count": 2,
-              "avgRating": 3,
-              "positive": 1,
+              "count": 4,
+              "avgRating": 4,
+              "positive": 3,
               "neutral": 0,
               "negative": 1
             }
@@ -21115,9 +21115,9 @@
             },
             {
               "period": "2026-12",
-              "count": 1,
-              "avgRating": 1,
-              "positive": 0,
+              "count": 2,
+              "avgRating": 3,
+              "positive": 1,
               "neutral": 0,
               "negative": 1
             }
@@ -21616,6 +21616,118 @@
           ]
         },
         "recentReviews": [
+          {
+            "id": "67256f7f-724a-49ee-bb69-19b490b1f20d",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "Sarathi feature is very active and slbm facilities very useful and extra income generate to my investment so personally use this have and good support",
+            "date": "2026-12-13T15:01:05.486Z",
+            "version": "1.9.24",
+            "userName": "Abhishek Paul",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=67256f7f-724a-49ee-bb69-19b490b1f20d",
+            "category": "investment"
+          },
+          {
+            "id": "eb78c339-e5d2-46b3-96a2-2136eb315a14",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "एसएलबीएम फैसेलिटीज वेरी यूजफुल मीन इन्वेस्टमेंट कॉम इन रेंट पर देखे एक्स्ट्रा इनकम जनरेट करी है",
+            "date": "2026-12-13T14:58:16.149Z",
+            "version": "1.9.24",
+            "userName": "Gourav Dange",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=eb78c339-e5d2-46b3-96a2-2136eb315a14",
+            "category": "other"
+          },
+          {
+            "id": "aa6bece6-014b-4041-b617-82616f8d9224",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "multiples facility slpm facility Hai iske alava Sarathi bhi Apne Ko mil raha hai iske alava rs 20 broke charges mein sari services milati customer service bhi bahut acchi hai aur Bihar service bhi bahut acchi hai isliye work and support Ho jata Hai to Main to swastika ke sath satisfied",
+            "date": "2026-12-13T14:52:26.957Z",
+            "version": "1.9.24",
+            "userName": "Pradumya Bhise",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=aa6bece6-014b-4041-b617-82616f8d9224",
+            "category": "trading"
+          },
+          {
+            "id": "b6a7e26e-43b3-4819-a0de-9145e3a7c85c",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "Sarathi feature is very active and support to my personally recommendations use this app and gain profit",
+            "date": "2026-12-13T14:41:54.420Z",
+            "version": "1.9.24",
+            "userName": "Dipanshu Manker",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b6a7e26e-43b3-4819-a0de-9145e3a7c85c",
+            "category": "other"
+          },
+          {
+            "id": "3276189e-b0c7-4e11-99cb-2ab4237532c6",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "good support and support",
+            "date": "2026-12-13T14:38:37.752Z",
+            "version": "1.9.24",
+            "userName": "Sumit Dange",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3276189e-b0c7-4e11-99cb-2ab4237532c6",
+            "category": "other"
+          },
+          {
+            "id": "a848dece-e1b3-405e-a433-9b051e5d1c6c",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "sarthi is good support",
+            "date": "2026-12-13T08:40:28.831Z",
+            "version": "1.9.24",
+            "userName": "Rahul Gayakwad",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=a848dece-e1b3-405e-a433-9b051e5d1c6c",
+            "category": "other"
+          },
+          {
+            "id": "52cc10d0-8d19-4035-9c2d-01adf3c663d5",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "good service and support artificial is very active",
+            "date": "2026-12-12T16:28:20.210Z",
+            "version": "1.9.24",
+            "userName": "Pranav Kawadkar",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=52cc10d0-8d19-4035-9c2d-01adf3c663d5",
+            "category": "other"
+          },
+          {
+            "id": "c01965cf-b904-433d-97e7-3963c5273283",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "good app sarthi bhot achha he free of cost",
+            "date": "2026-12-12T15:21:35.922Z",
+            "version": null,
+            "userName": "Satyam Yadav",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c01965cf-b904-433d-97e7-3963c5273283",
+            "category": "other"
+          },
           {
             "id": "fa7ecb08-c48c-47f9-aa7e-84b12b80820e",
             "platform": "play",
@@ -22774,7 +22886,7 @@
             "date": "2026-08-18T07:13:46.841Z",
             "version": "1.8.97",
             "userName": "SHAHNAWAZ DANISH",
-            "thumbsUp": 4,
+            "thumbsUp": 5,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b7383374-0bf5-43b1-852d-c5682c974288",
             "category": "trading"
           },
@@ -25703,118 +25815,6 @@
             "thumbsUp": 6,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c528da7b-5be1-46c3-8f32-12376730361e",
             "category": "trading"
-          },
-          {
-            "id": "b56daebb-e023-44bf-9a04-7cc175cb02c2",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "Paras Dafda IAVS9472 Branch 147, 1st Floor, Orbit Mall, Near C-21 Mall, Vijay Nagar, Scheme 54 PU4, Indore, Madhya Pradesh 452010 Shubham Jain Divya Jain Branch My experience opening a Demat account with Swastika was very bad. Initially, Swastika employees would call and promise full support, and for the first few days, they would provide good trading levels. However, after the Demat account was opened, they caused losses, and no one",
-            "date": "2025-07-24T11:54:37.647Z",
-            "version": "1.7.99",
-            "userName": "Paras",
-            "thumbsUp": 1,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b56daebb-e023-44bf-9a04-7cc175cb02c2",
-            "category": "trading"
-          },
-          {
-            "id": "0a3ea342-5eab-42d2-b618-a3547002674e",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "too slow",
-            "date": "2025-07-23T06:39:34.646Z",
-            "version": "1.8.02",
-            "userName": "chiranjib pal",
-            "thumbsUp": 1,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0a3ea342-5eab-42d2-b618-a3547002674e",
-            "category": "other"
-          },
-          {
-            "id": "bb035c72-7fe2-4981-b796-e36ae68dc0e3",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "Do not fall for their trap. They initially call and tell free algo trading using min. 20 K and after starting trading initially you will get some 1K or 2 K profit. Then suddenly they perform multiple trades( for me more than 120 trades) in the name of algo and tell that the trading charges are more than 12K . And they offer if you buy our plan the charges will be nil. They charged me 26 K for 90 days. And due to their trades I have also lost around 30K. I have to pay credit card bill of 60 K.",
-            "date": "2025-07-22T17:23:50.283Z",
-            "version": "1.8.02",
-            "userName": "Krishna Patil",
-            "thumbsUp": 2,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=bb035c72-7fe2-4981-b796-e36ae68dc0e3",
-            "category": "trading"
-          },
-          {
-            "id": "b14ad850-55d5-40a0-a6dd-a70bac58b22f",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "great 👍",
-            "date": "2025-07-21T17:05:50.214Z",
-            "version": "1.7.92",
-            "userName": "kesavan nair",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b14ad850-55d5-40a0-a6dd-a70bac58b22f",
-            "category": "other"
-          },
-          {
-            "id": "34b78b29-592e-4d1b-aa1c-d56d26971295",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "1. in algo as well as in manual trading tips from them, they have 100% accuracy to loose your capital by 90% in 30 days guaranteed 2. they keep very good track of communication with client: they communicate but don't answer any question or query of client, everyone is passing his/ her responsibility to another one including mgr all are just 3. after several reminders on call and in personal meeting they didn't credit refferal Rs 750 and 20% brokerage as mentioned in their adds on social media",
-            "date": "2025-07-19T04:11:35.934Z",
-            "version": null,
-            "userName": "Yomai International",
-            "thumbsUp": 3,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=34b78b29-592e-4d1b-aa1c-d56d26971295",
-            "category": "trading"
-          },
-          {
-            "id": "0e01c10a-883b-4e2e-b247-6cb3b0d88c54",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "verey nice 👍",
-            "date": "2025-07-18T12:53:25.239Z",
-            "version": null,
-            "userName": "Shatrudhan Kumar",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0e01c10a-883b-4e2e-b247-6cb3b0d88c54",
-            "category": "other"
-          },
-          {
-            "id": "27b42d92-3407-4576-89ed-31429615d5f1",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "useless services.no knowledge about stock and market.staff is depend only on company call which gives 1. to 1.28 or 1.5 %risk reward ratio which means anyway you will loose money",
-            "date": "2025-07-18T12:22:02.471Z",
-            "version": "1.8.02",
-            "userName": "Shantaram Kale",
-            "thumbsUp": 2,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=27b42d92-3407-4576-89ed-31429615d5f1",
-            "category": "other"
-          },
-          {
-            "id": "5a2efa05-0a03-4920-8634-d7e824375614",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "ok",
-            "date": "2025-07-18T08:46:41.518Z",
-            "version": "1.7.93",
-            "userName": "Satish Chandra Sharma",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5a2efa05-0a03-4920-8634-d7e824375614",
-            "category": "other"
           }
         ]
       },
