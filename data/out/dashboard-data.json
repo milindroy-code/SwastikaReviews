@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:02:27.860Z",
+  "generatedAt": "2026-12-15T19:55:30.671Z",
   "llmEnabled": false,
   "apps": [
     {
@@ -16,19 +16,19 @@
       "platforms": [
         {
           "platform": "play",
-          "totalReviews": 1867,
-          "avgRating": 3.62,
-          "avgTextSentiment": 0.637,
+          "totalReviews": 1886,
+          "avgRating": 3.64,
+          "avgTextSentiment": 0.635,
           "ratingDistribution": {
             "1": 558,
             "2": 32,
-            "3": 57,
-            "4": 133,
-            "5": 1087
+            "3": 56,
+            "4": 134,
+            "5": 1106
           },
           "sentimentBuckets": {
-            "positive": 1220,
-            "neutral": 57,
+            "positive": 1240,
+            "neutral": 56,
             "negative": 590
           },
           "weeklyTrend": [
@@ -1442,18 +1442,26 @@
             },
             {
               "period": "2026-12-07",
-              "count": 28,
-              "avgRating": 4.75,
-              "positive": 26,
-              "neutral": 1,
+              "count": 31,
+              "avgRating": 4.84,
+              "positive": 30,
+              "neutral": 0,
               "negative": 1
+            },
+            {
+              "period": "2026-12-14",
+              "count": 16,
+              "avgRating": 4.94,
+              "positive": 16,
+              "neutral": 0,
+              "negative": 0
             }
           ],
           "flags": [
             {
               "period": "2023-07-24",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2023-07-31",
@@ -1468,7 +1476,7 @@
             {
               "period": "2023-08-21",
               "type": "rating_dip",
-              "detail": "avg rating 1.93 vs overall 3.29"
+              "detail": "avg rating 1.93 vs overall 3.30"
             },
             {
               "period": "2023-08-28",
@@ -1478,7 +1486,12 @@
             {
               "period": "2023-08-28",
               "type": "rating_dip",
-              "detail": "avg rating 2.08 vs overall 3.29"
+              "detail": "avg rating 2.08 vs overall 3.30"
+            },
+            {
+              "period": "2023-09-04",
+              "type": "rating_dip",
+              "detail": "avg rating 2.7 vs overall 3.30"
             },
             {
               "period": "2023-09-11",
@@ -1488,7 +1501,7 @@
             {
               "period": "2023-09-11",
               "type": "rating_dip",
-              "detail": "avg rating 2.25 vs overall 3.29"
+              "detail": "avg rating 2.25 vs overall 3.30"
             },
             {
               "period": "2023-09-18",
@@ -1498,12 +1511,12 @@
             {
               "period": "2023-09-18",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2023-10-09",
               "type": "rating_dip",
-              "detail": "avg rating 2.27 vs overall 3.29"
+              "detail": "avg rating 2.27 vs overall 3.30"
             },
             {
               "period": "2023-10-16",
@@ -1518,7 +1531,7 @@
             {
               "period": "2023-11-06",
               "type": "rating_dip",
-              "detail": "avg rating 2.1 vs overall 3.29"
+              "detail": "avg rating 2.1 vs overall 3.30"
             },
             {
               "period": "2023-12-04",
@@ -1528,7 +1541,7 @@
             {
               "period": "2023-12-04",
               "type": "rating_dip",
-              "detail": "avg rating 2.65 vs overall 3.29"
+              "detail": "avg rating 2.65 vs overall 3.30"
             },
             {
               "period": "2023-12-11",
@@ -1538,7 +1551,7 @@
             {
               "period": "2023-12-11",
               "type": "rating_dip",
-              "detail": "avg rating 2.06 vs overall 3.29"
+              "detail": "avg rating 2.06 vs overall 3.30"
             },
             {
               "period": "2023-12-18",
@@ -1548,12 +1561,12 @@
             {
               "period": "2023-12-18",
               "type": "rating_dip",
-              "detail": "avg rating 2.5 vs overall 3.29"
+              "detail": "avg rating 2.5 vs overall 3.30"
             },
             {
               "period": "2024-01-01",
               "type": "rating_dip",
-              "detail": "avg rating 2.33 vs overall 3.29"
+              "detail": "avg rating 2.33 vs overall 3.30"
             },
             {
               "period": "2024-01-15",
@@ -1563,7 +1576,7 @@
             {
               "period": "2024-01-22",
               "type": "rating_dip",
-              "detail": "avg rating 1.89 vs overall 3.29"
+              "detail": "avg rating 1.89 vs overall 3.30"
             },
             {
               "period": "2024-01-29",
@@ -1573,7 +1586,7 @@
             {
               "period": "2024-01-29",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2024-02-05",
@@ -1583,7 +1596,7 @@
             {
               "period": "2024-02-05",
               "type": "rating_dip",
-              "detail": "avg rating 2.18 vs overall 3.29"
+              "detail": "avg rating 2.18 vs overall 3.30"
             },
             {
               "period": "2024-02-12",
@@ -1593,12 +1606,12 @@
             {
               "period": "2024-02-12",
               "type": "rating_dip",
-              "detail": "avg rating 1.8 vs overall 3.29"
+              "detail": "avg rating 1.8 vs overall 3.30"
             },
             {
               "period": "2024-03-11",
               "type": "rating_dip",
-              "detail": "avg rating 2.6 vs overall 3.29"
+              "detail": "avg rating 2.6 vs overall 3.30"
             },
             {
               "period": "2024-03-18",
@@ -1608,7 +1621,7 @@
             {
               "period": "2024-04-01",
               "type": "rating_dip",
-              "detail": "avg rating 2.2 vs overall 3.29"
+              "detail": "avg rating 2.2 vs overall 3.30"
             },
             {
               "period": "2024-05-27",
@@ -1618,7 +1631,7 @@
             {
               "period": "2024-05-27",
               "type": "rating_dip",
-              "detail": "avg rating 2.58 vs overall 3.29"
+              "detail": "avg rating 2.58 vs overall 3.30"
             },
             {
               "period": "2024-06-03",
@@ -1628,7 +1641,7 @@
             {
               "period": "2024-06-03",
               "type": "rating_dip",
-              "detail": "avg rating 2.4 vs overall 3.29"
+              "detail": "avg rating 2.4 vs overall 3.30"
             },
             {
               "period": "2024-06-10",
@@ -1638,7 +1651,7 @@
             {
               "period": "2024-06-24",
               "type": "rating_dip",
-              "detail": "avg rating 1 vs overall 3.29"
+              "detail": "avg rating 1 vs overall 3.30"
             },
             {
               "period": "2024-07-08",
@@ -1648,7 +1661,7 @@
             {
               "period": "2024-07-08",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2024-07-15",
@@ -1658,7 +1671,7 @@
             {
               "period": "2024-07-15",
               "type": "rating_dip",
-              "detail": "avg rating 2.62 vs overall 3.29"
+              "detail": "avg rating 2.62 vs overall 3.30"
             },
             {
               "period": "2024-07-22",
@@ -1668,7 +1681,7 @@
             {
               "period": "2024-07-22",
               "type": "rating_dip",
-              "detail": "avg rating 2.52 vs overall 3.29"
+              "detail": "avg rating 2.52 vs overall 3.30"
             },
             {
               "period": "2024-07-29",
@@ -1678,12 +1691,12 @@
             {
               "period": "2024-07-29",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2024-08-05",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2024-09-16",
@@ -1691,9 +1704,14 @@
               "detail": "10 negative reviews (avg 3.3/week)"
             },
             {
+              "period": "2024-09-30",
+              "type": "rating_dip",
+              "detail": "avg rating 2.7 vs overall 3.30"
+            },
+            {
               "period": "2024-10-21",
               "type": "rating_dip",
-              "detail": "avg rating 2.5 vs overall 3.29"
+              "detail": "avg rating 2.5 vs overall 3.30"
             },
             {
               "period": "2024-12-09",
@@ -1703,85 +1721,85 @@
             {
               "period": "2024-12-09",
               "type": "rating_dip",
-              "detail": "avg rating 2.67 vs overall 3.29"
+              "detail": "avg rating 2.67 vs overall 3.30"
             },
             {
               "period": "2025-02-03",
               "type": "rating_dip",
-              "detail": "avg rating 1 vs overall 3.29"
+              "detail": "avg rating 1 vs overall 3.30"
             },
             {
               "period": "2025-03-10",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2025-06-23",
               "type": "rating_dip",
-              "detail": "avg rating 1.67 vs overall 3.29"
+              "detail": "avg rating 1.67 vs overall 3.30"
             },
             {
               "period": "2025-07-21",
               "type": "rating_dip",
-              "detail": "avg rating 1.8 vs overall 3.29"
+              "detail": "avg rating 1.8 vs overall 3.30"
             },
             {
               "period": "2025-08-18",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2025-11-17",
               "type": "rating_dip",
-              "detail": "avg rating 2 vs overall 3.29"
+              "detail": "avg rating 2 vs overall 3.30"
             },
             {
               "period": "2025-12-01",
               "type": "rating_dip",
-              "detail": "avg rating 1 vs overall 3.29"
+              "detail": "avg rating 1 vs overall 3.30"
             },
             {
               "period": "2026-04-06",
               "type": "rating_dip",
-              "detail": "avg rating 2.33 vs overall 3.29"
+              "detail": "avg rating 2.33 vs overall 3.30"
             },
             {
               "period": "2026-06-22",
               "type": "rating_dip",
-              "detail": "avg rating 2.25 vs overall 3.29"
+              "detail": "avg rating 2.25 vs overall 3.30"
             },
             {
               "period": "2026-07-13",
               "type": "rating_dip",
-              "detail": "avg rating 2.33 vs overall 3.29"
+              "detail": "avg rating 2.33 vs overall 3.30"
             },
             {
               "period": "2026-09-07",
               "type": "rating_dip",
-              "detail": "avg rating 2.25 vs overall 3.29"
+              "detail": "avg rating 2.25 vs overall 3.30"
             },
             {
               "period": "2026-09-14",
               "type": "rating_dip",
-              "detail": "avg rating 2.4 vs overall 3.29"
+              "detail": "avg rating 2.4 vs overall 3.30"
             }
           ],
           "topKeywords": [
             {
               "word": "good",
-              "count": 753
+              "count": 759
             },
             {
               "word": "app",
-              "count": 709
+              "count": 715
             },
             {
               "word": "swastika",
-              "count": 321
+              "count": 330
             },
             {
               "word": "support",
-              "count": 232
+              "count": 233
             },
             {
               "word": "trading",
@@ -1797,39 +1815,39 @@
             },
             {
               "word": "service",
-              "count": 192
+              "count": 193
+            },
+            {
+              "word": "use",
+              "count": 168
             },
             {
               "word": "nice",
-              "count": 167
+              "count": 168
             },
             {
               "word": "best",
               "count": 163
             },
             {
-              "word": "use",
-              "count": 161
-            },
-            {
               "word": "account",
               "count": 158
+            },
+            {
+              "word": "experience",
+              "count": 153
             },
             {
               "word": "trade",
               "count": 148
             },
             {
-              "word": "experience",
-              "count": 142
+              "word": "easy",
+              "count": 141
             },
             {
               "word": "don't",
               "count": 138
-            },
-            {
-              "word": "easy",
-              "count": 134
             },
             {
               "word": "team",
@@ -1853,19 +1871,19 @@
             },
             {
               "word": "platform",
-              "count": 96
+              "count": 97
             },
             {
               "word": "open",
               "count": 95
             },
             {
-              "word": "charges",
+              "word": "excellent",
               "count": 93
             },
             {
-              "word": "excellent",
-              "count": 92
+              "word": "charges",
+              "count": 93
             }
           ],
           "topComplaintKeywords": [
@@ -1953,19 +1971,19 @@
           "topPraiseKeywords": [
             {
               "word": "good",
-              "count": 695
+              "count": 702
             },
             {
               "word": "app",
-              "count": 404
+              "count": 410
             },
             {
               "word": "swastika",
-              "count": 239
+              "count": 248
             },
             {
               "word": "support",
-              "count": 191
+              "count": 192
             },
             {
               "word": "trading",
@@ -1973,11 +1991,15 @@
             },
             {
               "word": "nice",
-              "count": 162
+              "count": 163
             },
             {
               "word": "best",
               "count": 154
+            },
+            {
+              "word": "easy",
+              "count": 137
             },
             {
               "word": "application",
@@ -1985,11 +2007,7 @@
             },
             {
               "word": "service",
-              "count": 130
-            },
-            {
-              "word": "easy",
-              "count": 130
+              "count": 131
             },
             {
               "word": "team",
@@ -1997,19 +2015,23 @@
             },
             {
               "word": "use",
-              "count": 91
+              "count": 98
             },
             {
               "word": "excellent",
-              "count": 89
-            },
-            {
-              "word": "platform",
-              "count": 82
+              "count": 90
             },
             {
               "word": "experience",
-              "count": 75
+              "count": 86
+            },
+            {
+              "word": "platform",
+              "count": 83
+            },
+            {
+              "word": "great",
+              "count": 71
             },
             {
               "word": "friendly",
@@ -2021,15 +2043,11 @@
             },
             {
               "word": "good app",
-              "count": 65
+              "count": 66
             },
             {
               "word": "user friendly",
               "count": 62
-            },
-            {
-              "word": "great",
-              "count": 61
             }
           ],
           "categoryBreakdown": [
@@ -2037,7 +2055,7 @@
               "category": "trading",
               "label": "Trading",
               "count": 477,
-              "pctOfTotal": 25.5,
+              "pctOfTotal": 25.3,
               "avgRating": 2.82,
               "sentimentBuckets": {
                 "positive": 214,
@@ -2083,7 +2101,7 @@
               "category": "investment",
               "label": "Investment",
               "count": 119,
-              "pctOfTotal": 6.4,
+              "pctOfTotal": 6.3,
               "avgRating": 3.8,
               "sentimentBuckets": {
                 "positive": 84,
@@ -2128,34 +2146,34 @@
             {
               "category": "other",
               "label": "Other",
-              "count": 1271,
-              "pctOfTotal": 68.1,
-              "avgRating": 3.9,
+              "count": 1290,
+              "pctOfTotal": 68.4,
+              "avgRating": 3.92,
               "sentimentBuckets": {
-                "positive": 922,
-                "neutral": 43,
+                "positive": 942,
+                "neutral": 42,
                 "negative": 306
               },
               "topKeywords": [
                 {
                   "word": "good",
-                  "count": 559
+                  "count": 565
                 },
                 {
                   "word": "app",
-                  "count": 341
+                  "count": 347
                 },
                 {
                   "word": "nice",
+                  "count": 143
+                },
+                {
+                  "word": "swastika",
                   "count": 142
                 },
                 {
                   "word": "support",
-                  "count": 136
-                },
-                {
-                  "word": "swastika",
-                  "count": 133
+                  "count": 137
                 },
                 {
                   "word": "application",
@@ -2163,7 +2181,7 @@
                 },
                 {
                   "word": "service",
-                  "count": 117
+                  "count": 118
                 },
                 {
                   "word": "best",
@@ -3969,16 +3987,16 @@
               "key": "play:1.9.22",
               "platform": "play",
               "version": "1.9.22",
-              "count": 5,
-              "avgRating": 3.8,
+              "count": 4,
+              "avgRating": 4,
               "sentimentBuckets": {
                 "positive": 3,
-                "neutral": 1,
+                "neutral": 0,
                 "negative": 1
               },
               "firstSeen": "2026-12-10T06:35:11.520Z",
               "lastSeen": "2026-12-12T06:56:22.170Z",
-              "deltaVsPrevious": -0.08,
+              "deltaVsPrevious": null,
               "isRegression": false
             },
             {
@@ -3994,23 +4012,23 @@
               },
               "firstSeen": "2026-12-10T09:46:36.780Z",
               "lastSeen": "2026-12-12T06:44:03.869Z",
-              "deltaVsPrevious": 1.2,
+              "deltaVsPrevious": 1.12,
               "isRegression": false
             },
             {
               "key": "play:1.9.24",
               "platform": "play",
               "version": "1.9.24",
-              "count": 8,
-              "avgRating": 5,
+              "count": 21,
+              "avgRating": 4.95,
               "sentimentBuckets": {
-                "positive": 8,
+                "positive": 21,
                 "neutral": 0,
                 "negative": 0
               },
               "firstSeen": "2026-12-12T08:20:00.868Z",
-              "lastSeen": "2026-12-13T15:01:05.486Z",
-              "deltaVsPrevious": 0,
+              "lastSeen": "2026-12-14T16:49:13.740Z",
+              "deltaVsPrevious": -0.05,
               "isRegression": false
             }
           ],
@@ -4338,9 +4356,9 @@
               },
               {
                 "period": "2026-12",
-                "count": 10,
+                "count": 12,
                 "avgRating": 5,
-                "positive": 10,
+                "positive": 12,
                 "neutral": 0,
                 "negative": 0
               }
@@ -4628,9 +4646,9 @@
               },
               {
                 "period": "2026-12",
-                "count": 4,
-                "avgRating": 4,
-                "positive": 3,
+                "count": 5,
+                "avgRating": 4.2,
+                "positive": 4,
                 "neutral": 0,
                 "negative": 1
               }
@@ -5758,9 +5776,9 @@
               },
               {
                 "period": "2026-12",
-                "count": 5,
+                "count": 12,
                 "avgRating": 5,
-                "positive": 5,
+                "positive": 12,
                 "neutral": 0,
                 "negative": 0
               }
@@ -6470,6 +6488,286 @@
           },
           "recentReviews": [
             {
+              "id": "3e73cc12-2f29-453e-9669-3b6be660a858",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I am having a great experience swastika and Sathi which is very active and useful",
+              "date": "2026-12-14T17:49:11.652Z",
+              "version": null,
+              "userName": "Kaju Mehta",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3e73cc12-2f29-453e-9669-3b6be660a858",
+              "category": "other"
+            },
+            {
+              "id": "720d022a-37f1-489d-80b4-2e8acad8299c",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I have a great experience this article and Sathi picture is very active",
+              "date": "2026-12-14T16:49:13.740Z",
+              "version": "1.9.24",
+              "userName": "Kunnu yadav",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=720d022a-37f1-489d-80b4-2e8acad8299c",
+              "category": "other"
+            },
+            {
+              "id": "5b7b3263-741a-480c-868a-8e8d460263a7",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I am having a great experience with swastika",
+              "date": "2026-12-14T16:46:28.370Z",
+              "version": "1.9.24",
+              "userName": "Rahul Keer",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5b7b3263-741a-480c-868a-8e8d460263a7",
+              "category": "other"
+            },
+            {
+              "id": "c8841d1d-6d50-4656-a013-14d4f31491d4",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I am have a great experience with swastika this app is very useful",
+              "date": "2026-12-14T16:22:46.497Z",
+              "version": null,
+              "userName": "Shankar Kushwah",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c8841d1d-6d50-4656-a013-14d4f31491d4",
+              "category": "other"
+            },
+            {
+              "id": "fa0e459f-29d0-4dd4-8702-bacc000dae85",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I am having a great experience with swastika and artificial is very useful and easily give me traits and gain profit",
+              "date": "2026-12-14T16:13:32.469Z",
+              "version": "1.9.24",
+              "userName": "Abhinay Vishwakarma",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=fa0e459f-29d0-4dd4-8702-bacc000dae85",
+              "category": "other"
+            },
+            {
+              "id": "cf592c6e-224c-4789-89f1-a5f844b3026b",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I am having a great experience with swastika and this app is very useful and very easy to use",
+              "date": "2026-12-14T15:18:39.990Z",
+              "version": null,
+              "userName": "Imrat gour Gour",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=cf592c6e-224c-4789-89f1-a5f844b3026b",
+              "category": "other"
+            },
+            {
+              "id": "1e4b6b42-2662-4f15-8cb5-b77cf7f6248d",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "sarthi bhot achha laga free me calls mil jati he me to achha profit 📈",
+              "date": "2026-12-14T15:06:28.658Z",
+              "version": null,
+              "userName": "Rahul Gour",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=1e4b6b42-2662-4f15-8cb5-b77cf7f6248d",
+              "category": "other"
+            },
+            {
+              "id": "3b9eee2f-f78e-465a-88d5-99d10768175e",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "have a great experience with swastika and easy to use",
+              "date": "2026-12-14T15:01:56.458Z",
+              "version": null,
+              "userName": "Abhishek Gour",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3b9eee2f-f78e-465a-88d5-99d10768175e",
+              "category": "other"
+            },
+            {
+              "id": "79d9b3ac-a4bf-48f9-8ff0-494169a06b6e",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I have a great experience with swastika and this used to very easy",
+              "date": "2026-12-14T14:49:39.644Z",
+              "version": "1.9.24",
+              "userName": "Ravi Nishad",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=79d9b3ac-a4bf-48f9-8ff0-494169a06b6e",
+              "category": "other"
+            },
+            {
+              "id": "af8fdf70-6cca-4357-b014-d0be7bfdeced",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I have a great experience with swastika and easy to use",
+              "date": "2026-12-14T13:43:20.182Z",
+              "version": null,
+              "userName": "Durgesh Patidar",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=af8fdf70-6cca-4357-b014-d0be7bfdeced",
+              "category": "other"
+            },
+            {
+              "id": "64e74c92-8d9a-4a5d-a72c-898ccb02432a",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "I am having a great experience with swastika the app is easy to use",
+              "date": "2026-12-14T13:36:02.102Z",
+              "version": null,
+              "userName": "Priyanshi Tiwari",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=64e74c92-8d9a-4a5d-a72c-898ccb02432a",
+              "category": "other"
+            },
+            {
+              "id": "3837a744-518b-4d93-91ae-932b449a6621",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 4,
+              "title": null,
+              "text": "sarthi good product",
+              "date": "2026-12-14T11:49:31.250Z",
+              "version": "1.9.24",
+              "userName": "Kajal parihar",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3837a744-518b-4d93-91ae-932b449a6621",
+              "category": "other"
+            },
+            {
+              "id": "84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "Sarthi Alert features is good.",
+              "date": "2026-12-14T11:46:20.437Z",
+              "version": "1.9.24",
+              "userName": "Pradum Singh",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
+              "category": "other"
+            },
+            {
+              "id": "c7a86077-2fde-47a0-95c6-e24c4d71c4a5",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "this is a very good and usefull app and sirvices is a very good 👍",
+              "date": "2026-12-14T07:57:16.643Z",
+              "version": "1.9.24",
+              "userName": "Riyans Rawat",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c7a86077-2fde-47a0-95c6-e24c4d71c4a5",
+              "category": "other"
+            },
+            {
+              "id": "997445ef-6d96-43ba-9c91-ae69ad714d96",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "very nice app",
+              "date": "2026-12-14T07:02:03.600Z",
+              "version": "1.9.24",
+              "userName": "Bhagwan Sing",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=997445ef-6d96-43ba-9c91-ae69ad714d96",
+              "category": "other"
+            },
+            {
+              "id": "f75ccd8f-3037-431f-b3e2-876c0802ecd2",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "excellent service and easy to use",
+              "date": "2026-12-14T06:47:10.796Z",
+              "version": "1.9.24",
+              "userName": "Gaming Loverr boy",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=f75ccd8f-3037-431f-b3e2-876c0802ecd2",
+              "category": "other"
+            },
+            {
+              "id": "db7807d9-a909-4232-8882-4b89bc604e11",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "very good app with a simple interface and useful features. Easy to use and a good overall experience.",
+              "date": "2026-12-13T18:01:00.649Z",
+              "version": "1.9.24",
+              "userName": "Omkar Nirmal",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=db7807d9-a909-4232-8882-4b89bc604e11",
+              "category": "other"
+            },
+            {
+              "id": "aaf79cd1-7ae9-488d-b2f9-0740c85a810a",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "good support and sarvice very strong essay use platform",
+              "date": "2026-12-13T16:31:49.582Z",
+              "version": "1.9.24",
+              "userName": "Deepak Patel",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=aaf79cd1-7ae9-488d-b2f9-0740c85a810a",
+              "category": "other"
+            },
+            {
+              "id": "0c70d801-99e1-4966-a47e-0fa588e0b887",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "scalper and slbm facility is very useful",
+              "date": "2026-12-13T16:20:11.579Z",
+              "version": "1.9.24",
+              "userName": "Yogesh Kurmi",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0c70d801-99e1-4966-a47e-0fa588e0b887",
+              "category": "other"
+            },
+            {
+              "id": "c1475519-0211-4b91-9d68-2909115ba7fb",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 5,
+              "title": null,
+              "text": "sarthi bhot achha laga vo bhi free off cost",
+              "date": "2026-12-13T16:16:29.457Z",
+              "version": "1.9.24",
+              "userName": "Ram Kumar",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c1475519-0211-4b91-9d68-2909115ba7fb",
+              "category": "other"
+            },
+            {
               "id": "67256f7f-724a-49ee-bb69-19b490b1f20d",
               "platform": "play",
               "appName": "Swastika Stocks & Investments",
@@ -6778,20 +7076,6 @@
               "category": "trading"
             },
             {
-              "id": "84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 3,
-              "title": null,
-              "text": "Sarthi Alert features is good.",
-              "date": "2026-12-11T14:03:54.790Z",
-              "version": "1.9.22",
-              "userName": "Pradum Singh",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
-              "category": "other"
-            },
-            {
               "id": "f32ea2d9-a888-46b7-9a2e-9015aa62416a",
               "platform": "play",
               "appName": "Swastika Stocks & Investments",
@@ -6955,7 +7239,7 @@
               "date": "2026-11-26T10:43:56.949Z",
               "version": "1.9.20",
               "userName": "pravin dhoble",
-              "thumbsUp": 2,
+              "thumbsUp": 3,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c179e521-474c-4ffd-9b99-29264a499913",
               "category": "trading"
             },
@@ -7179,7 +7463,7 @@
               "date": "2026-10-16T14:30:18.286Z",
               "version": "1.9.14",
               "userName": "vanraj rathod",
-              "thumbsUp": 1,
+              "thumbsUp": 2,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=43d866c8-0ea6-4c20-a47b-12a69bc6dd46",
               "category": "other"
             },
@@ -7277,7 +7561,7 @@
               "date": "2026-10-01T11:48:55.295Z",
               "version": "1.9.8",
               "userName": "Vaishali Chourey",
-              "thumbsUp": 4,
+              "thumbsUp": 5,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5514f320-c672-4540-a128-424b1dbf615d",
               "category": "trading"
             },
@@ -10401,272 +10685,6 @@
               "userName": "Pradeep Joshi",
               "thumbsUp": 0,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3ab6af86-4d3c-4393-8a2e-7d1d447fa213",
-              "category": "other"
-            },
-            {
-              "id": "73b8b90d-68b6-4623-be0d-fc0b904df762",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "Good 👍",
-              "date": "2025-07-30T09:47:38.778Z",
-              "version": null,
-              "userName": "Sandeep Kumar Kumar",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=73b8b90d-68b6-4623-be0d-fc0b904df762",
-              "category": "other"
-            },
-            {
-              "id": "c528da7b-5be1-46c3-8f32-12376730361e",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "worst experience no support and services were given by them in application charts are not opening hidden charges are deducted from trading account in the name of dp if pledge the shares you are not able to unpledge it I am facing lot of problems from them now I am want to close the account...",
-              "date": "2025-07-26T09:00:14.903Z",
-              "version": "1.8.02",
-              "userName": "Neha Jaiswal",
-              "thumbsUp": 6,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c528da7b-5be1-46c3-8f32-12376730361e",
-              "category": "trading"
-            },
-            {
-              "id": "b56daebb-e023-44bf-9a04-7cc175cb02c2",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "Paras Dafda IAVS9472 Branch 147, 1st Floor, Orbit Mall, Near C-21 Mall, Vijay Nagar, Scheme 54 PU4, Indore, Madhya Pradesh 452010 Shubham Jain Divya Jain Branch My experience opening a Demat account with Swastika was very bad. Initially, Swastika employees would call and promise full support, and for the first few days, they would provide good trading levels. However, after the Demat account was opened, they caused losses, and no one",
-              "date": "2025-07-24T11:54:37.647Z",
-              "version": "1.7.99",
-              "userName": "Paras",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b56daebb-e023-44bf-9a04-7cc175cb02c2",
-              "category": "trading"
-            },
-            {
-              "id": "0a3ea342-5eab-42d2-b618-a3547002674e",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "too slow",
-              "date": "2025-07-23T06:39:34.646Z",
-              "version": "1.8.02",
-              "userName": "chiranjib pal",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0a3ea342-5eab-42d2-b618-a3547002674e",
-              "category": "other"
-            },
-            {
-              "id": "bb035c72-7fe2-4981-b796-e36ae68dc0e3",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "Do not fall for their trap. They initially call and tell free algo trading using min. 20 K and after starting trading initially you will get some 1K or 2 K profit. Then suddenly they perform multiple trades( for me more than 120 trades) in the name of algo and tell that the trading charges are more than 12K . And they offer if you buy our plan the charges will be nil. They charged me 26 K for 90 days. And due to their trades I have also lost around 30K. I have to pay credit card bill of 60 K.",
-              "date": "2025-07-22T17:23:50.283Z",
-              "version": "1.8.02",
-              "userName": "Krishna Patil",
-              "thumbsUp": 2,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=bb035c72-7fe2-4981-b796-e36ae68dc0e3",
-              "category": "trading"
-            },
-            {
-              "id": "b14ad850-55d5-40a0-a6dd-a70bac58b22f",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "great 👍",
-              "date": "2025-07-21T17:05:50.214Z",
-              "version": "1.7.92",
-              "userName": "kesavan nair",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b14ad850-55d5-40a0-a6dd-a70bac58b22f",
-              "category": "other"
-            },
-            {
-              "id": "34b78b29-592e-4d1b-aa1c-d56d26971295",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "1. in algo as well as in manual trading tips from them, they have 100% accuracy to loose your capital by 90% in 30 days guaranteed 2. they keep very good track of communication with client: they communicate but don't answer any question or query of client, everyone is passing his/ her responsibility to another one including mgr all are just 3. after several reminders on call and in personal meeting they didn't credit refferal Rs 750 and 20% brokerage as mentioned in their adds on social media",
-              "date": "2025-07-19T04:11:35.934Z",
-              "version": null,
-              "userName": "Yomai International",
-              "thumbsUp": 3,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=34b78b29-592e-4d1b-aa1c-d56d26971295",
-              "category": "trading"
-            },
-            {
-              "id": "0e01c10a-883b-4e2e-b247-6cb3b0d88c54",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "verey nice 👍",
-              "date": "2025-07-18T12:53:25.239Z",
-              "version": null,
-              "userName": "Shatrudhan Kumar",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0e01c10a-883b-4e2e-b247-6cb3b0d88c54",
-              "category": "other"
-            },
-            {
-              "id": "27b42d92-3407-4576-89ed-31429615d5f1",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "useless services.no knowledge about stock and market.staff is depend only on company call which gives 1. to 1.28 or 1.5 %risk reward ratio which means anyway you will loose money",
-              "date": "2025-07-18T12:22:02.471Z",
-              "version": "1.8.02",
-              "userName": "Shantaram Kale",
-              "thumbsUp": 2,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=27b42d92-3407-4576-89ed-31429615d5f1",
-              "category": "other"
-            },
-            {
-              "id": "5a2efa05-0a03-4920-8634-d7e824375614",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "ok",
-              "date": "2025-07-18T08:46:41.518Z",
-              "version": "1.7.93",
-              "userName": "Satish Chandra Sharma",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5a2efa05-0a03-4920-8634-d7e824375614",
-              "category": "other"
-            },
-            {
-              "id": "fa0b76fb-e302-4e2a-b6c4-c3675edafc2c",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "Great 👍 application Greatest researched call amazing 👏 🤩 fabulous wonder. JAI HIND",
-              "date": "2025-07-17T12:03:11.448Z",
-              "version": null,
-              "userName": "King Wasim",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=fa0b76fb-e302-4e2a-b6c4-c3675edafc2c",
-              "category": "other"
-            },
-            {
-              "id": "3cd58e1d-24b3-49d0-999f-c5031e02c244",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "limit order target dalte he to tab jakar target limit prise per exit nahi hota or sl lagate he to usi me bhi exit nahi hota trade reject hokar prise down chala jata he vapash sl prise lagate he tub exit hota he vapash prise aaya but nahi aaya hota to loss to huva tha but jyada ho jata isme account open karna risky he isi madhyam se account mat open karna dusra broker se account open karna loss se bachna he to loss karna he to isme open karna",
-              "date": "2025-07-16T07:22:56.600Z",
-              "version": "1.7.99",
-              "userName": "foram infosys",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3cd58e1d-24b3-49d0-999f-c5031e02c244",
-              "category": "trading"
-            },
-            {
-              "id": "1fb3ca9c-f77b-48f9-8643-85941637f5fc",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 3,
-              "title": null,
-              "text": "note very Very nice",
-              "date": "2025-07-15T09:56:35.980Z",
-              "version": "1.7.99",
-              "userName": "M M SINGH",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=1fb3ca9c-f77b-48f9-8643-85941637f5fc",
-              "category": "other"
-            },
-            {
-              "id": "0cbeec54-35d4-4ffe-ae8b-a6c3e9d56f31",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "great app for trading",
-              "date": "2025-07-15T05:25:30.430Z",
-              "version": "1.7.99",
-              "userName": "Tariq Yatoo",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0cbeec54-35d4-4ffe-ae8b-a6c3e9d56f31",
-              "category": "trading"
-            },
-            {
-              "id": "e260bc7c-16ad-4705-add5-58f5e338cc1e",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "app work he nahi kar Rahi hai",
-              "date": "2025-07-15T00:18:57.473Z",
-              "version": "1.7.99",
-              "userName": "Parveen Kumar Saroj",
-              "thumbsUp": 1,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=e260bc7c-16ad-4705-add5-58f5e338cc1e",
-              "category": "other"
-            },
-            {
-              "id": "7c5be781-f62f-43f8-98e6-ebe0860afba2",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "good",
-              "date": "2025-07-14T04:04:26.640Z",
-              "version": "1.7.99",
-              "userName": "Love status audition",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=7c5be781-f62f-43f8-98e6-ebe0860afba2",
-              "category": "other"
-            },
-            {
-              "id": "428813e8-331f-46d0-b937-82c1c37f82a9",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "easy for all",
-              "date": "2025-07-11T04:11:43.963Z",
-              "version": "1.7.99",
-              "userName": "Hemendra Verma",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=428813e8-331f-46d0-b937-82c1c37f82a9",
-              "category": "other"
-            },
-            {
-              "id": "bf181605-e4fb-4eab-968a-462818182a5f",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 5,
-              "title": null,
-              "text": "congratulations sir im nau claint only bignr 65 eyar jentl man my work is wellding cuting and aairan fabrication work 39 eyars hard worker practise Thenks for *Swastika* menejmant teem and directors namaste M.m singh your account membhr",
-              "date": "2025-07-08T17:27:29.504Z",
-              "version": "1.7.99",
-              "userName": "M M SINGH",
-              "thumbsUp": 0,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=bf181605-e4fb-4eab-968a-462818182a5f",
-              "category": "other"
-            },
-            {
-              "id": "d58dc1f3-62c5-4f9d-ae92-5a256f73d1a8",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "This is fraudulent application and fake Algo system I loss my 19000 ₹ in 20 Days Guys plz don't open swastika's demat account.and don use her algo.",
-              "date": "2025-07-07T11:32:17.792Z",
-              "version": "1.7.99",
-              "userName": "VAIBHAV KARCHE",
-              "thumbsUp": 2,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=d58dc1f3-62c5-4f9d-ae92-5a256f73d1a8",
               "category": "other"
             }
           ]
@@ -14361,19 +14379,19 @@
       ],
       "combined": {
         "platform": "combined",
-        "totalReviews": 1966,
-        "avgRating": 3.63,
-        "avgTextSentiment": 0.619,
+        "totalReviews": 1985,
+        "avgRating": 3.64,
+        "avgTextSentiment": 0.617,
         "ratingDistribution": {
           "1": 583,
           "2": 33,
-          "3": 58,
-          "4": 145,
-          "5": 1147
+          "3": 57,
+          "4": 146,
+          "5": 1166
         },
         "sentimentBuckets": {
-          "positive": 1292,
-          "neutral": 58,
+          "positive": 1312,
+          "neutral": 57,
           "negative": 616
         },
         "weeklyTrend": [
@@ -15835,316 +15853,339 @@
           },
           {
             "period": "2026-12-07",
-            "count": 30,
-            "avgRating": 4.77,
-            "positive": 28,
-            "neutral": 1,
+            "count": 33,
+            "avgRating": 4.85,
+            "positive": 32,
+            "neutral": 0,
             "negative": 1
+          },
+          {
+            "period": "2026-12-14",
+            "count": 16,
+            "avgRating": 4.94,
+            "positive": 16,
+            "neutral": 0,
+            "negative": 0
           }
         ],
         "flags": [
           {
             "period": "2023-07-24",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.30"
+            "detail": "avg rating 2 vs overall 3.31"
           },
           {
             "period": "2023-08-21",
             "type": "negative_spike",
-            "detail": "12 negative reviews (avg 3.4/week)"
+            "detail": "12 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-08-21",
             "type": "rating_dip",
-            "detail": "avg rating 1.87 vs overall 3.30"
+            "detail": "avg rating 1.87 vs overall 3.31"
           },
           {
             "period": "2023-08-28",
             "type": "negative_spike",
-            "detail": "10 negative reviews (avg 3.4/week)"
+            "detail": "10 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-08-28",
             "type": "rating_dip",
-            "detail": "avg rating 2.08 vs overall 3.30"
+            "detail": "avg rating 2.08 vs overall 3.31"
+          },
+          {
+            "period": "2023-09-04",
+            "type": "rating_dip",
+            "detail": "avg rating 2.7 vs overall 3.31"
           },
           {
             "period": "2023-09-11",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-09-11",
             "type": "rating_dip",
-            "detail": "avg rating 2.15 vs overall 3.30"
+            "detail": "avg rating 2.15 vs overall 3.31"
           },
           {
             "period": "2023-09-18",
             "type": "negative_spike",
-            "detail": "13 negative reviews (avg 3.4/week)"
+            "detail": "13 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-09-18",
             "type": "rating_dip",
-            "detail": "avg rating 1.94 vs overall 3.30"
+            "detail": "avg rating 1.94 vs overall 3.31"
           },
           {
             "period": "2023-09-25",
             "type": "rating_dip",
-            "detail": "avg rating 2.6 vs overall 3.30"
+            "detail": "avg rating 2.6 vs overall 3.31"
           },
           {
             "period": "2023-10-09",
             "type": "rating_dip",
-            "detail": "avg rating 2.27 vs overall 3.30"
+            "detail": "avg rating 2.27 vs overall 3.31"
           },
           {
             "period": "2023-10-16",
             "type": "negative_spike",
-            "detail": "11 negative reviews (avg 3.4/week)"
+            "detail": "11 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-11-06",
             "type": "rating_dip",
-            "detail": "avg rating 2.1 vs overall 3.30"
+            "detail": "avg rating 2.1 vs overall 3.31"
           },
           {
             "period": "2023-12-04",
             "type": "negative_spike",
-            "detail": "10 negative reviews (avg 3.4/week)"
+            "detail": "10 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-12-04",
             "type": "rating_dip",
-            "detail": "avg rating 2.65 vs overall 3.30"
+            "detail": "avg rating 2.65 vs overall 3.31"
           },
           {
             "period": "2023-12-11",
             "type": "negative_spike",
-            "detail": "12 negative reviews (avg 3.4/week)"
+            "detail": "12 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-12-11",
             "type": "rating_dip",
-            "detail": "avg rating 2.06 vs overall 3.30"
+            "detail": "avg rating 2.06 vs overall 3.31"
           },
           {
             "period": "2023-12-18",
             "type": "rating_dip",
-            "detail": "avg rating 2.5 vs overall 3.30"
+            "detail": "avg rating 2.5 vs overall 3.31"
           },
           {
             "period": "2024-01-01",
             "type": "rating_dip",
-            "detail": "avg rating 2.33 vs overall 3.30"
+            "detail": "avg rating 2.33 vs overall 3.31"
           },
           {
             "period": "2024-01-22",
             "type": "rating_dip",
-            "detail": "avg rating 1.89 vs overall 3.30"
+            "detail": "avg rating 1.89 vs overall 3.31"
           },
           {
             "period": "2024-01-29",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-01-29",
             "type": "rating_dip",
-            "detail": "avg rating 2.15 vs overall 3.30"
+            "detail": "avg rating 2.15 vs overall 3.31"
           },
           {
             "period": "2024-02-05",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-02-05",
             "type": "rating_dip",
-            "detail": "avg rating 2.08 vs overall 3.30"
+            "detail": "avg rating 2.08 vs overall 3.31"
           },
           {
             "period": "2024-02-12",
             "type": "rating_dip",
-            "detail": "avg rating 1.8 vs overall 3.30"
+            "detail": "avg rating 1.8 vs overall 3.31"
           },
           {
             "period": "2024-03-11",
             "type": "rating_dip",
-            "detail": "avg rating 2.6 vs overall 3.30"
+            "detail": "avg rating 2.6 vs overall 3.31"
           },
           {
             "period": "2024-03-18",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-04-01",
             "type": "rating_dip",
-            "detail": "avg rating 2.2 vs overall 3.30"
+            "detail": "avg rating 2.2 vs overall 3.31"
           },
           {
             "period": "2024-05-27",
             "type": "negative_spike",
-            "detail": "10 negative reviews (avg 3.4/week)"
+            "detail": "10 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-05-27",
+            "type": "rating_dip",
+            "detail": "avg rating 2.7 vs overall 3.31"
           },
           {
             "period": "2024-06-03",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-06-03",
             "type": "rating_dip",
-            "detail": "avg rating 2.4 vs overall 3.30"
+            "detail": "avg rating 2.4 vs overall 3.31"
           },
           {
             "period": "2024-06-10",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-06-24",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.30"
+            "detail": "avg rating 1 vs overall 3.31"
           },
           {
             "period": "2024-07-08",
             "type": "negative_spike",
-            "detail": "10 negative reviews (avg 3.4/week)"
+            "detail": "10 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-07-08",
             "type": "rating_dip",
-            "detail": "avg rating 1.92 vs overall 3.30"
+            "detail": "avg rating 1.92 vs overall 3.31"
           },
           {
             "period": "2024-07-15",
             "type": "rating_dip",
-            "detail": "avg rating 2.62 vs overall 3.30"
+            "detail": "avg rating 2.62 vs overall 3.31"
           },
           {
             "period": "2024-07-22",
             "type": "negative_spike",
-            "detail": "12 negative reviews (avg 3.4/week)"
+            "detail": "12 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-07-22",
             "type": "rating_dip",
-            "detail": "avg rating 2.52 vs overall 3.30"
+            "detail": "avg rating 2.52 vs overall 3.31"
           },
           {
             "period": "2024-07-29",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.30"
+            "detail": "avg rating 2 vs overall 3.31"
           },
           {
             "period": "2024-08-05",
             "type": "rating_dip",
-            "detail": "avg rating 1.67 vs overall 3.30"
+            "detail": "avg rating 1.67 vs overall 3.31"
           },
           {
             "period": "2024-09-16",
             "type": "negative_spike",
-            "detail": "10 negative reviews (avg 3.4/week)"
+            "detail": "10 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-09-30",
+            "type": "rating_dip",
+            "detail": "avg rating 2.7 vs overall 3.31"
           },
           {
             "period": "2024-10-21",
             "type": "rating_dip",
-            "detail": "avg rating 2.5 vs overall 3.30"
+            "detail": "avg rating 2.5 vs overall 3.31"
           },
           {
             "period": "2024-12-09",
             "type": "negative_spike",
-            "detail": "9 negative reviews (avg 3.4/week)"
+            "detail": "9 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-12-09",
             "type": "rating_dip",
-            "detail": "avg rating 2.65 vs overall 3.30"
+            "detail": "avg rating 2.65 vs overall 3.31"
           },
           {
             "period": "2025-02-03",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.30"
+            "detail": "avg rating 1 vs overall 3.31"
           },
           {
             "period": "2025-03-10",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.30"
+            "detail": "avg rating 2 vs overall 3.31"
           },
           {
             "period": "2025-06-23",
             "type": "rating_dip",
-            "detail": "avg rating 1.67 vs overall 3.30"
+            "detail": "avg rating 1.67 vs overall 3.31"
           },
           {
             "period": "2025-07-21",
             "type": "rating_dip",
-            "detail": "avg rating 1.8 vs overall 3.30"
+            "detail": "avg rating 1.8 vs overall 3.31"
           },
           {
             "period": "2025-08-18",
             "type": "rating_dip",
-            "detail": "avg rating 1.75 vs overall 3.30"
+            "detail": "avg rating 1.75 vs overall 3.31"
           },
           {
             "period": "2025-10-20",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.30"
+            "detail": "avg rating 1 vs overall 3.31"
           },
           {
             "period": "2025-11-17",
             "type": "rating_dip",
-            "detail": "avg rating 2 vs overall 3.30"
+            "detail": "avg rating 2 vs overall 3.31"
           },
           {
             "period": "2025-12-01",
             "type": "rating_dip",
-            "detail": "avg rating 1 vs overall 3.30"
+            "detail": "avg rating 1 vs overall 3.31"
           },
           {
             "period": "2026-04-06",
             "type": "rating_dip",
-            "detail": "avg rating 2.33 vs overall 3.30"
+            "detail": "avg rating 2.33 vs overall 3.31"
           },
           {
             "period": "2026-04-27",
             "type": "rating_dip",
-            "detail": "avg rating 2.67 vs overall 3.30"
+            "detail": "avg rating 2.67 vs overall 3.31"
           },
           {
             "period": "2026-06-22",
             "type": "rating_dip",
-            "detail": "avg rating 2.25 vs overall 3.30"
+            "detail": "avg rating 2.25 vs overall 3.31"
           },
           {
             "period": "2026-07-13",
             "type": "rating_dip",
-            "detail": "avg rating 2.33 vs overall 3.30"
+            "detail": "avg rating 2.33 vs overall 3.31"
           },
           {
             "period": "2026-09-14",
             "type": "rating_dip",
-            "detail": "avg rating 2.17 vs overall 3.30"
+            "detail": "avg rating 2.17 vs overall 3.31"
           }
         ],
         "topKeywords": [
           {
             "word": "good",
-            "count": 819
+            "count": 825
           },
           {
             "word": "app",
-            "count": 794
+            "count": 800
           },
           {
             "word": "swastika",
-            "count": 369
+            "count": 378
           },
           {
             "word": "support",
-            "count": 260
+            "count": 261
           },
           {
             "word": "trading",
@@ -16155,40 +16196,40 @@
             "count": 236
           },
           {
-            "word": "application",
+            "word": "service",
             "count": 221
           },
           {
-            "word": "service",
-            "count": 220
+            "word": "application",
+            "count": 221
           },
           {
             "word": "best",
             "count": 186
           },
           {
-            "word": "nice",
-            "count": 175
+            "word": "use",
+            "count": 180
           },
           {
-            "word": "use",
-            "count": 173
+            "word": "nice",
+            "count": 176
           },
           {
             "word": "account",
             "count": 171
           },
           {
+            "word": "experience",
+            "count": 170
+          },
+          {
             "word": "trade",
             "count": 167
           },
           {
-            "word": "experience",
-            "count": 159
-          },
-          {
             "word": "easy",
-            "count": 147
+            "count": 154
           },
           {
             "word": "team",
@@ -16216,19 +16257,19 @@
           },
           {
             "word": "platform",
-            "count": 103
+            "count": 104
           },
           {
             "word": "company",
             "count": 103
           },
           {
-            "word": "worst",
+            "word": "excellent",
             "count": 102
           },
           {
-            "word": "customer",
-            "count": 101
+            "word": "worst",
+            "count": 102
           }
         ],
         "topComplaintKeywords": [
@@ -16316,19 +16357,19 @@
         "topPraiseKeywords": [
           {
             "word": "good",
-            "count": 759
+            "count": 766
           },
           {
             "word": "app",
-            "count": 462
+            "count": 468
           },
           {
             "word": "swastika",
-            "count": 277
+            "count": 286
           },
           {
             "word": "support",
-            "count": 214
+            "count": 215
           },
           {
             "word": "trading",
@@ -16340,10 +16381,14 @@
           },
           {
             "word": "nice",
-            "count": 170
+            "count": 171
           },
           {
             "word": "service",
+            "count": 151
+          },
+          {
+            "word": "easy",
             "count": 150
           },
           {
@@ -16351,48 +16396,44 @@
             "count": 149
           },
           {
-            "word": "easy",
-            "count": 143
-          },
-          {
             "word": "team",
             "count": 116
           },
           {
             "word": "use",
-            "count": 99
-          },
-          {
-            "word": "excellent",
-            "count": 98
+            "count": 106
           },
           {
             "word": "experience",
-            "count": 90
+            "count": 101
+          },
+          {
+            "word": "excellent",
+            "count": 99
           },
           {
             "word": "platform",
-            "count": 88
+            "count": 89
           },
           {
             "word": "friendly",
             "count": 82
           },
           {
-            "word": "user",
+            "word": "great",
             "count": 77
           },
           {
             "word": "good app",
-            "count": 76
+            "count": 77
+          },
+          {
+            "word": "user",
+            "count": 77
           },
           {
             "word": "user friendly",
             "count": 72
-          },
-          {
-            "word": "great",
-            "count": 67
           }
         ],
         "categoryBreakdown": [
@@ -16400,7 +16441,7 @@
             "category": "trading",
             "label": "Trading",
             "count": 518,
-            "pctOfTotal": 26.3,
+            "pctOfTotal": 26.1,
             "avgRating": 2.87,
             "sentimentBuckets": {
               "positive": 241,
@@ -16446,7 +16487,7 @@
             "category": "investment",
             "label": "Investment",
             "count": 130,
-            "pctOfTotal": 6.6,
+            "pctOfTotal": 6.5,
             "avgRating": 3.89,
             "sentimentBuckets": {
               "positive": 95,
@@ -16491,38 +16532,38 @@
           {
             "category": "other",
             "label": "Other",
-            "count": 1318,
-            "pctOfTotal": 67,
-            "avgRating": 3.9,
+            "count": 1337,
+            "pctOfTotal": 67.4,
+            "avgRating": 3.92,
             "sentimentBuckets": {
-              "positive": 956,
-              "neutral": 44,
+              "positive": 976,
+              "neutral": 43,
               "negative": 318
             },
             "topKeywords": [
               {
                 "word": "good",
-                "count": 596
+                "count": 602
               },
               {
                 "word": "app",
-                "count": 376
-              },
-              {
-                "word": "nice",
-                "count": 148
-              },
-              {
-                "word": "support",
-                "count": 146
+                "count": 382
               },
               {
                 "word": "swastika",
-                "count": 146
+                "count": 155
+              },
+              {
+                "word": "nice",
+                "count": 149
+              },
+              {
+                "word": "support",
+                "count": 147
               },
               {
                 "word": "service",
-                "count": 132
+                "count": 133
               },
               {
                 "word": "application",
@@ -18972,16 +19013,16 @@
             "key": "play:1.9.22",
             "platform": "play",
             "version": "1.9.22",
-            "count": 5,
-            "avgRating": 3.8,
+            "count": 4,
+            "avgRating": 4,
             "sentimentBuckets": {
               "positive": 3,
-              "neutral": 1,
+              "neutral": 0,
               "negative": 1
             },
             "firstSeen": "2026-12-10T06:35:11.520Z",
             "lastSeen": "2026-12-12T06:56:22.170Z",
-            "deltaVsPrevious": -0.08,
+            "deltaVsPrevious": null,
             "isRegression": false
           },
           {
@@ -18997,23 +19038,23 @@
             },
             "firstSeen": "2026-12-10T09:46:36.780Z",
             "lastSeen": "2026-12-12T06:44:03.869Z",
-            "deltaVsPrevious": 1.2,
+            "deltaVsPrevious": 1.12,
             "isRegression": false
           },
           {
             "key": "play:1.9.24",
             "platform": "play",
             "version": "1.9.24",
-            "count": 8,
-            "avgRating": 5,
+            "count": 21,
+            "avgRating": 4.95,
             "sentimentBuckets": {
-              "positive": 8,
+              "positive": 21,
               "neutral": 0,
               "negative": 0
             },
             "firstSeen": "2026-12-12T08:20:00.868Z",
-            "lastSeen": "2026-12-13T15:01:05.486Z",
-            "deltaVsPrevious": 0,
+            "lastSeen": "2026-12-14T16:49:13.740Z",
+            "deltaVsPrevious": -0.05,
             "isRegression": false
           }
         ],
@@ -19357,9 +19398,9 @@
             },
             {
               "period": "2026-12",
-              "count": 10,
+              "count": 12,
               "avgRating": 5,
-              "positive": 10,
+              "positive": 12,
               "neutral": 0,
               "negative": 0
             }
@@ -19655,9 +19696,9 @@
             },
             {
               "period": "2026-12",
-              "count": 4,
-              "avgRating": 4,
-              "positive": 3,
+              "count": 5,
+              "avgRating": 4.2,
+              "positive": 4,
               "neutral": 0,
               "negative": 1
             }
@@ -20857,9 +20898,9 @@
             },
             {
               "period": "2026-12",
-              "count": 6,
+              "count": 13,
               "avgRating": 5,
-              "positive": 6,
+              "positive": 13,
               "neutral": 0,
               "negative": 0
             }
@@ -21617,6 +21658,286 @@
         },
         "recentReviews": [
           {
+            "id": "3e73cc12-2f29-453e-9669-3b6be660a858",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I am having a great experience swastika and Sathi which is very active and useful",
+            "date": "2026-12-14T17:49:11.652Z",
+            "version": null,
+            "userName": "Kaju Mehta",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3e73cc12-2f29-453e-9669-3b6be660a858",
+            "category": "other"
+          },
+          {
+            "id": "720d022a-37f1-489d-80b4-2e8acad8299c",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I have a great experience this article and Sathi picture is very active",
+            "date": "2026-12-14T16:49:13.740Z",
+            "version": "1.9.24",
+            "userName": "Kunnu yadav",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=720d022a-37f1-489d-80b4-2e8acad8299c",
+            "category": "other"
+          },
+          {
+            "id": "5b7b3263-741a-480c-868a-8e8d460263a7",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I am having a great experience with swastika",
+            "date": "2026-12-14T16:46:28.370Z",
+            "version": "1.9.24",
+            "userName": "Rahul Keer",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5b7b3263-741a-480c-868a-8e8d460263a7",
+            "category": "other"
+          },
+          {
+            "id": "c8841d1d-6d50-4656-a013-14d4f31491d4",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I am have a great experience with swastika this app is very useful",
+            "date": "2026-12-14T16:22:46.497Z",
+            "version": null,
+            "userName": "Shankar Kushwah",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c8841d1d-6d50-4656-a013-14d4f31491d4",
+            "category": "other"
+          },
+          {
+            "id": "fa0e459f-29d0-4dd4-8702-bacc000dae85",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I am having a great experience with swastika and artificial is very useful and easily give me traits and gain profit",
+            "date": "2026-12-14T16:13:32.469Z",
+            "version": "1.9.24",
+            "userName": "Abhinay Vishwakarma",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=fa0e459f-29d0-4dd4-8702-bacc000dae85",
+            "category": "other"
+          },
+          {
+            "id": "cf592c6e-224c-4789-89f1-a5f844b3026b",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I am having a great experience with swastika and this app is very useful and very easy to use",
+            "date": "2026-12-14T15:18:39.990Z",
+            "version": null,
+            "userName": "Imrat gour Gour",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=cf592c6e-224c-4789-89f1-a5f844b3026b",
+            "category": "other"
+          },
+          {
+            "id": "1e4b6b42-2662-4f15-8cb5-b77cf7f6248d",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "sarthi bhot achha laga free me calls mil jati he me to achha profit 📈",
+            "date": "2026-12-14T15:06:28.658Z",
+            "version": null,
+            "userName": "Rahul Gour",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=1e4b6b42-2662-4f15-8cb5-b77cf7f6248d",
+            "category": "other"
+          },
+          {
+            "id": "3b9eee2f-f78e-465a-88d5-99d10768175e",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "have a great experience with swastika and easy to use",
+            "date": "2026-12-14T15:01:56.458Z",
+            "version": null,
+            "userName": "Abhishek Gour",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3b9eee2f-f78e-465a-88d5-99d10768175e",
+            "category": "other"
+          },
+          {
+            "id": "79d9b3ac-a4bf-48f9-8ff0-494169a06b6e",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I have a great experience with swastika and this used to very easy",
+            "date": "2026-12-14T14:49:39.644Z",
+            "version": "1.9.24",
+            "userName": "Ravi Nishad",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=79d9b3ac-a4bf-48f9-8ff0-494169a06b6e",
+            "category": "other"
+          },
+          {
+            "id": "af8fdf70-6cca-4357-b014-d0be7bfdeced",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I have a great experience with swastika and easy to use",
+            "date": "2026-12-14T13:43:20.182Z",
+            "version": null,
+            "userName": "Durgesh Patidar",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=af8fdf70-6cca-4357-b014-d0be7bfdeced",
+            "category": "other"
+          },
+          {
+            "id": "64e74c92-8d9a-4a5d-a72c-898ccb02432a",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "I am having a great experience with swastika the app is easy to use",
+            "date": "2026-12-14T13:36:02.102Z",
+            "version": null,
+            "userName": "Priyanshi Tiwari",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=64e74c92-8d9a-4a5d-a72c-898ccb02432a",
+            "category": "other"
+          },
+          {
+            "id": "3837a744-518b-4d93-91ae-932b449a6621",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 4,
+            "title": null,
+            "text": "sarthi good product",
+            "date": "2026-12-14T11:49:31.250Z",
+            "version": "1.9.24",
+            "userName": "Kajal parihar",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3837a744-518b-4d93-91ae-932b449a6621",
+            "category": "other"
+          },
+          {
+            "id": "84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "Sarthi Alert features is good.",
+            "date": "2026-12-14T11:46:20.437Z",
+            "version": "1.9.24",
+            "userName": "Pradum Singh",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
+            "category": "other"
+          },
+          {
+            "id": "c7a86077-2fde-47a0-95c6-e24c4d71c4a5",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "this is a very good and usefull app and sirvices is a very good 👍",
+            "date": "2026-12-14T07:57:16.643Z",
+            "version": "1.9.24",
+            "userName": "Riyans Rawat",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c7a86077-2fde-47a0-95c6-e24c4d71c4a5",
+            "category": "other"
+          },
+          {
+            "id": "997445ef-6d96-43ba-9c91-ae69ad714d96",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "very nice app",
+            "date": "2026-12-14T07:02:03.600Z",
+            "version": "1.9.24",
+            "userName": "Bhagwan Sing",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=997445ef-6d96-43ba-9c91-ae69ad714d96",
+            "category": "other"
+          },
+          {
+            "id": "f75ccd8f-3037-431f-b3e2-876c0802ecd2",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "excellent service and easy to use",
+            "date": "2026-12-14T06:47:10.796Z",
+            "version": "1.9.24",
+            "userName": "Gaming Loverr boy",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=f75ccd8f-3037-431f-b3e2-876c0802ecd2",
+            "category": "other"
+          },
+          {
+            "id": "db7807d9-a909-4232-8882-4b89bc604e11",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "very good app with a simple interface and useful features. Easy to use and a good overall experience.",
+            "date": "2026-12-13T18:01:00.649Z",
+            "version": "1.9.24",
+            "userName": "Omkar Nirmal",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=db7807d9-a909-4232-8882-4b89bc604e11",
+            "category": "other"
+          },
+          {
+            "id": "aaf79cd1-7ae9-488d-b2f9-0740c85a810a",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "good support and sarvice very strong essay use platform",
+            "date": "2026-12-13T16:31:49.582Z",
+            "version": "1.9.24",
+            "userName": "Deepak Patel",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=aaf79cd1-7ae9-488d-b2f9-0740c85a810a",
+            "category": "other"
+          },
+          {
+            "id": "0c70d801-99e1-4966-a47e-0fa588e0b887",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "scalper and slbm facility is very useful",
+            "date": "2026-12-13T16:20:11.579Z",
+            "version": "1.9.24",
+            "userName": "Yogesh Kurmi",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=0c70d801-99e1-4966-a47e-0fa588e0b887",
+            "category": "other"
+          },
+          {
+            "id": "c1475519-0211-4b91-9d68-2909115ba7fb",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 5,
+            "title": null,
+            "text": "sarthi bhot achha laga vo bhi free off cost",
+            "date": "2026-12-13T16:16:29.457Z",
+            "version": "1.9.24",
+            "userName": "Ram Kumar",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c1475519-0211-4b91-9d68-2909115ba7fb",
+            "category": "other"
+          },
+          {
             "id": "67256f7f-724a-49ee-bb69-19b490b1f20d",
             "platform": "play",
             "appName": "Swastika Stocks & Investments",
@@ -21925,20 +22246,6 @@
             "category": "trading"
           },
           {
-            "id": "84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 3,
-            "title": null,
-            "text": "Sarthi Alert features is good.",
-            "date": "2026-12-11T14:03:54.790Z",
-            "version": "1.9.22",
-            "userName": "Pradum Singh",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=84aaff2d-4bbe-4cbe-a6b9-150f8968fc37",
-            "category": "other"
-          },
-          {
             "id": "f32ea2d9-a888-46b7-9a2e-9015aa62416a",
             "platform": "play",
             "appName": "Swastika Stocks & Investments",
@@ -22130,7 +22437,7 @@
             "date": "2026-11-26T10:43:56.949Z",
             "version": "1.9.20",
             "userName": "pravin dhoble",
-            "thumbsUp": 2,
+            "thumbsUp": 3,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c179e521-474c-4ffd-9b99-29264a499913",
             "category": "trading"
           },
@@ -22368,7 +22675,7 @@
             "date": "2026-10-16T14:30:18.286Z",
             "version": "1.9.14",
             "userName": "vanraj rathod",
-            "thumbsUp": 1,
+            "thumbsUp": 2,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=43d866c8-0ea6-4c20-a47b-12a69bc6dd46",
             "category": "other"
           },
@@ -22466,7 +22773,7 @@
             "date": "2026-10-01T11:48:55.295Z",
             "version": "1.9.8",
             "userName": "Vaishali Chourey",
-            "thumbsUp": 4,
+            "thumbsUp": 5,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=5514f320-c672-4540-a128-424b1dbf615d",
             "category": "trading"
           },
@@ -25548,272 +25855,6 @@
             "userName": "Bal Singh",
             "thumbsUp": 1,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=19570ab1-93ad-41fd-8a3a-b59aff21effc",
-            "category": "trading"
-          },
-          {
-            "id": "80379834-e6c3-4b84-ad84-abdc597449cb",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "Notifications are less, but always relevant. I get alerts when prices change or new IPO opens. Helpful for busy people. AMRAT PARMAR",
-            "date": "2025-08-08T09:06:42.688Z",
-            "version": "1.8.03",
-            "userName": "Pt. Akhil Triphla",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=80379834-e6c3-4b84-ad84-abdc597449cb",
-            "category": "investment"
-          },
-          {
-            "id": "079335ff-5a55-4d83-b3b2-0722941bdc43",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 4,
-            "title": null,
-            "text": "Helpline and RM both respond quickly-never had to wait long. When I had a funds reversal issue, the RM checked daily and updated me by end of day every time. Even before big IPOs, they call to check if I need any assistance. I feel my funds are secure due to their alertness and care in handling all service requests. Renu Rathour",
-            "date": "2025-08-08T09:04:37.360Z",
-            "version": "1.8.03",
-            "userName": "AKHILESH PRATAP SINGH",
-            "thumbsUp": 5,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=079335ff-5a55-4d83-b3b2-0722941bdc43",
-            "category": "investment"
-          },
-          {
-            "id": "987aadfc-31b3-4c6e-a664-20e8931b92b4",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "The app interface is very intuitive and clean. I particularly appreciate how quick the order placement is; no delays at all. The curated portfolios like “Green Energy” and “India ka Amrit Kaal” helped me find stocks aligned with my values. The charts load smoothly, even on my slower internet. IPO information and application process inside the app are very well organized. Notifications are timely and not overwhelming. Raveena ji has been too helpful in all these working and functioning Smoothly.",
-            "date": "2025-08-08T09:04:12.315Z",
-            "version": "1.8.03",
-            "userName": "Vikas Ingle",
-            "thumbsUp": 1,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=987aadfc-31b3-4c6e-a664-20e8931b92b4",
-            "category": "trading"
-          },
-          {
-            "id": "ff045ac9-51ed-4792-8867-849f48fd9f5b",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 4,
-            "title": null,
-            "text": "मुझे रिसर्च कॉल timely मिल जाती है। Decision लेने में आसानी होती है।",
-            "date": "2025-08-08T09:01:40.715Z",
-            "version": null,
-            "userName": "Abhishek Meena",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=ff045ac9-51ed-4792-8867-849f48fd9f5b",
-            "category": "other"
-          },
-          {
-            "id": "8fb58497-98e0-47a8-af5e-8b11b5d2bf42",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "When my account got locked due to multiple wrong passwords, their helpline quickly reset and verified my identity. They were patient despite me calling multiple times. Later, the RM checked if I could log in smoothly and gave extra tips for security. The guidance covers everything, not just sales.",
-            "date": "2025-08-08T09:01:20.734Z",
-            "version": null,
-            "userName": "Aliakbar Vhora",
-            "thumbsUp": 14,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=8fb58497-98e0-47a8-af5e-8b11b5d2bf42",
-            "category": "other"
-          },
-          {
-            "id": "cbe7db8d-db57-4838-8b97-390f069621f2",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "account open karne keliye muze ravina mam ne swastik app suggest kiya mam muze bahut acche se guide karte hai आईपियो सेक्शन सबसे आसान लगा। सारे नए ऑफर आसानी से मिल जाते हैं। कोई ज्यादा खोजने की जरूरत नहीं। Thank u so much Ravina mam",
-            "date": "2025-08-08T08:59:59.207Z",
-            "version": "1.6.06",
-            "userName": "Tushar Bhondve",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=cbe7db8d-db57-4838-8b97-390f069621f2",
-            "category": "other"
-          },
-          {
-            "id": "64a4eb79-b95f-4384-857f-c0399285a818",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "Services & Support Whenever I don’t understand any step, RM arpit kamandar sends step by step guide on WhatsApp",
-            "date": "2025-08-08T08:48:33.327Z",
-            "version": "1.7.79",
-            "userName": "Aman Gupta",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=64a4eb79-b95f-4384-857f-c0399285a818",
-            "category": "other"
-          },
-          {
-            "id": "2bd87cd7-7c48-484f-8063-599732f83e4d",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "Been using the app for over a year. I like how easy it is to buy and sell, and the curated portfolios offer something for every investor. My RM, Anand, is fantastic – he always checks in and has given some great trading tips. Research emails are detailed and not overwhelming. Overall, a dependable platform.",
-            "date": "2025-08-08T08:42:32.507Z",
-            "version": "1.8.03",
-            "userName": "pratibha thakur",
-            "thumbsUp": 43,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=2bd87cd7-7c48-484f-8063-599732f83e4d",
-            "category": "trading"
-          },
-          {
-            "id": "8df9fe8e-c9d1-4016-a486-defd34d9d3f1",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "रिसर्च कॉल समय पर आते हैं, और हर सलाह के साथ reason भी लिखा रहता है। पिछले महीने की IPO रिपोर्ट ने decision आसान कर दिया। Mutual fund SIP के लिए जो recommendations आईं, उनमे long-term benefit के points भी clear mention थे। मोहल्ले में सब यही research prefer करते हैं, क्योंकि language बिल्कुल आसान है।",
-            "date": "2025-08-08T08:40:17.791Z",
-            "version": "1.8.03",
-            "userName": "Subhash chandar Chandar",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=8df9fe8e-c9d1-4016-a486-defd34d9d3f1",
-            "category": "investment"
-          },
-          {
-            "id": "aecf4350-9960-4fc8-b63c-811d93eef31d",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "The research team emails me weekly summaries that make my tracking simpler.",
-            "date": "2025-08-08T08:39:17.520Z",
-            "version": "1.8.03",
-            "userName": "bindas Boy",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=aecf4350-9960-4fc8-b63c-811d93eef31d",
-            "category": "other"
-          },
-          {
-            "id": "eb049519-b9de-47d2-bf6a-02a333fb9e33",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "I like the easy navigation between investments and portfolio details.",
-            "date": "2025-08-08T08:37:08.978Z",
-            "version": "1.8.03",
-            "userName": "Atharv Atre",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=eb049519-b9de-47d2-bf6a-02a333fb9e33",
-            "category": "investment"
-          },
-          {
-            "id": "867513f5-3807-4011-a627-23edb7572ef6",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "My relationship manager, Ravina always calls back when I need any help. She guided me for account opening and trading basics.Thanku So much Ravina Ji🥰",
-            "date": "2025-08-08T08:34:07.522Z",
-            "version": "1.8.03",
-            "userName": "Dinesh Binjhu",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=867513f5-3807-4011-a627-23edb7572ef6",
-            "category": "trading"
-          },
-          {
-            "id": "f5de4040-5054-4ef2-8689-1e7955f00da2",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "Research report suggestions have been working well. Intraday stock lists are always updated early morning.",
-            "date": "2025-08-08T08:29:33.103Z",
-            "version": "1.8.03",
-            "userName": "Satish Kumar",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=f5de4040-5054-4ef2-8689-1e7955f00da2",
-            "category": "trading"
-          },
-          {
-            "id": "7634b1ad-4827-4745-b688-b6d2ee7c98c7",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "good support provided",
-            "date": "2025-08-06T10:02:56.678Z",
-            "version": "1.8.03",
-            "userName": "Amit Pal",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=7634b1ad-4827-4745-b688-b6d2ee7c98c7",
-            "category": "other"
-          },
-          {
-            "id": "2a8df550-49d4-4c9f-9dc6-1ffd631d2f09",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "Don't use this app they are charging AMC and i didn't used it 295 rupees looting from me stupid app",
-            "date": "2025-08-05T14:42:30.917Z",
-            "version": "1.8.03",
-            "userName": "SuryaNani",
-            "thumbsUp": 2,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=2a8df550-49d4-4c9f-9dc6-1ffd631d2f09",
-            "category": "other"
-          },
-          {
-            "id": "2d84a010-21a7-4fbd-a12a-a5f193e06757",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "worst software,not working properly",
-            "date": "2025-08-05T06:24:07.240Z",
-            "version": "1.8.03",
-            "userName": "abhi singh",
-            "thumbsUp": 1,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=2d84a010-21a7-4fbd-a12a-a5f193e06757",
-            "category": "other"
-          },
-          {
-            "id": "3ab6af86-4d3c-4393-8a2e-7d1d447fa213",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "शानदार....💐",
-            "date": "2025-08-04T07:42:34.612Z",
-            "version": "1.8.03",
-            "userName": "Pradeep Joshi",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=3ab6af86-4d3c-4393-8a2e-7d1d447fa213",
-            "category": "other"
-          },
-          {
-            "id": "73b8b90d-68b6-4623-be0d-fc0b904df762",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "Good 👍",
-            "date": "2025-07-30T09:47:38.778Z",
-            "version": null,
-            "userName": "Sandeep Kumar Kumar",
-            "thumbsUp": 0,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=73b8b90d-68b6-4623-be0d-fc0b904df762",
-            "category": "other"
-          },
-          {
-            "id": "c528da7b-5be1-46c3-8f32-12376730361e",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 1,
-            "title": null,
-            "text": "worst experience no support and services were given by them in application charts are not opening hidden charges are deducted from trading account in the name of dp if pledge the shares you are not able to unpledge it I am facing lot of problems from them now I am want to close the account...",
-            "date": "2025-07-26T09:00:14.903Z",
-            "version": "1.8.02",
-            "userName": "Neha Jaiswal",
-            "thumbsUp": 6,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=c528da7b-5be1-46c3-8f32-12376730361e",
             "category": "trading"
           }
         ]
