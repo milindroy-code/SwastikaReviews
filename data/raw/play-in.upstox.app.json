@@ -1,5 +1,1331 @@
 [
   {
+    "id": "6b64ee19-0925-476d-aee0-4c0d63998128",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Inclusive",
+    "date": "2026-12-20T04:38:26.427Z",
+    "version": null,
+    "userName": "Aquib Khan",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6b64ee19-0925-476d-aee0-4c0d63998128"
+  },
+  {
+    "id": "4dc0744e-b5a5-4a13-89bd-778054fc7f99",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "wow",
+    "date": "2026-12-20T03:04:02.428Z",
+    "version": null,
+    "userName": "Jakir Hussain",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4dc0744e-b5a5-4a13-89bd-778054fc7f99"
+  },
+  {
+    "id": "2c3e74f9-3515-4afd-853f-9f3e5403390c",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "super",
+    "date": "2026-12-20T02:52:34.514Z",
+    "version": "3.41.0",
+    "userName": "Konakaluri devidraju",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2c3e74f9-3515-4afd-853f-9f3e5403390c"
+  },
+  {
+    "id": "040cd5d9-4c37-47b8-8fe0-5c528b2b9651",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Convenient platform for car repairs.",
+    "date": "2026-12-20T02:12:37.150Z",
+    "version": "3.40.1",
+    "userName": "Sneha Kumari",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=040cd5d9-4c37-47b8-8fe0-5c528b2b9651"
+  },
+  {
+    "id": "d499ee9b-ce8f-48c7-b72a-c95268104277",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Exploring different features is quite straightforward..",
+    "date": "2026-12-20T02:09:12.740Z",
+    "version": "3.41.0",
+    "userName": "Payel Ghosh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=d499ee9b-ce8f-48c7-b72a-c95268104277"
+  },
+  {
+    "id": "8fe3889e-40e7-459a-a7d9-155ce9cc5450",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "mast",
+    "date": "2026-12-19T19:38:52.853Z",
+    "version": "3.41.0",
+    "userName": "Sahil Syed",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8fe3889e-40e7-459a-a7d9-155ce9cc5450"
+  },
+  {
+    "id": "de3a913a-2342-494f-b69e-fe678d9ed5c0",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-19T17:12:15.720Z",
+    "version": null,
+    "userName": "Bharat Kannojiya",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=de3a913a-2342-494f-b69e-fe678d9ed5c0"
+  },
+  {
+    "id": "35436fee-549e-466f-ad61-db53e8af069a",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "good app",
+    "date": "2026-12-19T14:29:51.408Z",
+    "version": "3.41.0",
+    "userName": "Jaganpriya Jaganpriya",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=35436fee-549e-466f-ad61-db53e8af069a"
+  },
+  {
+    "id": "76806923-d194-4bc5-8f79-d542956b581e",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Great app",
+    "date": "2026-12-19T13:17:43.915Z",
+    "version": "3.40.1",
+    "userName": "Prince Agarwal",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=76806923-d194-4bc5-8f79-d542956b581e"
+  },
+  {
+    "id": "f18698d3-68b0-4a8f-b4ba-a0e3dce5dc11",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good platform to learn and trade",
+    "date": "2026-12-19T10:51:39.494Z",
+    "version": "3.41.0",
+    "userName": "arun jha",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f18698d3-68b0-4a8f-b4ba-a0e3dce5dc11"
+  },
+  {
+    "id": "04701512-6d9d-403a-a383-6e38079b0ae1",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 2,
+    "title": null,
+    "text": "even if you place a withdrawal request on Friday morning, they will delay payout till next week over the weekend.",
+    "date": "2026-12-19T09:15:22.207Z",
+    "version": null,
+    "userName": "thinkistani",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=04701512-6d9d-403a-a383-6e38079b0ae1"
+  },
+  {
+    "id": "eea32f3d-d166-4026-a5d7-c41ea04ed1e0",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "nise",
+    "date": "2026-12-19T09:08:45.890Z",
+    "version": "3.40.1",
+    "userName": "Amrta Mallick",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=eea32f3d-d166-4026-a5d7-c41ea04ed1e0"
+  },
+  {
+    "id": "48e0a929-0472-4b8b-887b-d81ca63949c3",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "this app was very bad 👎",
+    "date": "2026-12-19T07:32:27.105Z",
+    "version": "3.41.0",
+    "userName": "Siddharth Singh Jodhawat",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=48e0a929-0472-4b8b-887b-d81ca63949c3"
+  },
+  {
+    "id": "407d8574-617b-4cce-a4b2-a3784d10f64c",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good very good excellent",
+    "date": "2026-12-19T05:03:24.360Z",
+    "version": "3.40.1",
+    "userName": "Raja Ali",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=407d8574-617b-4cce-a4b2-a3784d10f64c"
+  },
+  {
+    "id": "3e065f6d-587d-4862-b474-a9bd1ec6c1a2",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "tutu",
+    "date": "2026-12-19T03:42:51.436Z",
+    "version": "3.40.1",
+    "userName": "Rahil Khan boy",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3e065f6d-587d-4862-b474-a9bd1ec6c1a2"
+  },
+  {
+    "id": "10dca3ac-072e-4958-927b-76b085a34270",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "okk okk",
+    "date": "2026-12-18T21:30:10.683Z",
+    "version": null,
+    "userName": "M.vijaya Raju",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=10dca3ac-072e-4958-927b-76b085a34270"
+  },
+  {
+    "id": "8b08ca1e-9dc1-4fe7-8745-e1aac34e4f0e",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Good app",
+    "date": "2026-12-18T18:42:13.375Z",
+    "version": "3.41.0",
+    "userName": "Parthamesh Deche",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8b08ca1e-9dc1-4fe7-8745-e1aac34e4f0e"
+  },
+  {
+    "id": "ac67b4d7-247c-4415-8b14-615ec939fbd3",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "unnecessary Charles Debit Pledge & Unpledge Charges, Jab Aapka Settlement Hi Time Per Nahi Hota Hai, Or Customer Ke Debit Ker Do, Fir Huara Deposit Hai US Per Bhi Intt. Dena Chaiye, Sebi Ko Ye Rule Banana Chaiye",
+    "date": "2026-12-18T17:20:12.715Z",
+    "version": "3.40.1",
+    "userName": "Jagdish Gupta",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ac67b4d7-247c-4415-8b14-615ec939fbd3"
+  },
+  {
+    "id": "21491e9b-1aee-4a36-b7a2-d8df3dc05119",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Instant bank credit every single time",
+    "date": "2026-12-18T16:23:05.680Z",
+    "version": null,
+    "userName": "Saba Shah",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=21491e9b-1aee-4a36-b7a2-d8df3dc05119"
+  },
+  {
+    "id": "495d560c-8a24-41d6-b480-b1b9d82c1feb",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 3,
+    "title": null,
+    "text": "not good",
+    "date": "2026-12-18T10:31:55.219Z",
+    "version": "3.40.1",
+    "userName": "Pijush kanti Singha roy",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=495d560c-8a24-41d6-b480-b1b9d82c1feb"
+  },
+  {
+    "id": "e3c19a12-93bc-4c91-aa21-e64e542cb6be",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "worst update it makes harder sell because of this i lost money. i call customer care many times worst experience list 8 lakhs on single day due to app issue pls don't install this app go for some other guys pls aware i will up load the Screenshot evening later",
+    "date": "2026-12-18T10:03:01.486Z",
+    "version": "3.40.1",
+    "userName": "Lokesh Raj",
+    "thumbsUp": 5,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e3c19a12-93bc-4c91-aa21-e64e542cb6be"
+  },
+  {
+    "id": "376b0669-935a-42f4-9a6d-5c70d18cb433",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "Very bad experience with Upstox! Transaction history is not showing properly, and there is no clarity about my funds. I cancelled my withdrawal 2 days ago, but the money has still not returned. I bought 9 PTC shares for around ₹1,200, but after selling them, only around ₹650 appeared in my funds. Where is my remaining money? Why is there no transparency? This is our hard-earned money, not a game! I am extremely disappointed and cannot recommend Upstox to anyon",
+    "date": "2026-12-18T08:16:47.969Z",
+    "version": "3.40.1",
+    "userName": "Chandan Naik",
+    "thumbsUp": 14,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=376b0669-935a-42f4-9a6d-5c70d18cb433"
+  },
+  {
+    "id": "280c9bca-ff4f-4f81-92fc-142d941786e8",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "Do NOT use this app. If u have a discrepancy in ur trades, you will spend hours dealing with bots. they DO NOT resolve issues esp when one is on day trades. I bought an ITC option at 0.35. On their app, it was showing the buy price as 0.55. I was on chat with a bot and then with a supposed executive for 1+ hour. No resolution. Someone called. No resolution. I was asked to mail their support team despite having given all details on the support chat. No resolution so far. I am pulling money out",
+    "date": "2026-12-18T07:57:26.282Z",
+    "version": "3.40.1",
+    "userName": "Meghna G",
+    "thumbsUp": 25,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=280c9bca-ff4f-4f81-92fc-142d941786e8"
+  },
+  {
+    "id": "f2f400f4-aa4a-4166-8677-7ca7d180b9a4",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
+    "date": "2026-12-18T07:32:03.604Z",
+    "version": "3.40.1",
+    "userName": "Ayush Sharma",
+    "thumbsUp": 15,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f2f400f4-aa4a-4166-8677-7ca7d180b9a4"
+  },
+  {
+    "id": "681728ae-7d52-4067-a05b-8e803dea9587",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "They charged DP 2 times. What is going wrong with upstox. Give my money back.",
+    "date": "2026-12-18T07:03:30.870Z",
+    "version": "3.40.1",
+    "userName": "Subhankar Paul",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=681728ae-7d52-4067-a05b-8e803dea9587"
+  },
+  {
+    "id": "f0c8652a-6093-4297-bb85-29fbb80ffceb",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Great platform for trading and investing overall. However, the referral link often fails or does not track properly. Please add a referral code-based option and fix the link-related issues so referrals work reliably.I opened 3–4 accounts through the referral link, and they were successfully opened and activated, but I did not receive the reward. please fix this problem.",
+    "date": "2026-12-18T06:33:25.609Z",
+    "version": "3.40.1",
+    "userName": "Kamlesh Inakiya",
+    "thumbsUp": 74,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f0c8652a-6093-4297-bb85-29fbb80ffceb"
+  },
+  {
+    "id": "7224aca8-f2dd-4ee5-b4b2-cdc9ab807870",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "it is a harmfull app",
+    "date": "2026-12-18T06:15:13.903Z",
+    "version": null,
+    "userName": "Samir Gorai",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7224aca8-f2dd-4ee5-b4b2-cdc9ab807870"
+  },
+  {
+    "id": "311617c5-99a0-44f6-95de-11a874b5a7e2",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 2,
+    "title": null,
+    "text": "paise minus mein chale jaate Hain",
+    "date": "2026-12-18T06:07:49.903Z",
+    "version": "3.31.3",
+    "userName": "Ravikant Singh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=311617c5-99a0-44f6-95de-11a874b5a7e2"
+  },
+  {
+    "id": "d28f8735-2745-4024-854a-964c095c6079",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "The old Upstox version was much better for trading. GTT and Regular orders were more user-friendly, and setting targets and stop-losses directly in percentage (%) was very convenient. The new version requires manual calculations. Please restore these features or roll back to the old version!",
+    "date": "2026-12-18T05:58:06.357Z",
+    "version": "3.40.1",
+    "userName": "ONEGO ENTERPRISES",
+    "thumbsUp": 38,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=d28f8735-2745-4024-854a-964c095c6079"
+  },
+  {
+    "id": "a9dd900c-856d-43e7-9fa4-710dbc49a410",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "👍",
+    "date": "2026-12-18T05:27:15.342Z",
+    "version": "3.40.1",
+    "userName": "Likith Li",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a9dd900c-856d-43e7-9fa4-710dbc49a410"
+  },
+  {
+    "id": "ac466d05-1239-4f1c-9677-132bff182254",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "nice app with useful features",
+    "date": "2026-12-18T04:03:38.869Z",
+    "version": "3.40.1",
+    "userName": "Pratik Nayak",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ac466d05-1239-4f1c-9677-132bff182254"
+  },
+  {
+    "id": "c4751f85-c9cf-4c5f-9729-0d183de94292",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-18T03:25:10.260Z",
+    "version": "3.40.1",
+    "userName": "ansh db",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c4751f85-c9cf-4c5f-9729-0d183de94292"
+  },
+  {
+    "id": "4b867749-fbdd-4a06-b24e-00ff1018e9f4",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "bahut ghatiya app hai download mat karo referral ke paise bolkar referral Kiya dost ka koi response hi nahin dete aur fir customer care se baat karne per kuchh bhi reason de dete Hain referral ka koi reward nahin dete Maine teenon account open kiye the teenon ka bhi referral reward n ahin diya service to bahut bekar hai please don't open this account upstox",
+    "date": "2026-12-18T02:58:53.195Z",
+    "version": null,
+    "userName": "Shree Shejwal",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4b867749-fbdd-4a06-b24e-00ff1018e9f4"
+  },
+  {
+    "id": "01100545-a963-426e-8af8-d869521ab267",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "sksbsh hai",
+    "date": "2026-12-18T02:43:01.451Z",
+    "version": null,
+    "userName": "Laxman Hantal",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=01100545-a963-426e-8af8-d869521ab267"
+  },
+  {
+    "id": "96c55fd4-d0e1-492e-a3c6-b145ba128f16",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very good app",
+    "date": "2026-12-18T01:52:16.356Z",
+    "version": null,
+    "userName": "Harsh R",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=96c55fd4-d0e1-492e-a3c6-b145ba128f16"
+  },
+  {
+    "id": "092b1280-eb50-4302-bd97-6ead0fe89ebd",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "learn to best",
+    "date": "2026-12-18T01:41:05.214Z",
+    "version": null,
+    "userName": "Shiva Amr",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=092b1280-eb50-4302-bd97-6ead0fe89ebd"
+  },
+  {
+    "id": "86f4872e-d08d-48af-a02d-1124f63fce47",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "ec system",
+    "date": "2026-12-18T00:11:50.806Z",
+    "version": "3.40.1",
+    "userName": "thangam madasamy",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=86f4872e-d08d-48af-a02d-1124f63fce47"
+  },
+  {
+    "id": "ce6f146e-fa04-4979-a0a7-62b4b42fc20d",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "Apps is very good, I would like to request you to please provide the ORB (Opening Range Breakout) indicator on your platform. It would be very helpful for my trading strategy.",
+    "date": "2026-12-17T19:56:26.456Z",
+    "version": "3.40.1",
+    "userName": "Subhajit Bose",
+    "thumbsUp": 31,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ce6f146e-fa04-4979-a0a7-62b4b42fc20d"
+  },
+  {
+    "id": "0f0aaef1-007e-45f3-92cc-1dad6be49759",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good app my my favourite",
+    "date": "2026-12-17T17:47:04.931Z",
+    "version": "3.40.1",
+    "userName": "Rakesh Munda",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0f0aaef1-007e-45f3-92cc-1dad6be49759"
+  },
+  {
+    "id": "28849595-9c7c-4cb0-8ce6-472cd575b137",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "like you",
+    "date": "2026-12-17T17:32:52.889Z",
+    "version": null,
+    "userName": "Madasamy Raja",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=28849595-9c7c-4cb0-8ce6-472cd575b137"
+  },
+  {
+    "id": "160c7b8e-7ef5-4d4e-ab45-656d16d2d452",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "nice app this app is very useful experience",
+    "date": "2026-12-17T17:00:09.153Z",
+    "version": "3.40.1",
+    "userName": "aman mistry",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=160c7b8e-7ef5-4d4e-ab45-656d16d2d452"
+  },
+  {
+    "id": "505d2a61-82ff-48ca-a568-26c84a66291e",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Nice app",
+    "date": "2026-12-17T15:55:20.770Z",
+    "version": null,
+    "userName": "Saikat Mondal",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=505d2a61-82ff-48ca-a568-26c84a66291e"
+  },
+  {
+    "id": "b6c4efa1-f47d-4521-9113-a8f400e128cd",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very nice 👍🙂",
+    "date": "2026-12-17T14:49:23.334Z",
+    "version": "3.40.1",
+    "userName": "Vashu Raikwar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b6c4efa1-f47d-4521-9113-a8f400e128cd"
+  },
+  {
+    "id": "421412ff-ac96-4b89-997a-bac933f00248",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "ekadam achcha hai bhai aankh band karke Bharosa kar sakte hain iske upar",
+    "date": "2026-12-17T14:33:58.640Z",
+    "version": "3.41.0",
+    "userName": "Datta savant",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=421412ff-ac96-4b89-997a-bac933f00248"
+  },
+  {
+    "id": "4184803d-9d13-4c53-84ee-45126ae4a66e",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Better than ny other.",
+    "date": "2026-12-17T13:48:33.340Z",
+    "version": "3.40.1",
+    "userName": "Gopinath Ghosh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4184803d-9d13-4c53-84ee-45126ae4a66e"
+  },
+  {
+    "id": "08ab5885-23d0-48af-b3d6-a0d7dcbeb092",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very good",
+    "date": "2026-12-17T13:15:21.245Z",
+    "version": null,
+    "userName": "Srikirthan Ganta Ganta",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=08ab5885-23d0-48af-b3d6-a0d7dcbeb092"
+  },
+  {
+    "id": "8e854bfa-8203-4dad-8ef4-950daafc9b0d",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "nice 👍",
+    "date": "2026-12-17T08:58:19.530Z",
+    "version": "3.40.1",
+    "userName": "Gulshan Singh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8e854bfa-8203-4dad-8ef4-950daafc9b0d"
+  },
+  {
+    "id": "75c8726f-44eb-47c8-a9f8-a6888243fc88",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "useless app market chart stop working like a still photo scam mentality be careful traders",
+    "date": "2026-12-17T08:26:48.236Z",
+    "version": "3.40.1",
+    "userName": "Tech Zero2top",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=75c8726f-44eb-47c8-a9f8-a6888243fc88"
+  },
+  {
+    "id": "74d4dcf5-c4cf-4b9a-827c-e88287b78ce2",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good app",
+    "date": "2026-12-17T07:52:47.606Z",
+    "version": null,
+    "userName": "Vijay Pandey",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=74d4dcf5-c4cf-4b9a-827c-e88287b78ce2"
+  },
+  {
+    "id": "38f75f96-46c1-4322-859b-c4f1d7880872",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "best",
+    "date": "2026-12-17T06:48:50.817Z",
+    "version": null,
+    "userName": "Rahul Regar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=38f75f96-46c1-4322-859b-c4f1d7880872"
+  },
+  {
+    "id": "4ee2b3d1-ba0c-49cb-ac46-4cbce92816f6",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "overcharging, misinformation and ridiculously high AMC charges across any demat providing applications. The UI keeps getting more confusing with newer updates. They keek deducting new types of charges without any intimation. anyone looking to try upstox, please go for other alternatives like groww Customer support is equally worse here",
+    "date": "2026-12-17T05:59:53.761Z",
+    "version": "3.40.1",
+    "userName": "ashish jain",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4ee2b3d1-ba0c-49cb-ac46-4cbce92816f6"
+  },
+  {
+    "id": "ff09ea93-9475-4eee-a7ef-d7ad86623298",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "worst now a days no proper maintenance",
+    "date": "2026-12-17T05:15:57.898Z",
+    "version": "3.40.1",
+    "userName": "govind kuruva",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ff09ea93-9475-4eee-a7ef-d7ad86623298"
+  },
+  {
+    "id": "2f31ed14-6c2b-4d7c-91d2-7334cf4e24c8",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-17T04:17:24.969Z",
+    "version": "3.40.1",
+    "userName": "Jayesh Rajyaguru",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2f31ed14-6c2b-4d7c-91d2-7334cf4e24c8"
+  },
+  {
+    "id": "17d9666d-8397-4915-967f-3f7d660da962",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "owesome",
+    "date": "2026-12-17T03:42:38.192Z",
+    "version": "3.40.1",
+    "userName": "Jagmohan Nishad",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=17d9666d-8397-4915-967f-3f7d660da962"
+  },
+  {
+    "id": "b97677cc-7954-4900-9b87-a2271144a4eb",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very good",
+    "date": "2026-12-17T03:39:11.460Z",
+    "version": "3.20.0",
+    "userName": "Nideesh N ChandhraKumar",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b97677cc-7954-4900-9b87-a2271144a4eb"
+  },
+  {
+    "id": "2ef924f6-d475-4445-ab4c-1be649eedf22",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very nice",
+    "date": "2026-12-17T03:36:59.817Z",
+    "version": "3.40.1",
+    "userName": "Shoaib Khan",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2ef924f6-d475-4445-ab4c-1be649eedf22"
+  },
+  {
+    "id": "ba4003eb-d674-4c17-ba8b-26f8f2743206",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 2,
+    "title": null,
+    "text": "Please do not keep changing interface design every fortnight. It's difficult to handle the app, yesterday you changed stoploss setting and I incurred losses in bank nifty.",
+    "date": "2026-12-17T03:17:27.436Z",
+    "version": "3.40.1",
+    "userName": "Vibhuti Bansode",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ba4003eb-d674-4c17-ba8b-26f8f2743206"
+  },
+  {
+    "id": "a6521d27-a731-4cd8-83b2-4a94825011d2",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "This app hi waste of money plz don't trade in this app",
+    "date": "2026-12-17T02:26:32.179Z",
+    "version": null,
+    "userName": "Tushar Gaur",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a6521d27-a731-4cd8-83b2-4a94825011d2"
+  },
+  {
+    "id": "79d6faf0-38f5-44dd-822a-41d2fe0a7f60",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "super app",
+    "date": "2026-12-17T01:46:17.378Z",
+    "version": "3.40.1",
+    "userName": "Sai",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=79d6faf0-38f5-44dd-822a-41d2fe0a7f60"
+  },
+  {
+    "id": "9e13c772-9be9-4ed0-a4ec-0dbfe5fe4531",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "this is waste app when you square off not happen another orders were placed due to that I loss 8 lakhs on single day the customer care is not picking phone during that time so be careful u can do trading on other app",
+    "date": "2026-12-16T21:25:49.568Z",
+    "version": "3.40.1",
+    "userName": "Shanthi Gnanasekar",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9e13c772-9be9-4ed0-a4ec-0dbfe5fe4531"
+  },
+  {
+    "id": "b651f3a8-5617-483a-abc9-b5a29b4e851f",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "I love you",
+    "date": "2026-12-16T18:33:55.184Z",
+    "version": null,
+    "userName": "Sabaj Saiyed",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b651f3a8-5617-483a-abc9-b5a29b4e851f"
+  },
+  {
+    "id": "13dd6429-3761-4d58-b139-6f51f8127051",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "wast of time .",
+    "date": "2026-12-16T18:24:33.190Z",
+    "version": "3.41.0",
+    "userName": "Renju Murali",
+    "thumbsUp": 4,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=13dd6429-3761-4d58-b139-6f51f8127051"
+  },
+  {
+    "id": "01ea4ace-b5f5-48cd-9e8b-54cf47e0b838",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-16T17:29:49.125Z",
+    "version": "3.40.1",
+    "userName": "Jayrajsinh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=01ea4ace-b5f5-48cd-9e8b-54cf47e0b838"
+  },
+  {
+    "id": "b64a2f92-4d43-4ac5-a3f9-98fca97994b8",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Nice app",
+    "date": "2026-12-16T15:27:56.666Z",
+    "version": null,
+    "userName": "Chhaya Umar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b64a2f92-4d43-4ac5-a3f9-98fca97994b8"
+  },
+  {
+    "id": "1fa54d93-35a0-4b5f-9595-f0f219ccc9d3",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "Tradingview charts on your Platform r very very OLD pls check FYERS,DHAN & GROW for TRADINGVIEW charts",
+    "date": "2026-12-16T14:56:35.846Z",
+    "version": "3.41.0",
+    "userName": "Mohammed Jamal khan",
+    "thumbsUp": 3,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1fa54d93-35a0-4b5f-9595-f0f219ccc9d3"
+  },
+  {
+    "id": "33d89fa0-6fe6-4229-98e6-789d43bb03d5",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "husen Bhai pijari",
+    "date": "2026-12-16T13:03:54.460Z",
+    "version": "3.40.1",
+    "userName": "Husenbhai Pinjari",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=33d89fa0-6fe6-4229-98e6-789d43bb03d5"
+  },
+  {
+    "id": "9133513f-61be-4a1c-a813-e867458e10bf",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good app",
+    "date": "2026-12-16T12:21:48.870Z",
+    "version": null,
+    "userName": "Ayush kumar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9133513f-61be-4a1c-a813-e867458e10bf"
+  },
+  {
+    "id": "f5396511-e857-40da-b58f-8166bb5b879b",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very good",
+    "date": "2026-12-16T10:59:46.725Z",
+    "version": "3.40.1",
+    "userName": "Vaibhav Thakare",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f5396511-e857-40da-b58f-8166bb5b879b"
+  },
+  {
+    "id": "9f98ddbf-32b3-4aa6-87b3-c08bd59c4761",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "👍😊",
+    "date": "2026-12-16T09:33:00.798Z",
+    "version": "3.40.1",
+    "userName": "Mahesh Yvn",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9f98ddbf-32b3-4aa6-87b3-c08bd59c4761"
+  },
+  {
+    "id": "3a9b3142-8ab7-4487-b81b-41d412734305",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "extremely nice app",
+    "date": "2026-12-16T09:23:38.357Z",
+    "version": "3.40.1",
+    "userName": "Pallavi Nirmal",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3a9b3142-8ab7-4487-b81b-41d412734305"
+  },
+  {
+    "id": "0dc1f4f0-7d13-4cd2-a97c-eb3e31926496",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "nice 👍🙂",
+    "date": "2026-12-16T06:30:33.667Z",
+    "version": "3.40.1",
+    "userName": "Atul Soni",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0dc1f4f0-7d13-4cd2-a97c-eb3e31926496"
+  },
+  {
+    "id": "ae6dcf3c-a609-49b9-a317-4d33eeae2d30",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Nice app",
+    "date": "2026-12-16T06:07:12.742Z",
+    "version": null,
+    "userName": "Usachannel More",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ae6dcf3c-a609-49b9-a317-4d33eeae2d30"
+  },
+  {
+    "id": "721acbe9-9ff4-4bf3-b2c1-ac66ba22d99d",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 2,
+    "title": null,
+    "text": "g yy tygv aa aa",
+    "date": "2026-12-16T06:04:54.140Z",
+    "version": null,
+    "userName": "Nitin Patidar",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=721acbe9-9ff4-4bf3-b2c1-ac66ba22d99d"
+  },
+  {
+    "id": "1bad1a4b-dc80-4423-a965-5296e86cd129",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "😀👌",
+    "date": "2026-12-16T05:44:24.115Z",
+    "version": null,
+    "userName": "FIROJ KHAN",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1bad1a4b-dc80-4423-a965-5296e86cd129"
+  },
+  {
+    "id": "77987226-cd7b-4227-825f-6e1d397a589b",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "After new update in app I have totally confused due to its font is modified very difficult and I lost many trads please don't change font.",
+    "date": "2026-12-16T05:05:10.821Z",
+    "version": "3.40.1",
+    "userName": "Sk Shaikh",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=77987226-cd7b-4227-825f-6e1d397a589b"
+  },
+  {
+    "id": "1cc20fa0-4dbd-4d5d-8cdb-da50c51475e0",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-16T04:54:01.500Z",
+    "version": "3.40.1",
+    "userName": "Nill Giri",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1cc20fa0-4dbd-4d5d-8cdb-da50c51475e0"
+  },
+  {
+    "id": "118389f2-4d0a-4d32-900c-e2f986dd9357",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "excellent app for trading and they are continuously upgrading the app. can you add earning dates in chart",
+    "date": "2026-12-16T03:48:00.616Z",
+    "version": "3.40.1",
+    "userName": "Md Yousuff",
+    "thumbsUp": 4,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=118389f2-4d0a-4d32-900c-e2f986dd9357"
+  },
+  {
+    "id": "4cdac452-ad96-4684-a535-104cd1f4a7a0",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "nice",
+    "date": "2026-12-16T03:27:12.877Z",
+    "version": "3.40.1",
+    "userName": "Prem kumar Reddy",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4cdac452-ad96-4684-a535-104cd1f4a7a0"
+  },
+  {
+    "id": "9b167dfa-5ce3-46d3-ad07-0b3ecfbfc031",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-16T03:06:11.691Z",
+    "version": "3.40.1",
+    "userName": "Divya Tony",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9b167dfa-5ce3-46d3-ad07-0b3ecfbfc031"
+  },
+  {
+    "id": "2d36443a-f02b-4b53-af6a-68ff715895fe",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Couldn't authorise my holdings after the new app update.",
+    "date": "2026-12-16T02:19:37.165Z",
+    "version": "3.40.1",
+    "userName": "Mohammed Saalik Akhtar",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2d36443a-f02b-4b53-af6a-68ff715895fe"
+  },
+  {
+    "id": "0b65006c-1562-43e8-9834-aeee94fee456",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "group apps",
+    "date": "2026-12-15T20:49:39.765Z",
+    "version": null,
+    "userName": "Rana Giri",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0b65006c-1562-43e8-9834-aeee94fee456"
+  },
+  {
+    "id": "cbef17bc-e87c-4e20-81dc-607dd759d75d",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "you made such a integrated app .... I don't know why you guys forgot to add weekly time frame in SCREENER feature.... its intentional or a miss but it should be there ... request developers to include it in next update",
+    "date": "2026-12-15T18:43:41.180Z",
+    "version": "3.40.1",
+    "userName": "Aman",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cbef17bc-e87c-4e20-81dc-607dd759d75d"
+  },
+  {
+    "id": "e78496eb-e9ba-4490-8157-3e91944ae751",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "Best app",
+    "date": "2026-12-15T17:28:20.943Z",
+    "version": null,
+    "userName": "Pallavi Kadam",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e78496eb-e9ba-4490-8157-3e91944ae751"
+  },
+  {
+    "id": "0f40d2d8-2a23-4aa3-97d8-368d5d737a95",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "bad.",
+    "date": "2026-12-15T13:05:22.640Z",
+    "version": null,
+    "userName": "Arshad sh Arshad sh",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0f40d2d8-2a23-4aa3-97d8-368d5d737a95"
+  },
+  {
+    "id": "41ae32d9-a148-4e25-b4e3-995bfc51a581",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "I used to love this app but not anymore. UI is getting more complicated after each update. They had a better order placement screen before but after the recent update it has gotten worse. Planning to shift my capital now. Have already paid more than 15L brokerage in the last 3-4 years and have given feedback multiple times, but seems like their management doesn't pay any heed to the genuine reviewers.",
+    "date": "2026-12-15T09:16:24.280Z",
+    "version": "3.40.1",
+    "userName": "Harpreet Singh",
+    "thumbsUp": 65,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=41ae32d9-a148-4e25-b4e3-995bfc51a581"
+  },
+  {
+    "id": "5168857f-09c6-4710-99d5-72c8048cfe23",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "high charges",
+    "date": "2026-12-15T07:23:25.991Z",
+    "version": "3.40.1",
+    "userName": "Prajyot Basutkar",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5168857f-09c6-4710-99d5-72c8048cfe23"
+  },
+  {
+    "id": "33777946-82b6-4aa9-bd72-f3ad74fc6f49",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "chart is lagging,",
+    "date": "2026-12-15T06:45:56.951Z",
+    "version": "3.40.1",
+    "userName": "Vinay Phule",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=33777946-82b6-4aa9-bd72-f3ad74fc6f49"
+  },
+  {
+    "id": "eb52b68c-6221-4189-a92b-a379bc66ee79",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 4,
+    "title": null,
+    "text": "why changing Oder book in mobile application? previous is much better for Oder place Thanks to upstox team to resolve problem for margin calculation.. Last few days... in new application build strategy fund calculation is not ok for options selling.. please check and upgrade as soon as possible. Overall Good application..but Add One more feature OCO (one cancels other) for tralling stop loss like old upstox application for intraday.. one of good feature.. very poor Customer care services..",
+    "date": "2026-12-15T05:32:34.135Z",
+    "version": "3.40.1",
+    "userName": "Kunjal Kalsaria",
+    "thumbsUp": 178,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=eb52b68c-6221-4189-a92b-a379bc66ee79"
+  },
+  {
+    "id": "dd5050d4-87b9-49fe-a437-fde71dfe6ec4",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "required update every 2 days...",
+    "date": "2026-12-15T04:38:52.102Z",
+    "version": "3.37.0",
+    "userName": "Saurav Pramanik",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=dd5050d4-87b9-49fe-a437-fde71dfe6ec4"
+  },
+  {
+    "id": "cbe5cb87-3645-4d53-9c25-f8bb272b8a9c",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "\"Why do you even push updates without testing? Please tell your team to properly check the app after an update. In the limit price section, it only allows entering one price—it doesn't let me enter a second limit price at all, and the order gets executed directly.\"",
+    "date": "2026-12-15T04:32:26.500Z",
+    "version": "3.40.1",
+    "userName": "Sagar Baitade",
+    "thumbsUp": 39,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cbe5cb87-3645-4d53-9c25-f8bb272b8a9c"
+  },
+  {
+    "id": "9ab8bffc-9260-41b6-bc77-8417ab0bb5cd",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 2,
+    "title": null,
+    "text": "The earlier UI made order placement seamless. I could easily scalp trade using live prices, with lot quantities automatically adjusted to my investment amount. The new UI has made this unnecessarily complicated. Every user thinks differently. Just because your tech team finds it smarter doesn't mean it's user-friendly. Build products around user needs, not the team's assumptions. The earlier experience was far better. Please bring back its simplicity!",
+    "date": "2026-12-15T04:16:13.421Z",
+    "version": "3.40.1",
+    "userName": "Arun Kumar",
+    "thumbsUp": 57,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9ab8bffc-9260-41b6-bc77-8417ab0bb5cd"
+  },
+  {
+    "id": "7e010f08-da72-45c1-9bf0-8c6b3a9df138",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "this is not a friendly app with so many unnecessary options, Grow is far better than this.",
+    "date": "2026-12-14T18:36:34.765Z",
+    "version": "3.40.1",
+    "userName": "Sawan Gaikwad",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7e010f08-da72-45c1-9bf0-8c6b3a9df138"
+  },
+  {
+    "id": "75c8569f-dbe2-4a05-b549-1927cb4517e1",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-14T17:41:31.758Z",
+    "version": "3.40.1",
+    "userName": "Dipika Biswas",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=75c8569f-dbe2-4a05-b549-1927cb4517e1"
+  },
+  {
+    "id": "eaf167b7-0a6a-4512-a074-f36c9d5543b5",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "excellent 👌",
+    "date": "2026-12-14T12:23:57.147Z",
+    "version": "3.40.1",
+    "userName": "Babaraw Ananda warpade",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=eaf167b7-0a6a-4512-a074-f36c9d5543b5"
+  },
+  {
+    "id": "dd5d315d-b8ed-498b-96ff-0e0c14767f2a",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "good",
+    "date": "2026-12-14T10:41:01.650Z",
+    "version": "3.40.1",
+    "userName": "Rakesh Manne",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=dd5d315d-b8ed-498b-96ff-0e0c14767f2a"
+  },
+  {
+    "id": "5aa552f5-e7d1-462a-8973-d0180d2e0d02",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "not good",
+    "date": "2026-12-14T07:53:03.415Z",
+    "version": "3.40.1",
+    "userName": "Hari Tarpe",
+    "thumbsUp": 1,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5aa552f5-e7d1-462a-8973-d0180d2e0d02"
+  },
+  {
+    "id": "cbb8e49b-a243-4df9-955f-93c0801cfac3",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "you don't need to have incoming sms balance, they will send messages on gmail as well thanks you so much for that 😘👌👌👌👌",
+    "date": "2026-12-14T06:56:41.989Z",
+    "version": "3.40.1",
+    "userName": "PRINCE",
+    "thumbsUp": 4,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cbb8e49b-a243-4df9-955f-93c0801cfac3"
+  },
+  {
+    "id": "66703ba4-894b-4753-8dce-d4f7223cf292",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "love it",
+    "date": "2026-12-14T06:38:48.903Z",
+    "version": "3.40.1",
+    "userName": "Abhinav Verma",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=66703ba4-894b-4753-8dce-d4f7223cf292"
+  },
+  {
+    "id": "e17ecde8-3bd8-475f-89cb-af92022c7877",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "very trusted app and easy to transfer money",
+    "date": "2026-12-14T05:13:14.813Z",
+    "version": "3.40.1",
+    "userName": "kavitha lakshmi",
+    "thumbsUp": 2,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e17ecde8-3bd8-475f-89cb-af92022c7877"
+  },
+  {
+    "id": "26145172-e00e-476a-9f97-b56245384895",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "it is a very good app",
+    "date": "2026-12-14T05:05:57.675Z",
+    "version": "3.37.0",
+    "userName": "Biju Kalikot",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=26145172-e00e-476a-9f97-b56245384895"
+  },
+  {
+    "id": "f45b5b7e-bfa8-4e08-8284-dd25c6663ddb",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 1,
+    "title": null,
+    "text": "worst app all the stock suggestion bad I loss my capital in this..",
+    "date": "2026-12-14T04:07:17.729Z",
+    "version": null,
+    "userName": "Samyak Jain",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f45b5b7e-bfa8-4e08-8284-dd25c6663ddb"
+  },
+  {
+    "id": "49993a90-cdea-4d54-9d2c-89a451abb562",
+    "platform": "play",
+    "appName": "Upstox",
+    "rating": 5,
+    "title": null,
+    "text": "super",
+    "date": "2026-12-14T03:33:56.217Z",
+    "version": "3.40.1",
+    "userName": "Aravindh S",
+    "thumbsUp": 0,
+    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=49993a90-cdea-4d54-9d2c-89a451abb562"
+  },
+  {
     "id": "4f1018d8-f77e-4099-9e88-2f38aef12b51",
     "platform": "play",
     "appName": "Upstox",
@@ -9,7 +1335,7 @@
     "date": "2026-12-13T13:01:46.886Z",
     "version": "3.40.1",
     "userName": "Rabindra Kumar Thakur",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4f1018d8-f77e-4099-9e88-2f38aef12b51"
   },
   {
@@ -61,7 +1387,7 @@
     "date": "2026-12-13T06:56:02.646Z",
     "version": "3.40.1",
     "userName": "Niket Mondal",
-    "thumbsUp": 2,
+    "thumbsUp": 78,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=41095ce3-512e-4a38-8385-81e26887dfab"
   },
   {
@@ -74,7 +1400,7 @@
     "date": "2026-12-13T03:25:35.124Z",
     "version": "3.40.1",
     "userName": "maxmumbai1234",
-    "thumbsUp": 18,
+    "thumbsUp": 50,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2ad5d1a2-fe44-4f94-8054-b00f5d6faa19"
   },
   {
@@ -87,7 +1413,7 @@
     "date": "2026-12-12T15:38:09.836Z",
     "version": "3.40.1",
     "userName": "Vinayak Dandin",
-    "thumbsUp": 3,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=26af0845-a51b-4ccf-96d2-7453c644c6cb"
   },
   {
@@ -113,7 +1439,7 @@
     "date": "2026-12-12T08:37:21.432Z",
     "version": "3.40.1",
     "userName": "H G",
-    "thumbsUp": 2,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e3bd868f-3239-44fc-8c52-3c727d527307"
   },
   {
@@ -139,7 +1465,7 @@
     "date": "2026-12-12T03:20:36.150Z",
     "version": null,
     "userName": "King Cob",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1ea3c32e-6845-4fad-9760-55b4e7f4001e"
   },
   {
@@ -269,7 +1595,7 @@
     "date": "2026-12-11T07:21:49.714Z",
     "version": "3.40.1",
     "userName": "Srinivas Munagala",
-    "thumbsUp": 11,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=23cf03c2-eccc-4045-94f1-8ce39c75ce98"
   },
   {
@@ -308,7 +1634,7 @@
     "date": "2026-12-11T04:51:25.673Z",
     "version": "3.40.1",
     "userName": "DEEPAK BHARDWAJ",
-    "thumbsUp": 3,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0b3587e8-5b08-4853-89f9-ec8ea219aec3"
   },
   {
@@ -347,7 +1673,7 @@
     "date": "2026-12-10T16:47:44.476Z",
     "version": "3.40.1",
     "userName": "Krishna Srivastav",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cae40335-5e06-4934-97e8-3b6bb8fca717"
   },
   {
@@ -373,7 +1699,7 @@
     "date": "2026-12-10T10:41:44.710Z",
     "version": "3.40.1",
     "userName": "Gajendra Singh",
-    "thumbsUp": 93,
+    "thumbsUp": 144,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a84b5715-99b8-49b4-8040-c8183ff463e3"
   },
   {
@@ -412,7 +1738,7 @@
     "date": "2026-12-10T08:45:37.800Z",
     "version": "3.40.1",
     "userName": "Surjit Gill",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c4ae9b42-889c-451f-99d3-ac4eb243e0ba"
   },
   {
@@ -425,7 +1751,7 @@
     "date": "2026-12-10T08:12:47.200Z",
     "version": "3.40.1",
     "userName": "Bharat Paliwal",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e3e63c63-593f-4ef5-936f-6b2ccf93085a"
   },
   {
@@ -490,7 +1816,7 @@
     "date": "2026-12-10T04:04:49.503Z",
     "version": "3.40.1",
     "userName": "Renjith KR",
-    "thumbsUp": 1,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6d5272cd-8eef-4f04-8a3b-2684f59585b2"
   },
   {
@@ -529,7 +1855,7 @@
     "date": "2026-12-10T01:45:45.835Z",
     "version": "3.40.1",
     "userName": "Deepak kumar Sahu",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=471b909f-ea6c-426d-9638-41f5b4db9570"
   },
   {
@@ -555,7 +1881,7 @@
     "date": "2026-12-09T14:57:28.578Z",
     "version": "2.26.0",
     "userName": "Nishant Kumar",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=df11d2a8-42f3-408e-afdd-0ce70a9d8299"
   },
   {
@@ -594,7 +1920,7 @@
     "date": "2026-12-09T14:05:40.231Z",
     "version": "3.40.1",
     "userName": "Dhanajirao Patil",
-    "thumbsUp": 78,
+    "thumbsUp": 108,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=07d3a777-2831-4467-8049-a3228d6f9bd6"
   },
   {
@@ -607,7 +1933,7 @@
     "date": "2026-12-09T06:51:58.567Z",
     "version": "3.40.0",
     "userName": "Nikhil (Nik)",
-    "thumbsUp": 0,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=61bba6c5-8c18-4b9d-bd94-cc36302f5d4b"
   },
   {
@@ -633,7 +1959,7 @@
     "date": "2026-12-09T04:09:26.701Z",
     "version": "3.40.1",
     "userName": "Karan Mali",
-    "thumbsUp": 6,
+    "thumbsUp": 7,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=bde1d155-7c00-4d81-9cc8-4358b15e0953"
   },
   {
@@ -646,7 +1972,7 @@
     "date": "2026-12-08T14:02:34.648Z",
     "version": "3.40.1",
     "userName": "chaitanya kumar",
-    "thumbsUp": 81,
+    "thumbsUp": 115,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1983ec90-6ef4-47c5-beac-bd82aa5c0436"
   },
   {
@@ -698,7 +2024,7 @@
     "date": "2026-12-08T09:17:17.215Z",
     "version": "3.40.1",
     "userName": "Shreyas Bhalodia",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=06fffdb7-b2fa-4eec-92a0-f830601345c6"
   },
   {
@@ -724,7 +2050,7 @@
     "date": "2026-12-08T06:32:16.400Z",
     "version": "3.40.1",
     "userName": "D DN",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=40438201-c8ab-4d69-a629-b8e368661cbd"
   },
   {
@@ -737,7 +2063,7 @@
     "date": "2026-12-08T06:03:38.999Z",
     "version": "3.40.1",
     "userName": "HIROO",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=853413b0-82c4-48ce-aed7-d94afda871bd"
   },
   {
@@ -750,7 +2076,7 @@
     "date": "2026-12-08T06:01:24.922Z",
     "version": "3.40.1",
     "userName": "Batthula Venkatesh",
-    "thumbsUp": 5,
+    "thumbsUp": 6,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f36fc3a2-fada-44e5-94bc-b58d3372c880"
   },
   {
@@ -763,7 +2089,7 @@
     "date": "2026-12-08T04:41:20.686Z",
     "version": "3.40.1",
     "userName": "Ganesh Kohinkar",
-    "thumbsUp": 74,
+    "thumbsUp": 77,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7bf42b0c-b706-47a0-adba-e52c6f16dfba"
   },
   {
@@ -815,7 +2141,7 @@
     "date": "2026-12-07T19:43:42.920Z",
     "version": "3.40.1",
     "userName": "Manish",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=292567aa-1f2a-430c-a4d6-6354f97e876a"
   },
   {
@@ -867,7 +2193,7 @@
     "date": "2026-12-07T10:21:07.389Z",
     "version": "3.40.1",
     "userName": "Adith Cariappa",
-    "thumbsUp": 63,
+    "thumbsUp": 65,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b837f416-e37e-4a4f-b008-a2423f8f9108"
   },
   {
@@ -932,7 +2258,7 @@
     "date": "2026-12-07T05:10:55.583Z",
     "version": "3.40.1",
     "userName": "Nitesh Vishwakarma",
-    "thumbsUp": 11,
+    "thumbsUp": 12,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ea214805-af31-4b8c-bd50-c73552a65cd1"
   },
   {
@@ -1049,7 +2375,7 @@
     "date": "2026-12-05T16:42:13.340Z",
     "version": "3.40.0",
     "userName": "ketan bhanushali",
-    "thumbsUp": 3,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3b58cd63-c887-45b3-a447-b5aaf7b06c17"
   },
   {
@@ -1062,7 +2388,7 @@
     "date": "2026-12-05T14:03:27.410Z",
     "version": "3.40.0",
     "userName": "anuroop mohan",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=03759804-7cb5-490f-abd9-5047ade4a6e4"
   },
   {
@@ -1205,7 +2531,7 @@
     "date": "2026-12-04T05:26:07.371Z",
     "version": "3.40.0",
     "userName": "JIGNESHKUMAR PATEL (Jiggu)",
-    "thumbsUp": 24,
+    "thumbsUp": 25,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=abe81dd4-f1c6-4592-a095-bb345e5dda74"
   },
   {
@@ -1257,7 +2583,7 @@
     "date": "2026-12-03T13:11:37.342Z",
     "version": "3.39.0",
     "userName": "Anwar",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=655ea093-7b73-42cd-9e39-6d0ba3743319"
   },
   {
@@ -1283,7 +2609,7 @@
     "date": "2026-12-03T11:51:15.481Z",
     "version": "3.39.0",
     "userName": "Chau Nihal Longkan",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0adc905b-1202-4e8e-80b4-c5e890f4b59e"
   },
   {
@@ -1309,7 +2635,7 @@
     "date": "2026-12-03T07:31:45.260Z",
     "version": "3.39.0",
     "userName": "TheSurajSite Tech",
-    "thumbsUp": 2,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8e680dab-d678-4a11-9649-cc9c78617ec8"
   },
   {
@@ -1400,7 +2726,7 @@
     "date": "2026-12-02T17:05:40.456Z",
     "version": "3.39.0",
     "userName": "Amit Kumar Singh",
-    "thumbsUp": 2,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=565c879d-0631-43ae-bb44-b50f31bcd861"
   },
   {
@@ -1413,7 +2739,7 @@
     "date": "2026-12-02T16:35:34.268Z",
     "version": "3.39.0",
     "userName": "Mayank Yadav",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2946317d-904d-4cf1-b9e6-08c135502411"
   },
   {
@@ -1465,7 +2791,7 @@
     "date": "2026-12-02T05:20:19.368Z",
     "version": "3.39.0",
     "userName": "Ajay Biswas",
-    "thumbsUp": 8,
+    "thumbsUp": 13,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9cb3c872-82aa-4e85-9593-c254b27bdb79"
   },
   {
@@ -1517,7 +2843,7 @@
     "date": "2026-12-01T18:29:28.964Z",
     "version": "3.39.0",
     "userName": "krishan saraf",
-    "thumbsUp": 2,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a8b9e1c6-2ed4-4223-933d-50907a7e957c"
   },
   {
@@ -1608,7 +2934,7 @@
     "date": "2026-12-01T08:43:14.513Z",
     "version": "3.39.0",
     "userName": "Bitu Sen",
-    "thumbsUp": 1,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3b1f3f26-e7a7-4ed3-aab0-67f6408b18dc"
   },
   {
@@ -1634,7 +2960,7 @@
     "date": "2026-12-01T05:35:05.624Z",
     "version": "3.39.0",
     "userName": "Prashant Bhat",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c8e3001a-c5f8-424e-a1ce-132fe68fa099"
   },
   {
@@ -1647,7 +2973,7 @@
     "date": "2026-12-01T05:33:25.180Z",
     "version": "3.39.0",
     "userName": "Anil Kumar J",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0fef41ac-6fa0-4eb6-aefa-82a827e5b456"
   },
   {
@@ -1712,7 +3038,7 @@
     "date": "2026-12-01T00:11:48.997Z",
     "version": "3.39.0",
     "userName": "Stamp raveendran27",
-    "thumbsUp": 36,
+    "thumbsUp": 37,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2bb134b8-cb47-44a8-86f3-c35ceab36b15"
   },
   {
@@ -1777,7 +3103,7 @@
     "date": "2026-11-30T13:48:21.864Z",
     "version": "3.39.0",
     "userName": "Kanchan Dubey",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c86d135d-b446-42be-b0bc-55710bd43878"
   },
   {
@@ -1829,7 +3155,7 @@
     "date": "2026-11-30T11:51:08.825Z",
     "version": "3.39.0",
     "userName": "Aniket Laxman Galande",
-    "thumbsUp": 16,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=549e77c0-0d71-4dc0-9774-d754f5a94678"
   },
   {
@@ -1855,7 +3181,7 @@
     "date": "2026-11-30T08:22:40.724Z",
     "version": "3.39.0",
     "userName": "Vaishak Rd (Hurrikane)",
-    "thumbsUp": 8,
+    "thumbsUp": 10,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cccadefb-c6ac-4f1a-8bd1-d481ac2a88ce"
   },
   {
@@ -2076,7 +3402,7 @@
     "date": "2026-11-29T03:00:04.582Z",
     "version": "3.38.0",
     "userName": "Himanshu Chaurasia",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=297d085b-a310-48fc-a331-076861d9a012"
   },
   {
@@ -2128,7 +3454,7 @@
     "date": "2026-11-28T16:14:40.712Z",
     "version": "3.39.0",
     "userName": "Balaji N",
-    "thumbsUp": 26,
+    "thumbsUp": 29,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a687225b-420f-4b76-b3f0-d27e50ef77ca"
   },
   {
@@ -2180,7 +3506,7 @@
     "date": "2026-11-28T07:54:53.887Z",
     "version": "3.39.0",
     "userName": "Amir Khan",
-    "thumbsUp": 12,
+    "thumbsUp": 15,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a05308d9-1c36-4130-aa54-72a28ca1d6b6"
   },
   {
@@ -2219,7 +3545,7 @@
     "date": "2026-11-27T20:25:34.966Z",
     "version": "3.39.0",
     "userName": "Sameer Bhatia",
-    "thumbsUp": 16,
+    "thumbsUp": 19,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5e1d67e1-9963-43ee-9fd0-6a0612561123"
   },
   {
@@ -2232,7 +3558,7 @@
     "date": "2026-11-27T17:47:54.432Z",
     "version": "3.39.0",
     "userName": "Ganesh Mahale",
-    "thumbsUp": 5,
+    "thumbsUp": 7,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=334580dd-cd14-44b3-b087-ef7e724b62a7"
   },
   {
@@ -2466,7 +3792,7 @@
     "date": "2026-11-26T11:14:58.170Z",
     "version": "3.37.0",
     "userName": "shivjaishi",
-    "thumbsUp": 18,
+    "thumbsUp": 26,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4772fd88-d7ec-4f92-bd48-89443d703cca"
   },
   {
@@ -2505,7 +3831,7 @@
     "date": "2026-11-26T09:15:18.336Z",
     "version": "3.39.0",
     "userName": "r s swami",
-    "thumbsUp": 3,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a1ddd117-895d-4bbf-bfb8-56ec91286ae6"
   },
   {
@@ -2570,7 +3896,7 @@
     "date": "2026-11-26T03:32:46.718Z",
     "version": "3.39.0",
     "userName": "Manoj Jojo",
-    "thumbsUp": 1,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b2cb24de-667f-4495-a938-72bb9df0148f"
   },
   {
@@ -2778,7 +4104,7 @@
     "date": "2026-11-24T16:01:06.473Z",
     "version": "3.39.0",
     "userName": "Mallesh Panuganti",
-    "thumbsUp": 27,
+    "thumbsUp": 30,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8da0dd93-cbfd-4c39-b25c-ce1b1fb0ec3e"
   },
   {
@@ -2882,7 +4208,7 @@
     "date": "2026-11-24T05:34:25.660Z",
     "version": "3.39.0",
     "userName": "FzA",
-    "thumbsUp": 70,
+    "thumbsUp": 83,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=36d1fd62-0387-4cee-8e39-b72053990934"
   },
   {
@@ -3051,7 +4377,7 @@
     "date": "2026-11-23T04:08:37.510Z",
     "version": "3.38.0",
     "userName": "Prince Verma",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=632fdcda-df95-4b90-904f-c171e79cb5f9"
   },
   {
@@ -3116,7 +4442,7 @@
     "date": "2026-11-22T09:06:41.800Z",
     "version": "3.39.0",
     "userName": "sairama lakshmi",
-    "thumbsUp": 3,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ec2c4971-6b7d-4923-a416-0cc3cf2c6ea8"
   },
   {
@@ -3324,7 +4650,7 @@
     "date": "2026-11-20T19:50:06.697Z",
     "version": "3.39.0",
     "userName": "anuja sawant",
-    "thumbsUp": 23,
+    "thumbsUp": 24,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a6a7be72-0a97-43c1-9ac0-2f1d3e38046d"
   },
   {
@@ -3441,7 +4767,7 @@
     "date": "2026-11-20T09:33:22.383Z",
     "version": "3.39.0",
     "userName": "पंडित जी",
-    "thumbsUp": 102,
+    "thumbsUp": 121,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=439193fb-d7f6-4e37-8e00-6e10905a0e5b"
   },
   {
@@ -3480,7 +4806,7 @@
     "date": "2026-11-20T06:36:24.407Z",
     "version": "3.38.0",
     "userName": "Gaurav",
-    "thumbsUp": 61,
+    "thumbsUp": 68,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=aaa201e5-5050-4724-9faf-dff0e69bf7a5"
   },
   {
@@ -3532,7 +4858,7 @@
     "date": "2026-11-20T04:31:46.500Z",
     "version": "3.38.0",
     "userName": "Bhu prakash",
-    "thumbsUp": 50,
+    "thumbsUp": 56,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3e221490-e9ef-45c8-8f87-36a7a79dfb2a"
   },
   {
@@ -3597,7 +4923,7 @@
     "date": "2026-11-19T17:00:58.382Z",
     "version": "3.39.0",
     "userName": "Muzaffar Imam Rizvi",
-    "thumbsUp": 459,
+    "thumbsUp": 566,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2c7e1a89-e566-436f-8af4-38ed60b1dcbc"
   },
   {
@@ -3614,19 +4940,6 @@
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f8cca975-c787-4fa8-a9d9-57c795fbd9f7"
   },
   {
-    "id": "ce6f146e-fa04-4979-a0a7-62b4b42fc20d",
-    "platform": "play",
-    "appName": "Upstox",
-    "rating": 5,
-    "title": null,
-    "text": "Apps is very good, I would like to request you to please provide the ORB (Opening Range Breakout) indicator on your platform. It would be very helpful for my trading strategy.",
-    "date": "2026-11-19T11:37:50.154Z",
-    "version": "3.38.0",
-    "userName": "Subhajit Bose",
-    "thumbsUp": 31,
-    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ce6f146e-fa04-4979-a0a7-62b4b42fc20d"
-  },
-  {
     "id": "31c3c03f-4168-42a6-859c-a17f5e737b7a",
     "platform": "play",
     "appName": "Upstox",
@@ -3636,7 +4949,7 @@
     "date": "2026-11-19T10:24:18.259Z",
     "version": "3.38.0",
     "userName": "Ashis Ash",
-    "thumbsUp": 6,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=31c3c03f-4168-42a6-859c-a17f5e737b7a"
   },
   {
@@ -3714,7 +5027,7 @@
     "date": "2026-11-18T21:05:27.861Z",
     "version": null,
     "userName": "mathewpmck",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=01124708-1627-4214-a442-d0ca55273e6f"
   },
   {
@@ -3857,7 +5170,7 @@
     "date": "2026-11-18T02:00:54.144Z",
     "version": "3.38.0",
     "userName": "mohit mathur",
-    "thumbsUp": 784,
+    "thumbsUp": 952,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a00292b9-00e6-4fc7-ad17-680995b9bd7a"
   },
   {
@@ -3896,7 +5209,7 @@
     "date": "2026-11-17T15:25:14.268Z",
     "version": "3.39.0",
     "userName": "Parth Sharma",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b443566e-337f-4c29-91bf-aac998214072"
   },
   {
@@ -4052,7 +5365,7 @@
     "date": "2026-11-16T13:07:21.605Z",
     "version": "3.37.0",
     "userName": "PUSHP KUMAR PATEL",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=49a75c6a-ccac-4e76-b713-0ee8a45e95db"
   },
   {
@@ -4221,7 +5534,7 @@
     "date": "2026-11-16T03:36:29.602Z",
     "version": "3.37.0",
     "userName": "ROOP KISHOR",
-    "thumbsUp": 40,
+    "thumbsUp": 47,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2f83cd6e-caac-4533-bf67-2f1e736a3210"
   },
   {
@@ -4338,7 +5651,7 @@
     "date": "2026-11-15T09:44:16.304Z",
     "version": "3.38.0",
     "userName": "Rejaul Mallick",
-    "thumbsUp": 46,
+    "thumbsUp": 47,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4dd8426a-8247-4fc0-a3d7-3ac9ba9e271a"
   },
   {
@@ -4598,7 +5911,7 @@
     "date": "2026-11-13T15:31:37.446Z",
     "version": "3.38.0",
     "userName": "jamal khan",
-    "thumbsUp": 9,
+    "thumbsUp": 10,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3f9bcb55-59fe-4c2d-817b-6b3d909c6aa7"
   },
   {
@@ -4676,7 +5989,7 @@
     "date": "2026-11-13T09:45:10.208Z",
     "version": null,
     "userName": "Shubh",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ca7759e5-969d-40d6-b04e-e28dc24c3af8"
   },
   {
@@ -4741,7 +6054,7 @@
     "date": "2026-11-13T05:32:52.908Z",
     "version": "3.38.0",
     "userName": "Ikram khan",
-    "thumbsUp": 139,
+    "thumbsUp": 142,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=14d48d99-90a7-44e2-83d8-a68f9428cfd6"
   },
   {
@@ -5209,7 +6522,7 @@
     "date": "2026-11-11T08:38:17.416Z",
     "version": "3.37.0",
     "userName": "Alan binu",
-    "thumbsUp": 338,
+    "thumbsUp": 349,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=436794c9-fece-417d-a439-a63f3a28c6e4"
   },
   {
@@ -5222,7 +6535,7 @@
     "date": "2026-11-11T06:34:55.177Z",
     "version": "3.37.0",
     "userName": "Vivek Narapongu",
-    "thumbsUp": 44,
+    "thumbsUp": 47,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=fe549654-9395-4e1a-b84d-78e0f4789e9d"
   },
   {
@@ -5313,7 +6626,7 @@
     "date": "2026-11-11T01:53:01.736Z",
     "version": "3.37.0",
     "userName": "Jigisha Parmar",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a02e4b22-8cd8-4c45-b7dc-5db06c3b5337"
   },
   {
@@ -5365,7 +6678,7 @@
     "date": "2026-11-10T11:20:01.200Z",
     "version": "3.37.0",
     "userName": "Ripan Nandi",
-    "thumbsUp": 4,
+    "thumbsUp": 6,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ced365b5-ca62-4b1a-ae31-ef1a42b6aa65"
   },
   {
@@ -5534,7 +6847,7 @@
     "date": "2026-11-10T01:28:04.256Z",
     "version": "3.38.0",
     "userName": "R M",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c5cd58bc-ab7c-486a-91f5-1a57fb6b7451"
   },
   {
@@ -5716,7 +7029,7 @@
     "date": "2026-11-09T02:55:05.426Z",
     "version": "3.37.0",
     "userName": "Dharmendra Meena",
-    "thumbsUp": 12,
+    "thumbsUp": 13,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8fece170-c589-403d-be4f-f97e263bd45f"
   },
   {
@@ -5937,7 +7250,7 @@
     "date": "2026-11-07T07:20:51.234Z",
     "version": "3.37.0",
     "userName": "Hasmukh Bhavsar",
-    "thumbsUp": 9,
+    "thumbsUp": 10,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6643a403-5288-4fc0-9acf-9b6cc9860934"
   },
   {
@@ -5950,7 +7263,7 @@
     "date": "2026-11-07T06:34:23.550Z",
     "version": "3.37.0",
     "userName": "Vykunta Molli",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cb8edeee-8000-4eac-9616-c34265b97a8b"
   },
   {
@@ -5989,7 +7302,7 @@
     "date": "2026-11-07T05:06:37.424Z",
     "version": "3.37.0",
     "userName": "ramakrishna k",
-    "thumbsUp": 0,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7d3909d3-0153-4804-baed-cd645a2841a5"
   },
   {
@@ -6223,7 +7536,7 @@
     "date": "2026-11-06T04:08:08.745Z",
     "version": "3.37.0",
     "userName": "Sandesh Nikam",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c1ae925b-1450-46a3-b6c0-97d908d43a2f"
   },
   {
@@ -6301,7 +7614,7 @@
     "date": "2026-11-05T08:30:17.983Z",
     "version": "3.37.0",
     "userName": "Sanket Soni",
-    "thumbsUp": 633,
+    "thumbsUp": 634,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=50126f41-007a-4682-97c8-623bebe86b82"
   },
   {
@@ -6769,7 +8082,7 @@
     "date": "2026-11-03T04:33:33.740Z",
     "version": "3.37.0",
     "userName": "CA Rajesh Pabari",
-    "thumbsUp": 101,
+    "thumbsUp": 115,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=dd8bd34e-bf12-4806-a9be-9239d4393ffd"
   },
   {
@@ -6886,7 +8199,7 @@
     "date": "2026-11-02T13:53:54.527Z",
     "version": "3.37.0",
     "userName": "yogesh sehgal",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9f35fe4f-2142-4eab-94ca-37658c1fcaa0"
   },
   {
@@ -6951,7 +8264,7 @@
     "date": "2026-11-02T06:39:24.176Z",
     "version": "3.37.0",
     "userName": "Atharv kadam",
-    "thumbsUp": 50,
+    "thumbsUp": 61,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4901f2e5-9c2c-4651-933c-c87015c1894c"
   },
   {
@@ -7016,7 +8329,7 @@
     "date": "2026-11-02T04:57:44.528Z",
     "version": "3.37.0",
     "userName": "Kamal Suryavanshi",
-    "thumbsUp": 5,
+    "thumbsUp": 6,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8cffec4e-6030-4391-b234-208c8f9888bf"
   },
   {
@@ -7055,7 +8368,7 @@
     "date": "2026-11-02T03:47:08.320Z",
     "version": "3.38.0",
     "userName": "Vishala",
-    "thumbsUp": 74,
+    "thumbsUp": 80,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=705f8a07-2046-408a-be8e-4b1316788c3d"
   },
   {
@@ -7107,7 +8420,7 @@
     "date": "2026-11-01T17:34:02.367Z",
     "version": "3.37.0",
     "userName": "Sachin Bunna",
-    "thumbsUp": 11,
+    "thumbsUp": 12,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6066e2d0-7f63-4b6d-9992-8ced761ca1e0"
   },
   {
@@ -7159,7 +8472,7 @@
     "date": "2026-11-01T15:15:32.381Z",
     "version": "3.37.0",
     "userName": "Honnappa",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a1ce0bda-0d17-432e-a0dd-5100ac376719"
   },
   {
@@ -7276,7 +8589,7 @@
     "date": "2026-10-31T16:06:38.451Z",
     "version": "3.37.0",
     "userName": "prasu dhawan",
-    "thumbsUp": 9,
+    "thumbsUp": 10,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=70811f60-0e25-4d50-ba60-d72af958057c"
   },
   {
@@ -7302,7 +8615,7 @@
     "date": "2026-10-31T12:50:03.189Z",
     "version": "3.37.0",
     "userName": "NIRAJ KULKARNI",
-    "thumbsUp": 27,
+    "thumbsUp": 33,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2608c57a-91a7-463d-9c59-af8814e80b25"
   },
   {
@@ -7575,7 +8888,7 @@
     "date": "2026-10-30T08:31:26.960Z",
     "version": "3.37.0",
     "userName": "Gopal Agarwal",
-    "thumbsUp": 19,
+    "thumbsUp": 21,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=31d010f3-566c-4bee-af7d-3a12e787e6b0"
   },
   {
@@ -7757,7 +9070,7 @@
     "date": "2026-10-29T10:25:44.532Z",
     "version": "3.37.0",
     "userName": "channa Keshava N",
-    "thumbsUp": 31,
+    "thumbsUp": 34,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8a87ec05-a3f1-488e-a4ea-c055985ce0a5"
   },
   {
@@ -7861,7 +9174,7 @@
     "date": "2026-10-29T05:38:59.881Z",
     "version": "3.36.0",
     "userName": "Bhagyavanthudu Babu",
-    "thumbsUp": 20,
+    "thumbsUp": 24,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e7868b4f-6c83-42b0-be5b-7166946ca9b6"
   },
   {
@@ -7913,7 +9226,7 @@
     "date": "2026-10-29T04:07:11.110Z",
     "version": "3.36.0",
     "userName": "Neha Dixit",
-    "thumbsUp": 23,
+    "thumbsUp": 26,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=57e65eb9-46ef-44cb-a159-4d9d44be8241"
   },
   {
@@ -7978,7 +9291,7 @@
     "date": "2026-10-28T14:57:40.677Z",
     "version": "3.37.0",
     "userName": "Vaibhav Jagtap",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4a3a2769-5f01-428c-bebd-64f19abed962"
   },
   {
@@ -8082,7 +9395,7 @@
     "date": "2026-10-28T08:01:30.777Z",
     "version": "3.37.0",
     "userName": "Indian",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c840e9ed-f57f-46ce-9b4a-2cade9ccf395"
   },
   {
@@ -8121,7 +9434,7 @@
     "date": "2026-10-28T07:24:53.980Z",
     "version": "3.37.0",
     "userName": "yoginder shandilya",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3a996e09-8eb2-4e5a-ac5d-f2dfb092400d"
   },
   {
@@ -8186,7 +9499,7 @@
     "date": "2026-10-28T05:43:32.928Z",
     "version": "3.35.0",
     "userName": "Puja Solanki",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c349325e-6f1d-4c87-89d2-599bc58a8664"
   },
   {
@@ -8225,7 +9538,7 @@
     "date": "2026-10-28T04:48:34.142Z",
     "version": "3.37.0",
     "userName": "Ck Reddy",
-    "thumbsUp": 29,
+    "thumbsUp": 30,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8a259aef-db8f-41b4-a69b-8f6c6de8cebf"
   },
   {
@@ -8485,7 +9798,7 @@
     "date": "2026-10-27T14:12:36.410Z",
     "version": "3.36.0",
     "userName": "EE_ L1_Abhishek Gosai",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ad286086-9bda-4f86-af97-2dc54f165b3a"
   },
   {
@@ -8537,7 +9850,7 @@
     "date": "2026-10-27T11:17:44.885Z",
     "version": null,
     "userName": "RR M",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e3f757f6-9fdc-4709-a1a2-2a01181cd6f4"
   },
   {
@@ -8550,7 +9863,7 @@
     "date": "2026-10-27T09:14:40.164Z",
     "version": "3.36.0",
     "userName": "AbdulRehman Memon",
-    "thumbsUp": 23,
+    "thumbsUp": 24,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ec758390-2eb1-48ca-b146-10173aab9960"
   },
   {
@@ -8797,7 +10110,7 @@
     "date": "2026-10-26T03:49:38.716Z",
     "version": "3.36.0",
     "userName": "Gulzar Singh",
-    "thumbsUp": 5,
+    "thumbsUp": 6,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9d510ac4-ae5e-4c4a-835a-78c47e817b22"
   },
   {
@@ -8914,7 +10227,7 @@
     "date": "2026-10-24T17:11:59.873Z",
     "version": "3.37.0",
     "userName": "umaiza deeba",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f94c45df-7799-4c58-8524-60b2225860e2"
   },
   {
@@ -9005,7 +10318,7 @@
     "date": "2026-10-24T02:11:14.666Z",
     "version": "3.36.0",
     "userName": "Rajkumar Prajapati",
-    "thumbsUp": 23,
+    "thumbsUp": 26,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7e2f000d-db65-452d-8133-ec7ad2328c90"
   },
   {
@@ -9083,7 +10396,7 @@
     "date": "2026-10-23T04:41:25.657Z",
     "version": "3.36.0",
     "userName": "Aditya Bagwe",
-    "thumbsUp": 6,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=61e65aa7-94e9-412a-ad38-5c30082ef364"
   },
   {
@@ -9564,7 +10877,7 @@
     "date": "2026-10-21T08:19:12.207Z",
     "version": "3.36.0",
     "userName": "Rakesh Kande",
-    "thumbsUp": 34,
+    "thumbsUp": 42,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c5089467-801b-42a9-bc2d-62f18c987cd2"
   },
   {
@@ -9798,7 +11111,7 @@
     "date": "2026-10-19T19:58:24.425Z",
     "version": "3.33.0",
     "userName": "Bab You",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c3ac5563-5e99-4cc2-9d61-dfd6eaa720da"
   },
   {
@@ -9876,7 +11189,7 @@
     "date": "2026-10-19T11:36:55.731Z",
     "version": "3.36.0",
     "userName": "Bhavik Kasundra",
-    "thumbsUp": 24,
+    "thumbsUp": 27,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b2690b36-42fb-4744-9d2f-4771ff808f6c"
   },
   {
@@ -9941,7 +11254,7 @@
     "date": "2026-10-19T04:43:20.118Z",
     "version": "3.36.0",
     "userName": "Sadiq",
-    "thumbsUp": 12,
+    "thumbsUp": 13,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a8e2ee8e-99c3-461a-8945-0c237ef3adb0"
   },
   {
@@ -10357,7 +11670,7 @@
     "date": "2026-10-16T18:37:31.114Z",
     "version": "3.34.0",
     "userName": "Zabiullah Ansari",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=426bd6b1-adf6-4534-8350-c3820440f300"
   },
   {
@@ -10422,7 +11735,7 @@
     "date": "2026-10-16T10:00:42.302Z",
     "version": null,
     "userName": "Gaming 特Ninja",
-    "thumbsUp": 0,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6773dab1-d81d-4b8e-88b0-665e3f5ef3e3"
   },
   {
@@ -10474,7 +11787,7 @@
     "date": "2026-10-16T07:42:44.650Z",
     "version": null,
     "userName": "Sameer",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6564e833-6058-4e24-94af-a23ce00e1c10"
   },
   {
@@ -10513,7 +11826,7 @@
     "date": "2026-10-16T05:12:34.817Z",
     "version": "3.36.0",
     "userName": "Prasanna Patkar",
-    "thumbsUp": 23,
+    "thumbsUp": 24,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e3deb565-37c6-433f-94f2-4d04d9dc1987"
   },
   {
@@ -10578,7 +11891,7 @@
     "date": "2026-10-15T21:27:50.442Z",
     "version": "3.36.0",
     "userName": "Karthikeyan N",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cf48d479-5f08-45a5-8cf3-06a6153cb1e4"
   },
   {
@@ -10591,7 +11904,7 @@
     "date": "2026-10-15T18:01:43.667Z",
     "version": "3.36.0",
     "userName": "Utkarsh Shivhare",
-    "thumbsUp": 571,
+    "thumbsUp": 621,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e784e65a-a0b2-48da-927e-a53db1419a95"
   },
   {
@@ -10695,7 +12008,7 @@
     "date": "2026-10-15T07:47:42.252Z",
     "version": "3.36.0",
     "userName": "Harjot Singh Chopra",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=84dc7481-7144-4456-a150-b2b5288ff1b7"
   },
   {
@@ -10812,7 +12125,7 @@
     "date": "2026-10-15T02:36:09.417Z",
     "version": "3.36.0",
     "userName": "S Mani Perumal",
-    "thumbsUp": 13,
+    "thumbsUp": 15,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c9f229ae-8452-4312-a6a9-05a4426dda28"
   },
   {
@@ -10877,7 +12190,7 @@
     "date": "2026-10-14T14:17:47.732Z",
     "version": "3.36.0",
     "userName": "Nagarajan L",
-    "thumbsUp": 208,
+    "thumbsUp": 211,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=23a76aae-a5f1-4a2f-b06d-d567f4d9b8c1"
   },
   {
@@ -10890,7 +12203,7 @@
     "date": "2026-10-14T14:07:30.515Z",
     "version": "3.36.0",
     "userName": "Neelam Raju",
-    "thumbsUp": 6,
+    "thumbsUp": 7,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b3815d92-10a4-4a03-855f-36688c52acc5"
   },
   {
@@ -10968,7 +12281,7 @@
     "date": "2026-10-14T08:07:47.500Z",
     "version": "3.36.0",
     "userName": "Manu Aravind",
-    "thumbsUp": 17,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0ca5c912-1d02-4350-b86a-d3aa1f5c1abf"
   },
   {
@@ -11072,7 +12385,7 @@
     "date": "2026-10-14T03:41:45.405Z",
     "version": "3.36.0",
     "userName": "Avaneesh Kumar",
-    "thumbsUp": 15,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=99acd1c2-09e4-46bc-b4f3-04e4ed61662c"
   },
   {
@@ -11150,7 +12463,7 @@
     "date": "2026-10-13T13:23:06.554Z",
     "version": "3.36.0",
     "userName": "Balakrishna Thirumala",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=30237863-a756-4696-a5bb-6feeab5e7bbe"
   },
   {
@@ -11371,7 +12684,7 @@
     "date": "2026-10-12T14:52:37.710Z",
     "version": "3.36.0",
     "userName": "Prashant Shinde",
-    "thumbsUp": 56,
+    "thumbsUp": 61,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=9442ff9b-9d79-4171-b5c1-3651b1d05dc8"
   },
   {
@@ -11631,7 +12944,7 @@
     "date": "2026-10-11T08:00:38.847Z",
     "version": "3.35.0",
     "userName": "Pratik Kamble",
-    "thumbsUp": 75,
+    "thumbsUp": 86,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=cc4b48fe-f19c-4419-84bd-b08e89d81479"
   },
   {
@@ -11683,7 +12996,7 @@
     "date": "2026-10-11T02:49:51.398Z",
     "version": "3.36.0",
     "userName": "balu mahendra",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=162e15b0-9e59-48a0-88e3-f332bfbcc100"
   },
   {
@@ -11839,7 +13152,7 @@
     "date": "2026-10-09T18:09:16.753Z",
     "version": "3.36.0",
     "userName": "Pankaj Saraf",
-    "thumbsUp": 28,
+    "thumbsUp": 35,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=d03661bd-b8d0-4703-9075-a7600e3f9e82"
   },
   {
@@ -11995,7 +13308,7 @@
     "date": "2026-10-09T07:52:11.978Z",
     "version": "3.35.0",
     "userName": "Ashish Deora",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3d5a9518-a132-4ebe-8324-8913561a3dd8"
   },
   {
@@ -12008,7 +13321,7 @@
     "date": "2026-10-09T06:26:20.930Z",
     "version": "3.34.0",
     "userName": "R K M",
-    "thumbsUp": 0,
+    "thumbsUp": 1,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2acfde93-5966-4686-9c61-4042467d2750"
   },
   {
@@ -12164,7 +13477,7 @@
     "date": "2026-10-08T12:14:37.484Z",
     "version": "3.35.0",
     "userName": "Sufin N S",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2b826076-521a-416c-8b32-efdef76fcfbe"
   },
   {
@@ -12541,7 +13854,7 @@
     "date": "2026-10-07T04:24:58.687Z",
     "version": "3.35.0",
     "userName": "Dharmesh Patel",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=35ca2ff0-985c-4a5a-a3f0-165261aecc9b"
   },
   {
@@ -12606,7 +13919,7 @@
     "date": "2026-10-07T03:56:54.940Z",
     "version": "3.35.0",
     "userName": "Sandeep Goyal",
-    "thumbsUp": 6,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6b8be9c5-9e42-48fa-b501-e19e631ae4e3"
   },
   {
@@ -12697,7 +14010,7 @@
     "date": "2026-10-06T15:55:46.543Z",
     "version": "3.34.0",
     "userName": "mh ad",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5b59f31d-c825-4846-97da-a1fe9d69d400"
   },
   {
@@ -12736,7 +14049,7 @@
     "date": "2026-10-06T14:15:52.940Z",
     "version": "3.34.0",
     "userName": "GULSHAN KOLTE",
-    "thumbsUp": 2,
+    "thumbsUp": 3,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1a11d0a3-2230-4220-a1f6-613793f21c97"
   },
   {
@@ -12788,7 +14101,7 @@
     "date": "2026-10-06T12:59:23.740Z",
     "version": null,
     "userName": "Rocky TheAchiever",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=deb8f70c-0e9b-44c4-8e18-f39f0ae0367b"
   },
   {
@@ -12801,7 +14114,7 @@
     "date": "2026-10-06T11:14:12.643Z",
     "version": "3.35.0",
     "userName": "Rocky Text",
-    "thumbsUp": 18,
+    "thumbsUp": 24,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=8e34a848-ff91-4551-886f-d378e79be2e1"
   },
   {
@@ -12983,7 +14296,7 @@
     "date": "2026-10-06T04:42:51.151Z",
     "version": "3.35.0",
     "userName": "Mallikarjun Ninganna",
-    "thumbsUp": 84,
+    "thumbsUp": 104,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=19dca4e2-c336-44a1-85f9-c94e11fe8ffe"
   },
   {
@@ -13022,7 +14335,7 @@
     "date": "2026-10-06T03:58:35.553Z",
     "version": "3.35.0",
     "userName": "n das",
-    "thumbsUp": 17,
+    "thumbsUp": 22,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5e3351c5-2a3d-40fb-9439-19360a20101a"
   },
   {
@@ -13464,7 +14777,7 @@
     "date": "2026-10-04T17:08:36.746Z",
     "version": "3.34.0",
     "userName": "Vijay Kumar",
-    "thumbsUp": 10,
+    "thumbsUp": 12,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b2490b9b-9a35-4ed2-b05a-3dbae78482a3"
   },
   {
@@ -13945,7 +15258,7 @@
     "date": "2026-10-02T17:41:19.947Z",
     "version": "3.34.0",
     "userName": "velu",
-    "thumbsUp": 5,
+    "thumbsUp": 6,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=34284f4f-6c42-4388-a767-31e6163ed17b"
   },
   {
@@ -14270,7 +15583,7 @@
     "date": "2026-10-01T12:18:37.484Z",
     "version": "3.34.0",
     "userName": "Brajakishor Tamuli",
-    "thumbsUp": 32,
+    "thumbsUp": 33,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=dfe2f61d-ed1a-4620-93de-1b120c877d20"
   },
   {
@@ -14517,7 +15830,7 @@
     "date": "2026-10-01T01:07:36.655Z",
     "version": "3.34.0",
     "userName": "suresh sou",
-    "thumbsUp": 34,
+    "thumbsUp": 37,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6933e17b-ab55-443f-a46d-4fadb6fe3dea"
   },
   {
@@ -14764,7 +16077,7 @@
     "date": "2026-09-30T04:58:41.183Z",
     "version": "3.34.0",
     "userName": "dheeraj krishana",
-    "thumbsUp": 5,
+    "thumbsUp": 7,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4ff2ec3c-3eb6-471d-bedf-f0b76afe157e"
   },
   {
@@ -14959,7 +16272,7 @@
     "date": "2026-09-29T12:07:13.130Z",
     "version": "3.34.0",
     "userName": "Unique",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=2f30d1a2-2d76-4b13-a76f-a68ac6ad4fcb"
   },
   {
@@ -15193,7 +16506,7 @@
     "date": "2026-09-29T05:44:01.682Z",
     "version": "3.34.0",
     "userName": "Jenish Makwana",
-    "thumbsUp": 15,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e6f78779-4df0-4cfd-a8e8-edb82a07a66e"
   },
   {
@@ -15271,7 +16584,7 @@
     "date": "2026-09-29T04:27:44.960Z",
     "version": "3.34.0",
     "userName": "SANTOSH PATRA",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5af88785-951a-4c18-b9db-9d0723329c9c"
   },
   {
@@ -15440,7 +16753,7 @@
     "date": "2026-09-28T15:20:38.258Z",
     "version": "3.35.0",
     "userName": "Gollal Kalyani",
-    "thumbsUp": 10,
+    "thumbsUp": 12,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ff6226ea-930d-42f3-9918-c8e001f720b6"
   },
   {
@@ -15687,7 +17000,7 @@
     "date": "2026-09-28T05:30:47.562Z",
     "version": "3.34.0",
     "userName": "Tamil Selvan",
-    "thumbsUp": 128,
+    "thumbsUp": 135,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ee22cda5-9488-422c-9778-f0d1814fe4af"
   },
   {
@@ -15739,7 +17052,7 @@
     "date": "2026-09-28T04:24:06.518Z",
     "version": "3.34.0",
     "userName": "Sharique Farooqui",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5b07b288-ad51-499a-9073-f5584f9d7790"
   },
   {
@@ -15752,7 +17065,7 @@
     "date": "2026-09-28T04:07:16.527Z",
     "version": "3.34.0",
     "userName": "Mehul Jain",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7b641b6c-aefa-4686-8beb-e67ecda70a6a"
   },
   {
@@ -15960,7 +17273,7 @@
     "date": "2026-09-27T16:07:02.710Z",
     "version": "3.34.0",
     "userName": "Mohd Saarim",
-    "thumbsUp": 92,
+    "thumbsUp": 97,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4f740c64-3b03-4265-b719-25124388677c"
   },
   {
@@ -15986,7 +17299,7 @@
     "date": "2026-09-27T14:22:19.416Z",
     "version": "3.34.0",
     "userName": "SRINI VASAN",
-    "thumbsUp": 17,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=525efd44-780c-442e-816d-e2a449f81f28"
   },
   {
@@ -16064,7 +17377,7 @@
     "date": "2026-09-27T07:48:13.930Z",
     "version": "3.34.0",
     "userName": "BAJRANG LAL",
-    "thumbsUp": 119,
+    "thumbsUp": 123,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ee1486c2-87db-45cf-b9fe-88e5580251ce"
   },
   {
@@ -16077,7 +17390,7 @@
     "date": "2026-09-27T07:47:05.732Z",
     "version": "3.34.0",
     "userName": "sunil Kumar",
-    "thumbsUp": 69,
+    "thumbsUp": 70,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1432d7cf-fe91-4218-bc4f-fba0ea29b338"
   },
   {
@@ -16103,7 +17416,7 @@
     "date": "2026-09-27T05:02:40.372Z",
     "version": "3.35.0",
     "userName": "Yash Thakkar",
-    "thumbsUp": 5,
+    "thumbsUp": 6,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=70f5c89d-fd88-4fcd-ace7-5e1a418a01c3"
   },
   {
@@ -16519,7 +17832,7 @@
     "date": "2026-09-25T08:02:27.866Z",
     "version": "3.34.0",
     "userName": "Manoj Keshavan",
-    "thumbsUp": 29,
+    "thumbsUp": 31,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=26df8954-d902-4995-a48c-cb87903a8a80"
   },
   {
@@ -16896,7 +18209,7 @@
     "date": "2026-09-24T08:40:57.355Z",
     "version": "3.34.0",
     "userName": "Akhil Sohan",
-    "thumbsUp": 85,
+    "thumbsUp": 87,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=e21c3a91-1fb9-4070-a7ee-3fb4298d7cde"
   },
   {
@@ -16922,7 +18235,7 @@
     "date": "2026-09-24T08:34:46.638Z",
     "version": "3.34.0",
     "userName": "Km,s",
-    "thumbsUp": 10,
+    "thumbsUp": 11,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=73871a54-eec8-4be8-944a-4607c9163f6c"
   },
   {
@@ -17013,7 +18326,7 @@
     "date": "2026-09-24T03:30:54.176Z",
     "version": "3.34.0",
     "userName": "Sanidhya Suri",
-    "thumbsUp": 11,
+    "thumbsUp": 12,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=fe025383-75b5-419e-9eb0-bf659343decb"
   },
   {
@@ -17234,7 +18547,7 @@
     "date": "2026-09-23T08:49:54.771Z",
     "version": "3.34.0",
     "userName": "Ananda Adhikari",
-    "thumbsUp": 74,
+    "thumbsUp": 94,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=056d25de-7423-4ea5-ad7f-fdd11362e573"
   },
   {
@@ -17273,7 +18586,7 @@
     "date": "2026-09-23T07:27:14.806Z",
     "version": "3.34.0",
     "userName": "Ganesh Prasad",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f516b065-dc61-46a5-aeaf-88df65c83547"
   },
   {
@@ -17468,7 +18781,7 @@
     "date": "2026-09-22T14:45:58.772Z",
     "version": "3.34.0",
     "userName": "Partha Ghosh",
-    "thumbsUp": 6,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1a37b85d-e146-4a28-b3fb-9670e9e2883c"
   },
   {
@@ -17481,7 +18794,7 @@
     "date": "2026-09-22T14:40:25.185Z",
     "version": "3.34.0",
     "userName": "Amal A Thomas",
-    "thumbsUp": 19,
+    "thumbsUp": 20,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7cdfc068-aeed-4fb0-9241-df45a8f9906c"
   },
   {
@@ -17663,7 +18976,7 @@
     "date": "2026-09-22T04:27:42.440Z",
     "version": "3.34.0",
     "userName": "DIBYA GHOSH",
-    "thumbsUp": 32,
+    "thumbsUp": 33,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=6fedb7f3-a4c3-40b9-9ddd-feefd6a040b9"
   },
   {
@@ -17832,7 +19145,7 @@
     "date": "2026-09-21T12:53:23.922Z",
     "version": "3.34.0",
     "userName": "santhik sl",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=658b8896-2cfd-4bac-8c81-01c6796981af"
   },
   {
@@ -17858,7 +19171,7 @@
     "date": "2026-09-21T10:11:14.527Z",
     "version": null,
     "userName": "monikernameless",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=137917b5-421c-44ef-8b93-61faa6ba50e6"
   },
   {
@@ -17871,7 +19184,7 @@
     "date": "2026-09-21T06:54:23.124Z",
     "version": "3.34.0",
     "userName": "Ashish Amle",
-    "thumbsUp": 1,
+    "thumbsUp": 2,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=aac65c0c-85f7-4788-9f84-58fc7617341d"
   },
   {
@@ -17910,7 +19223,7 @@
     "date": "2026-09-21T06:22:08.420Z",
     "version": "3.34.0",
     "userName": "ROHIT BANSAL",
-    "thumbsUp": 6,
+    "thumbsUp": 7,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0aaeae59-b583-46a7-b159-121180b1d735"
   },
   {
@@ -17975,7 +19288,7 @@
     "date": "2026-09-21T05:22:06.977Z",
     "version": "3.31.2",
     "userName": "Chhatrapal Karode",
-    "thumbsUp": 14,
+    "thumbsUp": 16,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3f52ff81-0d07-4e2e-b217-093deb00db58"
   },
   {
@@ -18118,7 +19431,7 @@
     "date": "2026-09-21T03:52:11.270Z",
     "version": "3.34.0",
     "userName": "Naman Pareek",
-    "thumbsUp": 4,
+    "thumbsUp": 5,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ff655f54-9671-4ac1-9e3a-5939dec621c8"
   },
   {
@@ -18157,7 +19470,7 @@
     "date": "2026-09-21T03:40:12.297Z",
     "version": "3.34.0",
     "userName": "RITTIK ROY",
-    "thumbsUp": 3,
+    "thumbsUp": 4,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f8863d15-464b-42dd-abcb-46ffdc0ec968"
   },
   {
@@ -18430,7 +19743,7 @@
     "date": "2026-09-19T13:09:09.776Z",
     "version": "3.34.0",
     "userName": "Achlesh Singh",
-    "thumbsUp": 30,
+    "thumbsUp": 31,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=11b96322-8f1e-4ee9-b6a7-0171b7d1a0a3"
   },
   {
@@ -18560,7 +19873,7 @@
     "date": "2026-09-18T17:18:24.985Z",
     "version": "3.34.0",
     "userName": "Sumaiya Begum",
-    "thumbsUp": 13,
+    "thumbsUp": 14,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3efd117d-ecde-4226-befe-65cce0abb901"
   },
   {
@@ -18703,7 +20016,7 @@
     "date": "2026-09-18T09:33:44.624Z",
     "version": "3.34.0",
     "userName": "Mahesh Jadhav",
-    "thumbsUp": 16,
+    "thumbsUp": 17,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=10e159fa-3b66-49e1-8003-0ef9922c818c"
   },
   {
@@ -18768,7 +20081,7 @@
     "date": "2026-09-18T07:09:29.234Z",
     "version": "3.34.0",
     "userName": "Bhagwan Singh",
-    "thumbsUp": 12,
+    "thumbsUp": 13,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=d719f9e9-a365-4c3d-a92b-9464f8666021"
   },
   {
@@ -18820,7 +20133,7 @@
     "date": "2026-09-18T05:41:23.644Z",
     "version": "3.34.0",
     "userName": "Dharmesh Morabiya",
-    "thumbsUp": 52,
+    "thumbsUp": 54,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=4f90d06c-f523-405a-8ee8-a34d832f7269"
   },
   {
@@ -18859,7 +20172,7 @@
     "date": "2026-09-18T05:09:32.323Z",
     "version": "3.34.0",
     "userName": "prasanna chari",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=70fe6e9c-b910-4766-a479-1d001a38e5d5"
   },
   {
@@ -18950,7 +20263,7 @@
     "date": "2026-09-17T19:32:37.796Z",
     "version": "3.34.0",
     "userName": "Kaustubh Dantal",
-    "thumbsUp": 28,
+    "thumbsUp": 30,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=73c147b0-323f-4671-8c60-0c1a59a7f887"
   },
   {
@@ -19210,7 +20523,7 @@
     "date": "2026-09-17T06:53:39.905Z",
     "version": "3.34.0",
     "userName": "rambabu kalapala",
-    "thumbsUp": 30,
+    "thumbsUp": 31,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=bf497098-f78b-401b-b3b5-b9c14bf3eab3"
   },
   {
@@ -19274,7 +20587,7 @@
     "text": "best treding platform",
     "date": "2026-09-17T05:42:07.283Z",
     "version": "3.28.0",
-    "userName": "Nabila Memon",
+    "userName": "A Google user",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=5e4aa202-d746-4359-a81e-202b66a64690"
   },
@@ -19314,7 +20627,7 @@
     "date": "2026-09-17T04:43:00.569Z",
     "version": "3.34.0",
     "userName": "ᴅʜᴀʀᴍᴇɴᴅʀᴀ Kaswan",
-    "thumbsUp": 79,
+    "thumbsUp": 81,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=13d42858-8f05-4de0-8353-0500f33d70f7"
   },
   {
@@ -19704,7 +21017,7 @@
     "date": "2026-09-16T05:21:43.284Z",
     "version": "3.33.0",
     "userName": "Ashutosh Kumar Thakur",
-    "thumbsUp": 116,
+    "thumbsUp": 117,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=ae47314e-eef8-4d2a-8822-114947d23d90"
   },
   {
@@ -19977,7 +21290,7 @@
     "date": "2026-09-15T04:19:37.939Z",
     "version": "3.33.0",
     "userName": "Sumanta Bhandari",
-    "thumbsUp": 18,
+    "thumbsUp": 19,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=725716d5-9bab-4405-abf4-ddc961ad7eba"
   },
   {
@@ -20276,7 +21589,7 @@
     "date": "2026-09-14T12:05:36.969Z",
     "version": "3.34.0",
     "userName": "Dhaval sardhara",
-    "thumbsUp": 17,
+    "thumbsUp": 18,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b6dec42c-fa5b-4579-9234-88fab9cc4baf"
   },
   {
@@ -20289,7 +21602,7 @@
     "date": "2026-09-14T09:04:53.863Z",
     "version": "3.33.0",
     "userName": "Manoranjan Samanta",
-    "thumbsUp": 20,
+    "thumbsUp": 22,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1b05d382-e96f-41df-afcd-b4a9831920ee"
   },
   {
@@ -20575,7 +21888,7 @@
     "date": "2026-09-11T19:55:30.969Z",
     "version": "3.33.0",
     "userName": "Sanket Jain",
-    "thumbsUp": 10,
+    "thumbsUp": 11,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=7ca7c6f9-bc87-47d5-b763-0380663372a8"
   },
   {
@@ -20783,7 +22096,7 @@
     "date": "2026-09-11T03:44:22.591Z",
     "version": "2.12.0",
     "userName": "Asif M",
-    "thumbsUp": 355,
+    "thumbsUp": 356,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=0adebf88-004b-4cb3-8bc0-7cbcb00402fa"
   },
   {
@@ -20796,7 +22109,7 @@
     "date": "2026-09-11T01:45:06.771Z",
     "version": "3.34.0",
     "userName": "Junaid Shaikh",
-    "thumbsUp": 7,
+    "thumbsUp": 8,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a527bdaf-2375-431c-a5c3-3bf605f36319"
   },
   {
@@ -20809,7 +22122,7 @@
     "date": "2026-09-11T00:39:56.307Z",
     "version": "3.33.0",
     "userName": "Anees Khan",
-    "thumbsUp": 48,
+    "thumbsUp": 49,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=c58293cd-e4e0-4d4c-9d95-001e567ef7dd"
   },
   {
@@ -21238,7 +22551,7 @@
     "date": "2026-09-09T09:08:27.862Z",
     "version": "3.33.0",
     "userName": "Deepak Gautam",
-    "thumbsUp": 8,
+    "thumbsUp": 9,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=1ae370f1-5add-43ee-9478-3869180a5661"
   },
   {
@@ -21498,7 +22811,7 @@
     "date": "2026-09-08T13:43:12.959Z",
     "version": "3.33.0",
     "userName": "Amol Kashid",
-    "thumbsUp": 65,
+    "thumbsUp": 66,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=b458fc92-d352-42a0-bca6-4b16f3fd3b05"
   },
   {
@@ -21602,7 +22915,7 @@
     "date": "2026-09-08T10:10:22.580Z",
     "version": "3.33.0",
     "userName": "Varusai Iqbal",
-    "thumbsUp": 20,
+    "thumbsUp": 21,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=dbc74dd5-893d-4e75-a9e4-0f438ca5423c"
   },
   {
@@ -21979,7 +23292,7 @@
     "date": "2026-09-07T05:33:39.583Z",
     "version": "3.33.0",
     "userName": "Mayank Mourya",
-    "thumbsUp": 11,
+    "thumbsUp": 12,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=56633a0e-3bc6-4506-92e0-c365707fd685"
   },
   {
@@ -22083,7 +23396,7 @@
     "date": "2026-09-06T19:22:26.207Z",
     "version": "3.31.2",
     "userName": "Viral Chothani",
-    "thumbsUp": 45,
+    "thumbsUp": 49,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3ab1758e-6e3b-464b-9053-13068ef637d1"
   },
   {
@@ -22525,7 +23838,7 @@
     "date": "2026-09-05T03:53:39.570Z",
     "version": "3.31.2",
     "userName": "Md Imtiyaz",
-    "thumbsUp": 29,
+    "thumbsUp": 32,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=569b5b76-e4c9-4f2e-bb30-08e8dca4deb2"
   },
   {
@@ -23019,7 +24332,7 @@
     "date": "2026-09-03T09:54:12.930Z",
     "version": "3.31.3",
     "userName": "ali bakrolwala",
-    "thumbsUp": 20,
+    "thumbsUp": 21,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=a71c66d3-42d6-43ca-b929-13743221c63d"
   },
   {
@@ -34086,19 +35399,6 @@
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=3745a226-21f8-4c4c-9a2e-b13569c78f58"
   },
   {
-    "id": "f2f400f4-aa4a-4166-8677-7ca7d180b9a4",
-    "platform": "play",
-    "appName": "Upstox",
-    "rating": 1,
-    "title": null,
-    "text": "Worst new UI in this update. Why do you keep experimenting with the UI, wake up and surprise it's a new UI. Pathetic. No resolution even when many users are facing problem with this new UI. Kindly send me the process to transfer holdings to other broker. I am done with Upstox.",
-    "date": "2026-07-27T04:19:13.810Z",
-    "version": "3.28.0",
-    "userName": "Ayush Sharma",
-    "thumbsUp": 8,
-    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=f2f400f4-aa4a-4166-8677-7ca7d180b9a4"
-  },
-  {
     "id": "1e1cad7f-4d93-44fa-afb0-951a8b3bb50e",
     "platform": "play",
     "appName": "Upstox",
@@ -41689,19 +42989,6 @@
     "userName": "Kanchan Kumari",
     "thumbsUp": 0,
     "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=80dff0f1-6896-489a-87c1-84d83f758f8b"
-  },
-  {
-    "id": "d28f8735-2745-4024-854a-964c095c6079",
-    "platform": "play",
-    "appName": "Upstox",
-    "rating": 4,
-    "title": null,
-    "text": "Add heatmap on home page",
-    "date": "2026-07-03T05:26:04.873Z",
-    "version": "3.27.0",
-    "userName": "ONEGO ENTERPRISES",
-    "thumbsUp": 1,
-    "url": "https://play.google.com/store/apps/details?id=in.upstox.app&reviewId=d28f8735-2745-4024-854a-964c095c6079"
   },
   {
     "id": "74e666f2-8cc5-4487-9b38-07fe1749f9a6",
