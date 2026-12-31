@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:29:45.714Z",
+  "generatedAt": "2026-12-31T07:34:01.468Z",
   "llmEnabled": false,
   "apps": [
     {
@@ -16,18 +16,18 @@
       "platforms": [
         {
           "platform": "play",
-          "totalReviews": 2059,
+          "totalReviews": 2060,
           "avgRating": 3.74,
           "avgTextSentiment": 0.637,
           "ratingDistribution": {
             "1": 561,
             "2": 32,
             "3": 56,
-            "4": 139,
+            "4": 140,
             "5": 1271
           },
           "sentimentBuckets": {
-            "positive": 1410,
+            "positive": 1411,
             "neutral": 56,
             "negative": 593
           },
@@ -1463,6 +1463,14 @@
               "positive": 0,
               "neutral": 0,
               "negative": 1
+            },
+            {
+              "period": "2026-12-28",
+              "count": 1,
+              "avgRating": 4,
+              "positive": 1,
+              "neutral": 0,
+              "negative": 0
             }
           ],
           "flags": [
@@ -1793,7 +1801,7 @@
             },
             {
               "word": "swastika",
-              "count": 355
+              "count": 356
             },
             {
               "word": "trading",
@@ -1825,7 +1833,7 @@
             },
             {
               "word": "nice",
-              "count": 173
+              "count": 174
             },
             {
               "word": "best",
@@ -1977,7 +1985,7 @@
             },
             {
               "word": "swastika",
-              "count": 273
+              "count": 274
             },
             {
               "word": "trading",
@@ -1989,7 +1997,7 @@
             },
             {
               "word": "nice",
-              "count": 168
+              "count": 169
             },
             {
               "word": "easy",
@@ -2099,7 +2107,7 @@
               "category": "investment",
               "label": "Investment",
               "count": 139,
-              "pctOfTotal": 6.8,
+              "pctOfTotal": 6.7,
               "avgRating": 3.97,
               "sentimentBuckets": {
                 "positive": 104,
@@ -2144,11 +2152,11 @@
             {
               "category": "other",
               "label": "Other",
-              "count": 1405,
-              "pctOfTotal": 68.2,
+              "count": 1406,
+              "pctOfTotal": 68.3,
               "avgRating": 4,
               "sentimentBuckets": {
-                "positive": 1055,
+                "positive": 1056,
                 "neutral": 42,
                 "negative": 308
               },
@@ -2162,16 +2170,16 @@
                   "count": 381
                 },
                 {
+                  "word": "swastika",
+                  "count": 156
+                },
+                {
                   "word": "support",
                   "count": 155
                 },
                 {
-                  "word": "swastika",
-                  "count": 155
-                },
-                {
                   "word": "nice",
-                  "count": 146
+                  "count": 147
                 },
                 {
                   "word": "service",
@@ -4017,15 +4025,15 @@
               "key": "play:1.9.24",
               "platform": "play",
               "version": "1.9.24",
-              "count": 152,
+              "count": 153,
               "avgRating": 4.92,
               "sentimentBuckets": {
-                "positive": 150,
+                "positive": 151,
                 "neutral": 0,
                 "negative": 2
               },
               "firstSeen": "2026-12-12T08:20:00.868Z",
-              "lastSeen": "2026-12-23T04:51:27.805Z",
+              "lastSeen": "2026-12-29T10:25:32.275Z",
               "deltaVsPrevious": -0.08,
               "isRegression": false
             }
@@ -6501,6 +6509,20 @@
             ]
           },
           "recentReviews": [
+            {
+              "id": "d74de856-ed90-4456-8fde-62e326ad192d",
+              "platform": "play",
+              "appName": "Swastika Stocks & Investments",
+              "rating": 4,
+              "title": null,
+              "text": "very nice feature provided by swastika.i love it.",
+              "date": "2026-12-29T10:25:32.275Z",
+              "version": "1.9.24",
+              "userName": "Gopal Dhoundiyal",
+              "thumbsUp": 0,
+              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=d74de856-ed90-4456-8fde-62e326ad192d",
+              "category": "other"
+            },
             {
               "id": "baa8eefb-2999-438b-ae93-901bc432de90",
               "platform": "play",
@@ -10686,34 +10708,20 @@
               "thumbsUp": 1,
               "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=feefc8d7-4778-4b06-936e-4f33664e85e0",
               "category": "other"
-            },
-            {
-              "id": "b57e1114-5660-465a-9eb1-dfe169a0d316",
-              "platform": "play",
-              "appName": "Swastika Stocks & Investments",
-              "rating": 1,
-              "title": null,
-              "text": "50/- per lot or buy and 50/- per lot for selling..pura profit inka hai....",
-              "date": "2026-07-15T01:54:29.653Z",
-              "version": "1.8.90",
-              "userName": "Brijesh verma",
-              "thumbsUp": 5,
-              "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=b57e1114-5660-465a-9eb1-dfe169a0d316",
-              "category": "trading"
             }
           ]
         },
         {
           "platform": "ios",
           "totalReviews": 117,
-          "avgRating": 4,
+          "avgRating": 4.01,
           "avgTextSentiment": 0.292,
           "ratingDistribution": {
             "1": 25,
             "2": 1,
             "3": 1,
-            "4": 12,
-            "5": 78
+            "4": 11,
+            "5": 79
           },
           "sentimentBuckets": {
             "positive": 90,
@@ -10940,7 +10948,7 @@
             {
               "period": "2024-12-02",
               "count": 3,
-              "avgRating": 4.67,
+              "avgRating": 5,
               "positive": 3,
               "neutral": 0,
               "negative": 0
@@ -11419,7 +11427,7 @@
               "label": "Trading",
               "count": 51,
               "pctOfTotal": 43.6,
-              "avgRating": 3.78,
+              "avgRating": 3.8,
               "sentimentBuckets": {
                 "positive": 37,
                 "neutral": 0,
@@ -11895,7 +11903,7 @@
               "platform": "ios",
               "version": "2.5.4",
               "count": 5,
-              "avgRating": 4.8,
+              "avgRating": 5,
               "sentimentBuckets": {
                 "positive": 5,
                 "neutral": 0,
@@ -11903,7 +11911,7 @@
               },
               "firstSeen": "2024-11-20T05:50:21-07:00",
               "lastSeen": "2024-12-04T21:52:30-07:00",
-              "deltaVsPrevious": 0.66,
+              "deltaVsPrevious": 0.86,
               "isRegression": false
             },
             {
@@ -11919,7 +11927,7 @@
               },
               "firstSeen": "2024-12-12T04:53:34-07:00",
               "lastSeen": "2025-01-03T08:51:35-07:00",
-              "deltaVsPrevious": -0.72,
+              "deltaVsPrevious": -0.92,
               "isRegression": true
             },
             {
@@ -12296,7 +12304,7 @@
               {
                 "period": "2024-12",
                 "count": 8,
-                "avgRating": 4.25,
+                "avgRating": 4.38,
                 "positive": 7,
                 "neutral": 0,
                 "negative": 1
@@ -12664,7 +12672,7 @@
               {
                 "period": "2024-12",
                 "count": 5,
-                "avgRating": 4.6,
+                "avgRating": 4.8,
                 "positive": 5,
                 "neutral": 0,
                 "negative": 0
@@ -14008,7 +14016,7 @@
               "id": "12027249472",
               "platform": "ios",
               "appName": "Swastika Stocks & Investments",
-              "rating": 4,
+              "rating": 5,
               "title": "Good service",
               "text": "I got daily updates from the team for trade, it is a useful platform. Particularly RMs are proactive and Sapna Dangre helped solve pending issues",
               "date": "2024-12-04T21:52:30-07:00",
@@ -14709,7 +14717,7 @@
       ],
       "combined": {
         "platform": "combined",
-        "totalReviews": 2176,
+        "totalReviews": 2177,
         "avgRating": 3.76,
         "avgTextSentiment": 0.619,
         "ratingDistribution": {
@@ -14717,10 +14725,10 @@
           "2": 33,
           "3": 57,
           "4": 151,
-          "5": 1349
+          "5": 1350
         },
         "sentimentBuckets": {
-          "positive": 1500,
+          "positive": 1501,
           "neutral": 57,
           "negative": 619
         },
@@ -15360,7 +15368,7 @@
           {
             "period": "2024-12-02",
             "count": 29,
-            "avgRating": 4.14,
+            "avgRating": 4.17,
             "positive": 23,
             "neutral": 1,
             "negative": 5
@@ -16204,6 +16212,14 @@
             "positive": 0,
             "neutral": 0,
             "negative": 1
+          },
+          {
+            "period": "2026-12-28",
+            "count": 1,
+            "avgRating": 4,
+            "positive": 1,
+            "neutral": 0,
+            "negative": 0
           }
         ],
         "flags": [
@@ -16211,6 +16227,11 @@
             "period": "2023-07-24",
             "type": "rating_dip",
             "detail": "avg rating 2 vs overall 3.30"
+          },
+          {
+            "period": "2023-07-31",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-08-21",
@@ -16231,6 +16252,11 @@
             "period": "2023-08-28",
             "type": "rating_dip",
             "detail": "avg rating 2.08 vs overall 3.30"
+          },
+          {
+            "period": "2023-09-04",
+            "type": "rating_dip",
+            "detail": "avg rating 2.7 vs overall 3.30"
           },
           {
             "period": "2023-09-11",
@@ -16254,6 +16280,11 @@
           },
           {
             "period": "2023-09-25",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2023-09-25",
             "type": "rating_dip",
             "detail": "avg rating 2.6 vs overall 3.30"
           },
@@ -16266,6 +16297,11 @@
             "period": "2023-10-16",
             "type": "negative_spike",
             "detail": "11 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2023-10-23",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2023-11-06",
@@ -16294,6 +16330,11 @@
           },
           {
             "period": "2023-12-18",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2023-12-18",
             "type": "rating_dip",
             "detail": "avg rating 2.5 vs overall 3.30"
           },
@@ -16301,6 +16342,11 @@
             "period": "2024-01-01",
             "type": "rating_dip",
             "detail": "avg rating 2.33 vs overall 3.30"
+          },
+          {
+            "period": "2024-01-15",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
           },
           {
             "period": "2024-01-22",
@@ -16329,6 +16375,11 @@
           },
           {
             "period": "2024-02-12",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-02-12",
             "type": "rating_dip",
             "detail": "avg rating 1.8 vs overall 3.30"
           },
@@ -16351,6 +16402,11 @@
             "period": "2024-05-27",
             "type": "negative_spike",
             "detail": "10 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-05-27",
+            "type": "rating_dip",
+            "detail": "avg rating 2.7 vs overall 3.30"
           },
           {
             "period": "2024-06-03",
@@ -16384,6 +16440,11 @@
           },
           {
             "period": "2024-07-15",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-07-15",
             "type": "rating_dip",
             "detail": "avg rating 2.62 vs overall 3.30"
           },
@@ -16399,6 +16460,11 @@
           },
           {
             "period": "2024-07-29",
+            "type": "negative_spike",
+            "detail": "8 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-07-29",
             "type": "rating_dip",
             "detail": "avg rating 2 vs overall 3.30"
           },
@@ -16411,6 +16477,11 @@
             "period": "2024-09-16",
             "type": "negative_spike",
             "detail": "10 negative reviews (avg 3.3/week)"
+          },
+          {
+            "period": "2024-09-30",
+            "type": "rating_dip",
+            "detail": "avg rating 2.7 vs overall 3.30"
           },
           {
             "period": "2024-10-21",
@@ -16504,7 +16575,7 @@
           },
           {
             "word": "swastika",
-            "count": 404
+            "count": 405
           },
           {
             "word": "trading",
@@ -16544,7 +16615,7 @@
           },
           {
             "word": "nice",
-            "count": 182
+            "count": 183
           },
           {
             "word": "trade",
@@ -16688,7 +16759,7 @@
           },
           {
             "word": "swastika",
-            "count": 312
+            "count": 313
           },
           {
             "word": "trading",
@@ -16708,7 +16779,7 @@
           },
           {
             "word": "nice",
-            "count": 177
+            "count": 178
           },
           {
             "word": "service",
@@ -16765,7 +16836,7 @@
             "label": "Trading",
             "count": 566,
             "pctOfTotal": 26,
-            "avgRating": 3.04,
+            "avgRating": 3.05,
             "sentimentBuckets": {
               "positive": 288,
               "neutral": 13,
@@ -16855,11 +16926,11 @@
           {
             "category": "other",
             "label": "Other",
-            "count": 1458,
+            "count": 1459,
             "pctOfTotal": 67,
             "avgRating": 4,
             "sentimentBuckets": {
-              "positive": 1095,
+              "positive": 1096,
               "neutral": 43,
               "negative": 320
             },
@@ -16874,7 +16945,7 @@
               },
               {
                 "word": "swastika",
-                "count": 169
+                "count": 170
               },
               {
                 "word": "support",
@@ -16882,7 +16953,7 @@
               },
               {
                 "word": "nice",
-                "count": 152
+                "count": 153
               },
               {
                 "word": "service",
@@ -18025,7 +18096,7 @@
             "platform": "ios",
             "version": "2.5.4",
             "count": 5,
-            "avgRating": 4.8,
+            "avgRating": 5,
             "sentimentBuckets": {
               "positive": 5,
               "neutral": 0,
@@ -18033,7 +18104,7 @@
             },
             "firstSeen": "2024-11-20T05:50:21-07:00",
             "lastSeen": "2024-12-04T21:52:30-07:00",
-            "deltaVsPrevious": 0.66,
+            "deltaVsPrevious": 0.86,
             "isRegression": false
           },
           {
@@ -18065,7 +18136,7 @@
             },
             "firstSeen": "2024-12-12T04:53:34-07:00",
             "lastSeen": "2025-01-03T08:51:35-07:00",
-            "deltaVsPrevious": -0.72,
+            "deltaVsPrevious": -0.92,
             "isRegression": true
           },
           {
@@ -19368,15 +19439,15 @@
             "key": "play:1.9.24",
             "platform": "play",
             "version": "1.9.24",
-            "count": 152,
+            "count": 153,
             "avgRating": 4.92,
             "sentimentBuckets": {
-              "positive": 150,
+              "positive": 151,
               "neutral": 0,
               "negative": 2
             },
             "firstSeen": "2026-12-12T08:20:00.868Z",
-            "lastSeen": "2026-12-23T04:51:27.805Z",
+            "lastSeen": "2026-12-29T10:25:32.275Z",
             "deltaVsPrevious": -0.08,
             "isRegression": false
           },
@@ -19554,7 +19625,7 @@
             {
               "period": "2024-12",
               "count": 70,
-              "avgRating": 4.7,
+              "avgRating": 4.71,
               "positive": 65,
               "neutral": 1,
               "negative": 4
@@ -20602,7 +20673,7 @@
             {
               "period": "2024-12",
               "count": 34,
-              "avgRating": 4.53,
+              "avgRating": 4.56,
               "positive": 31,
               "neutral": 1,
               "negative": 2
@@ -22012,6 +22083,20 @@
           ]
         },
         "recentReviews": [
+          {
+            "id": "d74de856-ed90-4456-8fde-62e326ad192d",
+            "platform": "play",
+            "appName": "Swastika Stocks & Investments",
+            "rating": 4,
+            "title": null,
+            "text": "very nice feature provided by swastika.i love it.",
+            "date": "2026-12-29T10:25:32.275Z",
+            "version": "1.9.24",
+            "userName": "Gopal Dhoundiyal",
+            "thumbsUp": 0,
+            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=d74de856-ed90-4456-8fde-62e326ad192d",
+            "category": "other"
+          },
           {
             "id": "baa8eefb-2999-438b-ae93-901bc432de90",
             "platform": "play",
@@ -26197,20 +26282,6 @@
             "thumbsUp": 6,
             "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=2a5e739b-7404-4f0c-80e6-ae466723baa7",
             "category": "other"
-          },
-          {
-            "id": "f514bd02-e845-423c-9219-6254bff11b09",
-            "platform": "play",
-            "appName": "Swastika Stocks & Investments",
-            "rating": 5,
-            "title": null,
-            "text": "muje swastika ka 20 percent brokerage sharing achha lga sari information clearly mili kafi useful tha",
-            "date": "2026-08-18T08:14:06.481Z",
-            "version": "1.8.99",
-            "userName": "Jeetendra Kumar",
-            "thumbsUp": 1,
-            "url": "https://play.google.com/store/apps/details?id=swastika.tradingo.justrade&reviewId=f514bd02-e845-423c-9219-6254bff11b09",
-            "category": "trading"
           }
         ]
       },
